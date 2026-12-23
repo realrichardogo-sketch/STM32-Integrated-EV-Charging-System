@@ -1,0 +1,4 @@
+# Project 3 PC tools. Standard library only, except:
+pyserial>=3.4      # hardware diagnostics (pc/diagnostics/serial_client.py SerialDiag); already
+                   # installed system-wide on the development host (3.5). Not needed for SIL.
+# SocketCAN uses the Python standard library (socket.AF_CAN); python-can is NOT required.

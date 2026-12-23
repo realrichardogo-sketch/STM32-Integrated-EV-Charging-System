@@ -1,0 +1,5 @@
+# tools/boards.local - ST-LINK serial numbers of the bench (owner fills in; not committed).
+# tools/flash.sh accepts only the G474 line; tools/flash_f103b.sh only the F103B line.
+# G474 <serial of the NUCLEO-G474RE on-board ST-LINK V3 (0483:374E)>
+# F103B <serial of the probe on the F103 B board CN1 (0483:3752 in the STEP 07 records)>
+# F103 A is never programmed by Project 3 (its MCU stays in reset).

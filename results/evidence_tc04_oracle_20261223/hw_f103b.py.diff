@@ -1,0 +1,33 @@
+--- results/evidence_tc04_oracle_20261223/pre_fix_sources/hw_f103b.py	2026-12-22 12:17:38.283712753 +0800
++++ pc/hw_f103b.py	2026-12-23 14:08:29.417769440 +0800
+@@ -16,6 +16,7 @@
+ import sys
+ import time
+ 
++from . import tc04_oracle
+ from .diagnostics.serial_client import as_int
+ from .scenarios import Checker, Result
+ 
+@@ -27,7 +28,9 @@
+     "tc01": ("p3_vehicle_tc01", "TC01 normal 2 V session (SOC stop)", True, "5", None, False),
+     "tc02": ("p3_vehicle_tc02", "TC02 vehicle-initiated stop", True, "5", None, False),
+     "tc03": ("p3_vehicle_tc03", "TC03 charger-initiated stop (UART STOP)", True, "5", None, True),
+-    "tc04": ("p3_vehicle_tc04", "TC04 BCL dropout", True, "6", None, False),
++    # TC04: phase 6 (TIMEOUT) lasts only t_handle (1 s), then EXIT 7; the end state and the
++    # 3 -> 6 -> 7 timeout path are checked from EVENTS / FREEZE / STATUS by pc/tc04_oracle.py.
++    "tc04": ("p3_vehicle_tc04", "TC04 BCL dropout", True, None, None, False),
+     "tc05a": ("p3_vehicle_tc05a", "TC05a unsupported 5 V demand", False, None, "CLAMPED", False),
+     "tc05b": ("p3_vehicle_tc05b", "TC05b unsupported 200 mA demand", False, None, "CURRENT", False),
+     "tc05c": ("p3_vehicle_tc05c", "TC05c unsupported CC mode", False, None, "MODE_CC", False),
+@@ -154,8 +157,10 @@
+                 if exp_ref:
+                     c.check(exp_ref in m["refs"], f"refusal(s) {sorted(x for x in m['refs'] if x)} (want {exp_ref})")
+                 if key == "tc04":
++                    ev = tc04_oracle.parse_events(diag.command("EVENTS", 3000).lines)
+                     f = diag.command("FREEZE").data("FREEZE")
+-                    c.check(f.get("trigger") == "3" and f.get("crc_ok") == "1", f"freeze {f.get('trigger')}/{f.get('crc_ok')}")
++                    for ok, what in tc04_oracle.evaluate(ev, f, m["last"]):
++                        c.check(ok, what)
+                 c.check(m["last"]["SYS"].get("out_en") == "0", "output off at the end")
+                 c.check(m["last"]["AD"].get("faults") in ("0x00000000", None) or key == "tc04",
+                         f"adapter faults {m['last']['AD'].get('faults')}")

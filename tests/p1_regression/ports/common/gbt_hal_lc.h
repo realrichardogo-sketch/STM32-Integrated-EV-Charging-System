@@ -1,0 +1,1 @@
+../../../../firmware/p1/Project1_SharedCore/ports/common/gbt_hal_lc.h

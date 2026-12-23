@@ -1,0 +1,56 @@
+--- results/evidence_tc04_diag_parser_20261223/pre_fix_sources/serial_client.py	2026-12-22 11:38:59.315968912 +0800
++++ pc/diagnostics/serial_client.py	2026-12-23 14:19:03.513693282 +0800
+@@ -46,6 +46,53 @@
+     return int(v, 16) if v.startswith("0x") else int(v)
+ 
+ 
++# Firmware response-line limit (p3_app.h P3_DIAG_OUT_MAX): the G474 line builder silently cuts any
++# longer content, so a field near the end of a long line can arrive empty or missing (2026-12-23:
++# 'D SYS ... out_en=' at 240 characters after ~1000 s uptime).
++DIAG_LINE_MAX = 240
++
++
++class DiagCommError(RuntimeError):
++    """No complete, well-formed diagnostic response could be obtained."""
++
++
++def response_problems(r: DiagResponse, fields: dict) -> list[str]:
++    """Problems of response r against fields = {TAG: {key: int | str}}: final line not OK, data line
++    missing, key missing or empty, int field not parseable. [] = usable. Nothing defaults to 0."""
++    if not r.ok:
++        return [f"final line '{r.final or 'none'}'"]
++    out = []
++    for tag, keys in fields.items():
++        line = next((ln for ln in r.lines if ln.split()[:2] == ["D", tag]), None)
++        if line is None:
++            out.append(f"'D {tag}' line missing")
++            continue
++        cut = f" (line {len(line)} chars, firmware limit {DIAG_LINE_MAX}: truncated)" if len(line) >= DIAG_LINE_MAX else ""
++        kv = parse_kv(" ".join(line.split()[2:]))
++        for k, kind in keys.items():
++            v = kv.get(k)
++            if v is None or v == "":
++                out.append(f"{tag}.{k} {'missing' if v is None else 'empty'}{cut}")
++            elif kind is int:
++                try:
++                    as_int(v)
++                except ValueError:
++                    out.append(f"{tag}.{k} malformed '{v}'")
++    return out
++
++
++def query(diag, cmd: str, fields: dict, attempts: int = 3, timeout_ms: int = 1000, check=None) -> DiagResponse:
++    """Send cmd until a response passes response_problems() (and the optional check(r) -> problems),
++    at most `attempts` times; otherwise raise DiagCommError with the last problems."""
++    probs = []
++    for _ in range(attempts):
++        r = diag.command(cmd, timeout_ms)
++        probs = response_problems(r, fields) or (list(check(r)) if check else [])
++        if not probs:
++            return r
++    raise DiagCommError(f"{cmd}: no valid response in {attempts} attempts: {'; '.join(probs)}")
++
++
+ class _Base:
+     def _collect(self, cmd: str, getline, timeout_ms: int) -> DiagResponse:
+         r = DiagResponse(cmd)

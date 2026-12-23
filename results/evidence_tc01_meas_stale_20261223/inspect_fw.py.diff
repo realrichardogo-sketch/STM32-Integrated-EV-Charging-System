@@ -1,0 +1,44 @@
+--- results/evidence_tc01_meas_stale_20261223/pre_fix_sources/inspect_fw.py	2026-12-23 12:20:42.910678227 +0800
++++ tools/inspect_fw.py	2026-12-23 12:18:32.686690146 +0800
+@@ -56,6 +56,29 @@
+     return out
+ 
+ 
++def main_loop_time_order(path):
++    """T01: in main()'s for(;;) loop, the tick given to p3_app_uart_rx (s_app.now_ms) and to
++    p3_app_step must be a HAL_GetTick() read placed AFTER p3_meas_from_status(); otherwise an ISR
++    sample stamped one tick later gives age 0xFFFFFFFF -> P3_FLT_MEAS_STALE (source check)."""
++    src = open(path).read()
++    m = re.search(r"\bint main\(void\)", src)
++    loop = src.find("for (;;)", m.start()) if m else -1
++    if loop < 0:
++        return False, "main loop not found"
++    body = src[loop:]
++    snap = body.find("p3_meas_from_status(")
++    step = re.search(r"p3_app_step\(&s_app,\s*(\w+)\)", body)
++    rx = re.search(r"s_app\.now_ms\s*=\s*(\w+);", body)
++    if snap < 0 or not step or not rx:
++        return False, "snapshot / p3_app_step / UART time assignment not found"
++    var = step.group(1)
++    read = re.search(r"const uint32_t " + var + r"\s*=\s*HAL_GetTick\(\);", body)
++    ok = (read is not None and snap < read.start() < rx.start() and read.start() < step.start()
++          and rx.group(1) == var)
++    return ok, (f"tick '{var}' read at +{read.start() if read else -1}, snapshot at +{snap}, "
++                f"UART uses '{rx.group(1)}', p3_app_step uses '{var}'")
++
++
+ def main(fwdir, p2dir, out_json):
+     I = Insp()
+     elf = os.path.join(fwdir, "p3_fw.elf")
+@@ -264,6 +287,11 @@
+     I.add("Z04", "No ISR other than the HAL time base / FDCAN / USART / control ISR can be entered without halting",
+           True, "follows from V02/V03", status="PASS")
+ 
++    # ---- Time-base ordering in the main loop (TC01 MEAS_STALE race, 2026-12-23) --------------
++    ok, det = main_loop_time_order(os.path.join(ROOT, "firmware/integration/main_p3.c"))
++    I.add("T01", "Application tick for UART commands / p3_app_step read after the telemetry snapshot "
++          "(sample tick <= app tick)", ok, det)
++
+     # ---- P2 code identity with the S5-03C build ----------------------------------------------
+     same, diff = [], []
+     for o in ("s4/s4_ctrl", "s4/s4_iface", "s2_cl/cl_ctrl", "s2_2/s22_logic", "s2_2/s22_pwm", "s2_2/s22_analog",

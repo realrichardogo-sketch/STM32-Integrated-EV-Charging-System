@@ -1,0 +1,1190 @@
+Archive member included to satisfy reference by file (symbol)
+
+fw/libp2_stage1_cl.a(meas.c.obj)
+                              CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj (meas_cal_init)
+fw/libp2_stage1_cl.a(fault.c.obj)
+                              CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj (fault_init)
+fw/libp2_stage1_cl.a(converter.c.obj)
+                              CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj (converter_init)
+fw/libp2_stage1_cl.a(ramp.c.obj)
+                              fw/libp2_stage1_cl.a(converter.c.obj) (ramp_init)
+fw/libp2_stage1_cl.a(pi.c.obj)
+                              fw/libp2_stage1_cl.a(converter.c.obj) (pi_params_default)
+fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+                              CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj (p2_vendor_SystemInit)
+fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+                              (Reset_Handler)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (atexit)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_fini_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o) (_global_impure_ptr)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+                              CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj (memcpy)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o) (__register_exitproc)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o) (__call_exitprocs)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .rodata        0x0000000000000000       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x0000000000000000       0x70 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.extab     0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.exidx     0x0000000000000000       0x10 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_line    0x0000000000000000       0x87 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_str     0x0000000000000000       0x98 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.attributes
+                0x0000000000000000       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.led_set_
+                0x0000000000000000       0x14 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.btn_raw_
+                0x0000000000000000       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.isr_output_off_
+                0x0000000000000000       0x1c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.wdg_refresh_
+                0x0000000000000000       0x18 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.execute_
+                0x0000000000000000       0x2c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .text.s22_analog_measure_iamp
+                0x0000000000000000       0x6c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .text.s22_ff_duty
+                0x0000000000000000       0x6c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .text          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(meas.c.obj)
+ .data          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(meas.c.obj)
+ .bss           0x0000000000000000        0x0 fw/libp2_stage1_cl.a(meas.c.obj)
+ .text.meas_cal_set_offset_a
+                0x0000000000000000       0x44 fw/libp2_stage1_cl.a(meas.c.obj)
+ .text.meas_from_physical
+                0x0000000000000000      0x190 fw/libp2_stage1_cl.a(meas.c.obj)
+ .text          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(fault.c.obj)
+ .data          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(fault.c.obj)
+ .bss           0x0000000000000000        0x0 fw/libp2_stage1_cl.a(fault.c.obj)
+ .text          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(converter.c.obj)
+ .data          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(converter.c.obj)
+ .bss           0x0000000000000000        0x0 fw/libp2_stage1_cl.a(converter.c.obj)
+ .text          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .data          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .bss           0x0000000000000000        0x0 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .text          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(pi.c.obj)
+ .data          0x0000000000000000        0x0 fw/libp2_stage1_cl.a(pi.c.obj)
+ .bss           0x0000000000000000        0x0 fw/libp2_stage1_cl.a(pi.c.obj)
+ .text.pi_is_initialized
+                0x0000000000000000       0x14 fw/libp2_stage1_cl.a(pi.c.obj)
+ .text.pi_get_integrator
+                0x0000000000000000       0x20 fw/libp2_stage1_cl.a(pi.c.obj)
+ .text.pi_get_output
+                0x0000000000000000       0x20 fw/libp2_stage1_cl.a(pi.c.obj)
+ .text.pi_get_saturation
+                0x0000000000000000       0x18 fw/libp2_stage1_cl.a(pi.c.obj)
+ .text.pi_integration_held
+                0x0000000000000000       0x18 fw/libp2_stage1_cl.a(pi.c.obj)
+ .text          0x0000000000000000        0x0 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .data          0x0000000000000000        0x0 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .bss           0x0000000000000000        0x0 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .rodata.APBPrescTable
+                0x0000000000000000        0x8 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .text          0x0000000000000000       0x14 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .data          0x0000000000000000        0x0 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .bss           0x0000000000000000        0x0 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .text.Default_Handler
+                0x0000000000000000        0x2 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .text          0x0000000000000000        0xc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_info    0x0000000000000000      0x100 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_abbrev  0x0000000000000000       0xb7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_loc     0x0000000000000000       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_line    0x0000000000000000       0xc0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_str     0x0000000000000000      0x1e9 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-atexit.o)
+ .text          0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_info    0x0000000000000000      0x81a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_abbrev  0x0000000000000000      0x1ba /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_loc     0x0000000000000000       0x22 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_line    0x0000000000000000      0x16d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_str     0x0000000000000000      0x528 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .debug_frame   0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-exit.o)
+ .text          0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_info    0x0000000000000000      0x102 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_abbrev  0x0000000000000000       0xcf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_loc     0x0000000000000000       0x68 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_line    0x0000000000000000       0xed /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_str     0x0000000000000000      0x1e1 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .debug_frame   0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-fini.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .data          0x0000000000000000       0x64 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .rodata        0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .debug_info    0x0000000000000000      0x863 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .debug_abbrev  0x0000000000000000      0x151 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .debug_aranges
+                0x0000000000000000       0x18 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .debug_line    0x0000000000000000       0xe4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .debug_str     0x0000000000000000      0x55e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x0000000000000000       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-impure.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+ .text          0x0000000000000000       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_info    0x0000000000000000      0x137 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_abbrev  0x0000000000000000       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_loc     0x0000000000000000      0x22c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_line    0x0000000000000000      0x1bf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_str     0x0000000000000000      0x1c0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memset.o)
+ .text          0x0000000000000000       0xac /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .bss           0x0000000000000000       0x8c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_info    0x0000000000000000      0x269 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_abbrev  0x0000000000000000      0x1bd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_loc     0x0000000000000000      0x1f5 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_line    0x0000000000000000      0x1ec /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_str     0x0000000000000000      0x297 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .debug_frame   0x0000000000000000       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__atexit.o)
+ .text          0x0000000000000000       0xc8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .bss           0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_info    0x0000000000000000      0x249 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_abbrev  0x0000000000000000      0x179 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_loc     0x0000000000000000      0x19b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_ranges  0x0000000000000000       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_line    0x0000000000000000      0x1eb /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_str     0x0000000000000000      0x25b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .debug_frame   0x0000000000000000       0x4c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-__call_atexit.o)
+ .text          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_info    0x0000000000000000       0xa3 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_abbrev  0x0000000000000000       0x6a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_loc     0x0000000000000000       0x15 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_line    0x0000000000000000       0x75 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_str     0x0000000000000000      0x181 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .rodata        0x0000000000000000       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .eh_frame      0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+CCMSRAM          0x0000000010000000 0x0000000000008000 xrw
+RAM              0x0000000020000000 0x0000000000018000 xrw
+ROM              0x0000000008000000 0x0000000000080000 xr
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+LOAD CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+LOAD fw/libp2_stage1_cl.a
+LOAD fw/libst_device_s4.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0000000020018000                P2_CCM_ALIAS_BASE = 0x20018000
+                0x0000000020020000                P2_CCM_ALIAS_END = 0x20020000
+                0x0000000020018000                _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000000000000200                _Min_Heap_Size = 0x200
+                0x0000000000000400                _Min_Stack_Size = 0x400
+
+.isr_vector     0x0000000008000000      0x1d8
+                0x0000000008000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x0000000008000000      0x1d8 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+                0x0000000008000000                g_pfnVectors
+                0x00000000080001d8                . = ALIGN (0x4)
+
+.ccmram_text    0x0000000010000000     0x2718 load address 0x00000000080001d8
+                0x0000000010000000                . = ALIGN (0x8)
+                0x0000000010000000                _sccm_text = .
+ *main_s4.c.obj(.text.ADC1_2_IRQHandler .text.mon_publish_ .text.isr_output_off_)
+ .text.mon_publish_
+                0x0000000010000000       0x58 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.ADC1_2_IRQHandler
+                0x0000000010000058      0x3e4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000010000058                ADC1_2_IRQHandler
+ *s4_ctrl.c.obj(.text .text.*)
+ .text.s4_config_valid
+                0x000000001000043c       0x64 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+                0x000000001000043c                s4_config_valid
+ .text.s4_ctrl_init
+                0x00000000100004a0       0x74 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+                0x00000000100004a0                s4_ctrl_init
+ .text.s4_clear_reaches_converter
+                0x0000000010000514       0x50 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+                0x0000000010000514                s4_clear_reaches_converter
+ .text.s4_step  0x0000000010000564      0xaf0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+                0x0000000010000564                s4_step
+ .text.s4_output_result
+                0x0000000010001054       0x78 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+                0x0000000010001054                s4_output_result
+ *cl_ctrl.c.obj(.text .text.*)
+ .text.cl_ctrl_init
+                0x00000000100010cc       0x24 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+                0x00000000100010cc                cl_ctrl_init
+ .text.cl_ctrl_takes_cmd
+                0x00000000100010f0       0x1c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+                0x00000000100010f0                cl_ctrl_takes_cmd
+ .text.cl_ctrl_step
+                0x000000001000110c      0x100 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+                0x000000001000110c                cl_ctrl_step
+ .text.cl_ctrl_output_result
+                0x000000001000120c       0x2c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+                0x000000001000120c                cl_ctrl_output_result
+ *s4_iface.c.obj(.text.s4_mon_add .text.s4_mon_reset)
+ .text.s4_mon_reset
+                0x0000000010001238       0x1c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+                0x0000000010001238                s4_mon_reset
+ .text.s4_mon_add
+                0x0000000010001254       0x4c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+                0x0000000010001254                s4_mon_add
+ *s22_logic.c.obj(.text .text.*)
+ .text.s22_duty_to_ccr
+                0x00000000100012a0       0x64 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x00000000100012a0                s22_duty_to_ccr
+ .text.s22_vrefp_from_vrefint
+                0x0000000010001304       0x50 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x0000000010001304                s22_vrefp_from_vrefint
+ .text.s22_vrefp_valid
+                0x0000000010001354       0x44 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x0000000010001354                s22_vrefp_valid
+ .text.s22_dac_code
+                0x0000000010001398       0x6c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x0000000010001398                s22_dac_code
+ .text.s22_normalize_counts
+                0x0000000010001404       0x74 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x0000000010001404                s22_normalize_counts
+ .text.s22_vin_present
+                0x0000000010001478       0x64 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x0000000010001478                s22_vin_present
+ .text.s22_test_entry_check
+                0x00000000100014dc       0xd4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x00000000100014dc                s22_test_entry_check
+ .text.s22_cmd_fresh
+                0x00000000100015b0        0xc CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                0x00000000100015b0                s22_cmd_fresh
+ *s22_pwm.c.obj(.text.s22_pwm_output_on .text.s22_pwm_output_off .text.s22_pwm_set_ccr .text.s22_pwm_moe .text.s22_pwm_bif .text.s22_pwm_try_clear_bif)
+ .text.s22_pwm_set_ccr
+                0x00000000100015bc        0xc CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x00000000100015bc                s22_pwm_set_ccr
+ .text.s22_pwm_output_on
+                0x00000000100015c8       0x50 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x00000000100015c8                s22_pwm_output_on
+ .text.s22_pwm_output_off
+                0x0000000010001618       0x18 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x0000000010001618                s22_pwm_output_off
+ .text.s22_pwm_moe
+                0x0000000010001630       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x0000000010001630                s22_pwm_moe
+ .text.s22_pwm_bif
+                0x0000000010001640       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x0000000010001640                s22_pwm_bif
+ .text.s22_pwm_try_clear_bif
+                0x0000000010001650       0x24 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x0000000010001650                s22_pwm_try_clear_bif
+ *s22_time.c.obj(.text.s22_cycles)
+ .text.s22_cycles
+                0x0000000010001674        0xc CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+                0x0000000010001674                s22_cycles
+ *s22_analog.c.obj(.text.s22_analog_read_injected .text.s22_comp1_high)
+ .text.s22_analog_read_injected
+                0x0000000010001680       0x24 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+                0x0000000010001680                s22_analog_read_injected
+ .text.s22_comp1_high
+                0x00000000100016a4       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+                0x00000000100016a4                s22_comp1_high
+ *libp2_stage1_cl.a:*(.text .text.*)
+ .text.meas_cal_init
+                0x00000000100016b4       0x10 fw/libp2_stage1_cl.a(meas.c.obj)
+                0x00000000100016b4                meas_cal_init
+ .text.meas_cal_set_offset_from_adc
+                0x00000000100016c4       0x68 fw/libp2_stage1_cl.a(meas.c.obj)
+                0x00000000100016c4                meas_cal_set_offset_from_adc
+ .text.meas_from_adc
+                0x000000001000172c      0x170 fw/libp2_stage1_cl.a(meas.c.obj)
+                0x000000001000172c                meas_from_adc
+ .text.fault_init
+                0x000000001000189c       0x20 fw/libp2_stage1_cl.a(fault.c.obj)
+                0x000000001000189c                fault_init
+ .text.fault_evaluate
+                0x00000000100018bc      0x364 fw/libp2_stage1_cl.a(fault.c.obj)
+                0x00000000100018bc                fault_evaluate
+ .text.fault_clear_blockers
+                0x0000000010001c20       0x48 fw/libp2_stage1_cl.a(fault.c.obj)
+                0x0000000010001c20                fault_clear_blockers
+ .text.fault_clear
+                0x0000000010001c68       0x4c fw/libp2_stage1_cl.a(fault.c.obj)
+                0x0000000010001c68                fault_clear
+ .text.fault_latched_mask
+                0x0000000010001cb4       0x18 fw/libp2_stage1_cl.a(fault.c.obj)
+                0x0000000010001cb4                fault_latched_mask
+ .text.fault_present_mask
+                0x0000000010001ccc       0x18 fw/libp2_stage1_cl.a(fault.c.obj)
+                0x0000000010001ccc                fault_present_mask
+ .text.fault_primary
+                0x0000000010001ce4       0x30 fw/libp2_stage1_cl.a(fault.c.obj)
+                0x0000000010001ce4                fault_primary
+ .text.converter_init
+                0x0000000010001d14       0x60 fw/libp2_stage1_cl.a(converter.c.obj)
+                0x0000000010001d14                converter_init
+ .text.converter_step
+                0x0000000010001d74      0x3b0 fw/libp2_stage1_cl.a(converter.c.obj)
+                0x0000000010001d74                converter_step
+ .text.ramp_init
+                0x0000000010002124       0xac fw/libp2_stage1_cl.a(ramp.c.obj)
+                0x0000000010002124                ramp_init
+ .text.ramp_reset
+                0x00000000100021d0       0x68 fw/libp2_stage1_cl.a(ramp.c.obj)
+                0x00000000100021d0                ramp_reset
+ .text.ramp_set_target
+                0x0000000010002238       0x70 fw/libp2_stage1_cl.a(ramp.c.obj)
+                0x0000000010002238                ramp_set_target
+ .text.ramp_step
+                0x00000000100022a8       0x7c fw/libp2_stage1_cl.a(ramp.c.obj)
+                0x00000000100022a8                ramp_step
+ .text.ramp_at_target
+                0x0000000010002324       0x2c fw/libp2_stage1_cl.a(ramp.c.obj)
+                0x0000000010002324                ramp_at_target
+ .text.pi_params_default
+                0x0000000010002350       0x3c fw/libp2_stage1_cl.a(pi.c.obj)
+                0x0000000010002350                pi_params_default
+ .text.pi_params_validate
+                0x000000001000238c      0x108 fw/libp2_stage1_cl.a(pi.c.obj)
+                0x000000001000238c                pi_params_validate
+ .text.pi_init  0x0000000010002494       0x74 fw/libp2_stage1_cl.a(pi.c.obj)
+                0x0000000010002494                pi_init
+ .text.pi_reset
+                0x0000000010002508       0x78 fw/libp2_stage1_cl.a(pi.c.obj)
+                0x0000000010002508                pi_reset
+ .text.pi_step  0x0000000010002580      0x198 fw/libp2_stage1_cl.a(pi.c.obj)
+                0x0000000010002580                pi_step
+                0x0000000010002718                . = ALIGN (0x8)
+                0x0000000010002718                _eccm_text = .
+                0x00000000080001d8                _siccm_text = LOADADDR (.ccmram_text)
+
+.text           0x00000000080028f0     0x13a8
+                0x00000000080028f0                . = ALIGN (0x4)
+ *(.text)
+ .text          0x00000000080028f0       0x88 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x0000000008002978       0x48 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+                0x0000000008002978                __libc_init_array
+ .text          0x00000000080029c0      0x134 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+                0x00000000080029c0                memcpy
+ *(.text*)
+ .text.s22_safe_halt
+                0x0000000008002af4       0x2c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002af4                s22_safe_halt
+ .text.NMI_Handler
+                0x0000000008002b20        0x8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002b20                NMI_Handler
+ .text.HardFault_Handler
+                0x0000000008002b28        0x8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002b28                HardFault_Handler
+ .text.MemManage_Handler
+                0x0000000008002b30        0x8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002b30                MemManage_Handler
+ .text.BusFault_Handler
+                0x0000000008002b38        0x8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002b38                BusFault_Handler
+ .text.UsageFault_Handler
+                0x0000000008002b40        0x8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002b40                UsageFault_Handler
+ .text.io_init_
+                0x0000000008002b48       0x54 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.wdg_start_
+                0x0000000008002b9c       0x68 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.post_cmd_
+                0x0000000008002c04       0xa8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.main_stop_
+                0x0000000008002cac       0x78 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.tel_publish_
+                0x0000000008002d24       0xb0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.init_    0x0000000008002dd4      0x10c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .text.startup.main
+                0x0000000008002ee0      0x36c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008002ee0                main
+ .text.s4_mbox_state
+                0x000000000800324c       0x14 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+                0x000000000800324c                s4_mbox_state
+ .text.s4_milli
+                0x0000000008003260       0x88 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+                0x0000000008003260                s4_milli
+ .text.s4_status_from_tel
+                0x00000000080032e8      0x2d0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+                0x00000000080032e8                s4_status_from_tel
+ .text.SystemInit
+                0x00000000080035b8       0x40 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+                0x00000000080035b8                SystemInit
+ .text.s22_analog_init
+                0x00000000080035f8      0x23c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+                0x00000000080035f8                s22_analog_init
+ .text.s22_analog_start_injected
+                0x0000000008003834       0x3c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+                0x0000000008003834                s22_analog_start_injected
+ .text.s22_pwm_init
+                0x0000000008003870       0xb8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x0000000008003870                s22_pwm_init
+ .text.s22_pwm_emergency_off
+                0x0000000008003928       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                0x0000000008003928                s22_pwm_emergency_off
+ .text.s22_time_init
+                0x0000000008003938       0x28 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+                0x0000000008003938                s22_time_init
+ .text.s22_delay_us
+                0x0000000008003960       0x18 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+                0x0000000008003960                s22_delay_us
+ .text.clock_init_hsi16_170mhz
+                0x0000000008003978      0x11c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+                0x0000000008003978                clock_init_hsi16_170mhz
+ .text.p2_unexpected_irq
+                0x0000000008003a94        0x8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+                0x0000000008003a94                RTC_Alarm_IRQHandler
+                0x0000000008003a94                EXTI2_IRQHandler
+                0x0000000008003a94                TIM8_TRG_COM_IRQHandler
+                0x0000000008003a94                TIM8_CC_IRQHandler
+                0x0000000008003a94                HRTIM1_Master_IRQHandler
+                0x0000000008003a94                DebugMon_Handler
+                0x0000000008003a94                SPI4_IRQHandler
+                0x0000000008003a94                FDCAN3_IT0_IRQHandler
+                0x0000000008003a94                TIM1_CC_IRQHandler
+                0x0000000008003a94                HRTIM1_FLT_IRQHandler
+                0x0000000008003a94                HRTIM1_TIMF_IRQHandler
+                0x0000000008003a94                USB_HP_IRQHandler
+                0x0000000008003a94                CORDIC_IRQHandler
+                0x0000000008003a94                SysTick_Handler
+                0x0000000008003a94                HRTIM1_TIMD_IRQHandler
+                0x0000000008003a94                PendSV_Handler
+                0x0000000008003a94                DMA2_Channel8_IRQHandler
+                0x0000000008003a94                EXTI3_IRQHandler
+                0x0000000008003a94                I2C3_ER_IRQHandler
+                0x0000000008003a94                EXTI0_IRQHandler
+                0x0000000008003a94                I2C2_EV_IRQHandler
+                0x0000000008003a94                FPU_IRQHandler
+                0x0000000008003a94                FDCAN1_IT1_IRQHandler
+                0x0000000008003a94                TIM1_UP_TIM16_IRQHandler
+                0x0000000008003a94                HRTIM1_TIME_IRQHandler
+                0x0000000008003a94                SPI1_IRQHandler
+                0x0000000008003a94                TIM6_DAC_IRQHandler
+                0x0000000008003a94                HRTIM1_TIMC_IRQHandler
+                0x0000000008003a94                TIM8_UP_IRQHandler
+                0x0000000008003a94                DMA2_Channel2_IRQHandler
+                0x0000000008003a94                DMA1_Channel4_IRQHandler
+                0x0000000008003a94                TIM20_TRG_COM_IRQHandler
+                0x0000000008003a94                USART3_IRQHandler
+                0x0000000008003a94                DMA1_Channel7_IRQHandler
+                0x0000000008003a94                UART5_IRQHandler
+                0x0000000008003a94                ADC3_IRQHandler
+                0x0000000008003a94                TIM4_IRQHandler
+                0x0000000008003a94                DMA2_Channel1_IRQHandler
+                0x0000000008003a94                QUADSPI_IRQHandler
+                0x0000000008003a94                I2C1_EV_IRQHandler
+                0x0000000008003a94                DMA1_Channel6_IRQHandler
+                0x0000000008003a94                UART4_IRQHandler
+                0x0000000008003a94                DMA2_Channel4_IRQHandler
+                0x0000000008003a94                TIM3_IRQHandler
+                0x0000000008003a94                RCC_IRQHandler
+                0x0000000008003a94                TIM20_UP_IRQHandler
+                0x0000000008003a94                DMA1_Channel1_IRQHandler
+                0x0000000008003a94                DMA2_Channel7_IRQHandler
+                0x0000000008003a94                RTC_TAMP_LSECSS_IRQHandler
+                0x0000000008003a94                FMAC_IRQHandler
+                0x0000000008003a94                EXTI15_10_IRQHandler
+                0x0000000008003a94                DMA1_Channel8_IRQHandler
+                0x0000000008003a94                HRTIM1_TIMA_IRQHandler
+                0x0000000008003a94                TIM7_DAC_IRQHandler
+                0x0000000008003a94                FDCAN3_IT1_IRQHandler
+                0x0000000008003a94                TIM5_IRQHandler
+                0x0000000008003a94                UCPD1_IRQHandler
+                0x0000000008003a94                I2C3_EV_IRQHandler
+                0x0000000008003a94                EXTI9_5_IRQHandler
+                0x0000000008003a94                RTC_WKUP_IRQHandler
+                0x0000000008003a94                PVD_PVM_IRQHandler
+                0x0000000008003a94                SPI2_IRQHandler
+                0x0000000008003a94                ADC5_IRQHandler
+                0x0000000008003a94                SVC_Handler
+                0x0000000008003a94                DMA2_Channel5_IRQHandler
+                0x0000000008003a94                CRS_IRQHandler
+                0x0000000008003a94                p2_unexpected_irq
+                0x0000000008003a94                DMA1_Channel5_IRQHandler
+                0x0000000008003a94                USB_LP_IRQHandler
+                0x0000000008003a94                EXTI4_IRQHandler
+                0x0000000008003a94                RNG_IRQHandler
+                0x0000000008003a94                HRTIM1_TIMB_IRQHandler
+                0x0000000008003a94                TIM1_TRG_COM_TIM17_IRQHandler
+                0x0000000008003a94                FDCAN2_IT1_IRQHandler
+                0x0000000008003a94                DMA1_Channel3_IRQHandler
+                0x0000000008003a94                ADC4_IRQHandler
+                0x0000000008003a94                WWDG_IRQHandler
+                0x0000000008003a94                I2C4_EV_IRQHandler
+                0x0000000008003a94                FDCAN2_IT0_IRQHandler
+                0x0000000008003a94                LPUART1_IRQHandler
+                0x0000000008003a94                DMA2_Channel6_IRQHandler
+                0x0000000008003a94                FDCAN1_IT0_IRQHandler
+                0x0000000008003a94                TIM2_IRQHandler
+                0x0000000008003a94                COMP7_IRQHandler
+                0x0000000008003a94                COMP1_2_3_IRQHandler
+                0x0000000008003a94                EXTI1_IRQHandler
+                0x0000000008003a94                USART2_IRQHandler
+                0x0000000008003a94                COMP4_5_6_IRQHandler
+                0x0000000008003a94                TIM20_BRK_IRQHandler
+                0x0000000008003a94                I2C2_ER_IRQHandler
+                0x0000000008003a94                DMA1_Channel2_IRQHandler
+                0x0000000008003a94                TIM8_BRK_IRQHandler
+                0x0000000008003a94                FLASH_IRQHandler
+                0x0000000008003a94                TIM20_CC_IRQHandler
+                0x0000000008003a94                USART1_IRQHandler
+                0x0000000008003a94                SPI3_IRQHandler
+                0x0000000008003a94                I2C1_ER_IRQHandler
+                0x0000000008003a94                FMC_IRQHandler
+                0x0000000008003a94                LPTIM1_IRQHandler
+                0x0000000008003a94                DMAMUX_OVR_IRQHandler
+                0x0000000008003a94                I2C4_ER_IRQHandler
+                0x0000000008003a94                USBWakeUp_IRQHandler
+                0x0000000008003a94                SAI1_IRQHandler
+                0x0000000008003a94                DMA2_Channel3_IRQHandler
+                0x0000000008003a94                TIM1_BRK_TIM15_IRQHandler
+ .text.startup.s5_ccm_text_c_load_
+                0x0000000008003a9c       0xa8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .text.p2_vendor_SystemInit
+                0x0000000008003b44       0x14 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+                0x0000000008003b44                p2_vendor_SystemInit
+ .text.SystemCoreClockUpdate
+                0x0000000008003b58       0x84 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+                0x0000000008003b58                SystemCoreClockUpdate
+ .text.Reset_Handler
+                0x0000000008003bdc       0x50 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+                0x0000000008003bdc                Reset_Handler
+ *(.glue_7)
+ .glue_7        0x0000000008003c2c        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x0000000008003c2c        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x0000000008003c2c        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.init)
+ .init          0x0000000008003c2c        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0000000008003c2c                _init
+ .init          0x0000000008003c30        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ *(.fini)
+ .fini          0x0000000008003c38        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0000000008003c38                _fini
+ .fini          0x0000000008003c3c        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ *fill*         0x0000000008003c44        0x4 
+ .fini.__stub   0x0000000008003c48       0x50 linker stubs
+                0x0000000008003c98                . = ALIGN (0x4)
+                0x0000000008003c98                _etext = .
+
+.vfp11_veneer   0x0000000008003c98        0x0
+ .vfp11_veneer  0x0000000008003c98        0x0 linker stubs
+
+.v4_bx          0x0000000008003c98        0x0
+ .v4_bx         0x0000000008003c98        0x0 linker stubs
+
+.iplt           0x0000000008003c98        0x0
+ .iplt          0x0000000008003c98        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.rodata         0x0000000008003c98       0xd4
+                0x0000000008003c98                . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.g_s4_build_id
+                0x0000000008003c98       0x4e CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000008003c98                g_s4_build_id
+ *fill*         0x0000000008003ce6        0x2 
+ .rodata.k_cfg  0x0000000008003ce8       0x14 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .rodata.CSWTCH.29
+                0x0000000008003cfc       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .rodata.g_s5_ccm_build_id
+                0x0000000008003d0c       0x4d CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+                0x0000000008003d0c                g_s5_ccm_build_id
+ *fill*         0x0000000008003d59        0x3 
+ .rodata.AHBPrescTable
+                0x0000000008003d5c       0x10 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+                0x0000000008003d5c                AHBPrescTable
+                0x0000000008003d6c                . = ALIGN (0x4)
+
+.ARM.extab      0x0000000008003d6c        0x0
+                0x0000000008003d6c                . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x0000000008003d6c                . = ALIGN (0x4)
+
+.ARM            0x0000000008003d6c        0x0
+                0x0000000008003d6c                . = ALIGN (0x4)
+                0x0000000008003d6c                __exidx_start = .
+ *(.ARM.exidx*)
+                0x0000000008003d6c                __exidx_end = .
+                0x0000000008003d6c                . = ALIGN (0x4)
+
+.preinit_array  0x0000000008003d6c        0x0
+                0x0000000008003d6c                . = ALIGN (0x4)
+                0x0000000008003d6c                PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x0000000008003d6c                PROVIDE (__preinit_array_end = .)
+                0x0000000008003d6c                . = ALIGN (0x4)
+
+.init_array     0x0000000008003d6c        0x8
+                0x0000000008003d6c                . = ALIGN (0x4)
+                0x0000000008003d6c                PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x0000000008003d6c        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .init_array    0x0000000008003d70        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+                0x0000000008003d74                PROVIDE (__init_array_end = .)
+                0x0000000008003d74                . = ALIGN (0x4)
+
+.fini_array     0x0000000008003d74        0x4
+                0x0000000008003d74                . = ALIGN (0x4)
+                0x0000000008003d74                PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x0000000008003d74        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0000000008003d78                PROVIDE (__fini_array_end = .)
+                0x0000000008003d78                . = ALIGN (0x4)
+                0x0000000008003d78                _sidata = LOADADDR (.data)
+
+.rel.dyn        0x0000000008003d78        0x0
+ .rel.iplt      0x0000000008003d78        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.data           0x0000000020000000        0x4 load address 0x0000000008003d78
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x0000000020000000        0x4 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+                0x0000000020000000                SystemCoreClock
+                0x0000000020000004                . = ALIGN (0x4)
+                0x0000000020000004                _edata = .
+
+.tm_clone_table
+                0x0000000020000004        0x0 load address 0x0000000008003d7c
+ .tm_clone_table
+                0x0000000020000004        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .tm_clone_table
+                0x0000000020000004        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.igot.plt       0x0000000020000004        0x0 load address 0x0000000008003d7c
+ .igot.plt      0x0000000020000004        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0000000020000004                . = ALIGN (0x4)
+
+.bss            0x0000000020000004      0x414 load address 0x0000000008003d7c
+                0x0000000020000004                _sbss = .
+                0x0000000020000004                __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x0000000020000004       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.bss*)
+ .bss.g_s4_status
+                0x0000000020000020       0xa8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000020000020                g_s4_status
+ .bss.g_s4_cmd  0x00000000200000c8       0x28 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x00000000200000c8                g_s4_cmd
+ .bss.g_s4_adc  0x00000000200000f0       0x68 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x00000000200000f0                g_s4_adc
+ .bss.g_s4_debug
+                0x0000000020000158       0x50 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                0x0000000020000158                g_s4_debug
+ .bss.s_s4      0x00000000200001a8       0xe8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_cal     0x0000000020000290        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_vrefp_v
+                0x0000000020000294        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_adc_seq
+                0x0000000020000298        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_mon     0x000000002000029c       0x28 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_mon_active
+                0x00000000200002c4        0x1 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ *fill*         0x00000000200002c5        0x3 
+ .bss.s_mon_seq
+                0x00000000200002c8        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_tel     0x00000000200002cc       0x68 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_tel_count
+                0x0000000020000334        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_isr_cycles_max
+                0x0000000020000338        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_isr_cycles_last
+                0x000000002000033c        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_seq
+                0x0000000020000340        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_ack_seq
+                0x0000000020000344        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_tag
+                0x0000000020000348        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_type
+                0x000000002000034c        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_arg
+                0x0000000020000350        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_t0  0x0000000020000354        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_result
+                0x0000000020000358        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_req_detail
+                0x000000002000035c        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_stop_seq
+                0x0000000020000360        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_stop_ack
+                0x0000000020000364        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_isr_running
+                0x0000000020000368        0x1 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_wdg_on  0x0000000020000369        0x1 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ *fill*         0x000000002000036a        0x2 
+ .bss.s_st      0x000000002000036c       0xa8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .bss.s_pub_seq
+                0x0000000020000414        0x4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ *(COMMON)
+                0x0000000020000418                . = ALIGN (0x4)
+                0x0000000020000418                _ebss = .
+                0x0000000020000418                __bss_end__ = _ebss
+
+._user_heap_stack
+                0x0000000020000418      0x600 load address 0x0000000008003d7c
+                0x0000000020000418                . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x0000000020000618                . = (. + _Min_Heap_Size)
+ *fill*         0x0000000020000418      0x200 
+                0x0000000020000a18                . = (. + _Min_Stack_Size)
+ *fill*         0x0000000020000618      0x400 
+                0x0000000020000a18                . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x0000000000000000       0x30
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x0000000000000000       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x000000000000001e       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x0000000000000052       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .ARM.attributes
+                0x0000000000000086       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .ARM.attributes
+                0x00000000000000ba       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .ARM.attributes
+                0x00000000000000ee       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .ARM.attributes
+                0x0000000000000122       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .ARM.attributes
+                0x0000000000000156       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .ARM.attributes
+                0x000000000000018a       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .ARM.attributes
+                0x00000000000001be       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .ARM.attributes
+                0x00000000000001f2       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .ARM.attributes
+                0x0000000000000226       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .ARM.attributes
+                0x000000000000025a       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .ARM.attributes
+                0x000000000000028e       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .ARM.attributes
+                0x00000000000002c2       0x34 fw/libp2_stage1_cl.a(meas.c.obj)
+ .ARM.attributes
+                0x00000000000002f6       0x34 fw/libp2_stage1_cl.a(fault.c.obj)
+ .ARM.attributes
+                0x000000000000032a       0x34 fw/libp2_stage1_cl.a(converter.c.obj)
+ .ARM.attributes
+                0x000000000000035e       0x34 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .ARM.attributes
+                0x0000000000000392       0x34 fw/libp2_stage1_cl.a(pi.c.obj)
+ .ARM.attributes
+                0x00000000000003c6       0x34 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .ARM.attributes
+                0x00000000000003fa       0x21 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .ARM.attributes
+                0x000000000000041b       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x000000000000044f       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x000000000000046b       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x000000000000049d       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0000000000000001                ASSERT (((ORIGIN (RAM) + LENGTH (RAM)) <= P2_CCM_ALIAS_BASE), S5-03C: RAM region reaches into the CCM SRAM alias 0x20018000)
+                0x0000000000000001                ASSERT ((_estack <= P2_CCM_ALIAS_BASE), S5-03C: initial MSP inside the CCM SRAM alias)
+                0x0000000000000001                ASSERT ((_estack == 0x20018000), S5-03C: initial MSP is not the end of SRAM2)
+                0x0000000000000001                ASSERT (((_edata <= P2_CCM_ALIAS_BASE) && (_ebss <= P2_CCM_ALIAS_BASE)), S5-03C: .data/.bss inside the CCM SRAM alias)
+                0x0000000000000001                ASSERT (((ADDR (._user_heap_stack) + SIZEOF (._user_heap_stack)) <= _estack), S5-03C: heap + minimum stack do not fit below the initial MSP)
+                0x0000000000000001                ASSERT ((_ebss <= ((_estack - _Min_Stack_Size) - _Min_Heap_Size)), S5-03C: .bss overlaps the reserved heap/stack)
+                0x0000000000000001                ASSERT ((_sccm_text == ORIGIN (CCMSRAM)), S5-03C: CCM code does not start at 0x10000000)
+                0x0000000000000001                ASSERT ((_eccm_text <= (ORIGIN (CCMSRAM) + LENGTH (CCMSRAM))), S5-03C: CCM code exceeds 32 KB)
+                0x0000000000000001                ASSERT (((ORIGIN (CCMSRAM) == 0x10000000) && (LENGTH (CCMSRAM) == 0x8000)), S5-03C: CCM region changed)
+OUTPUT(p2_s4_integration_ccm_diag_c_fw.elf elf32-littlearm)
+LOAD linker stubs
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .comment       0x0000000000000033       0x34 fw/libp2_stage1_cl.a(meas.c.obj)
+ .comment       0x0000000000000033       0x34 fw/libp2_stage1_cl.a(fault.c.obj)
+ .comment       0x0000000000000033       0x34 fw/libp2_stage1_cl.a(converter.c.obj)
+ .comment       0x0000000000000033       0x34 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .comment       0x0000000000000033       0x34 fw/libp2_stage1_cl.a(pi.c.obj)
+ .comment       0x0000000000000033       0x34 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.debug_info     0x0000000000000000     0xd528
+ .debug_info    0x0000000000000000     0x2d09 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_info    0x0000000000002d09     0x253e CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_info    0x0000000000005247      0x77f CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_info    0x00000000000059c6      0x3a9 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .debug_info    0x0000000000005d6f      0x9e9 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_info    0x0000000000006758     0x1726 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_info    0x0000000000007e7e      0x744 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_info    0x00000000000085c2      0x2bf CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_info    0x0000000000008881      0x4f3 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_info    0x0000000000008d74      0x842 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_info    0x00000000000095b6       0xa5 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .debug_info    0x000000000000965b      0x4f0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_info    0x0000000000009b4b      0xa5f fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_info    0x000000000000a5aa      0xd73 fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_info    0x000000000000b31d      0xe63 fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_info    0x000000000000c180      0x49b fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_info    0x000000000000c61b      0x816 fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_info    0x000000000000ce31      0x595 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_info    0x000000000000d3c6       0x22 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .debug_info    0x000000000000d3e8      0x11a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .debug_info    0x000000000000d502       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+
+.debug_abbrev   0x0000000000000000     0x2388
+ .debug_abbrev  0x0000000000000000      0x499 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_abbrev  0x0000000000000499      0x398 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_abbrev  0x0000000000000831      0x1bb CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_abbrev  0x00000000000009ec       0xcf CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .debug_abbrev  0x0000000000000abb      0x1ef CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_abbrev  0x0000000000000caa      0x366 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_abbrev  0x0000000000001010      0x17f CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_abbrev  0x000000000000118f      0x102 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_abbrev  0x0000000000001291      0x1c4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_abbrev  0x0000000000001455      0x18d CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_abbrev  0x00000000000015e2       0x73 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .debug_abbrev  0x0000000000001655      0x1ab CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_abbrev  0x0000000000001800      0x220 fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_abbrev  0x0000000000001a20      0x205 fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_abbrev  0x0000000000001c25      0x1e5 fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_abbrev  0x0000000000001e0a      0x186 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_abbrev  0x0000000000001f90      0x1ed fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_abbrev  0x000000000000217d      0x119 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_abbrev  0x0000000000002296       0x12 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .debug_abbrev  0x00000000000022a8       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .debug_abbrev  0x0000000000002374       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+
+.debug_loc      0x0000000000000000     0x8cba
+ .debug_loc     0x0000000000000000      0xc00 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_loc     0x0000000000000c00     0x2415 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_loc     0x0000000000003015      0x58e CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_loc     0x00000000000035a3      0x46c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_loc     0x0000000000003a0f      0x8a3 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_loc     0x00000000000042b2       0x5a CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_loc     0x000000000000430c       0x4f CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_loc     0x000000000000435b      0x409 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_loc     0x0000000000004764      0x368 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_loc     0x0000000000004acc       0xec CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_loc     0x0000000000004bb8     0x10e1 fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_loc     0x0000000000005c99     0x14cb fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_loc     0x0000000000007164      0xafb fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_loc     0x0000000000007c5f      0x4ad fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_loc     0x000000000000810c      0xa37 fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_loc     0x0000000000008b43       0xbd fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_loc     0x0000000000008c00       0xba /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+
+.debug_aranges  0x0000000000000000      0x508
+ .debug_aranges
+                0x0000000000000000       0xb8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_aranges
+                0x00000000000000b8       0x40 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_aranges
+                0x00000000000000f8       0x40 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_aranges
+                0x0000000000000138       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .debug_aranges
+                0x0000000000000158       0x38 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_aranges
+                0x0000000000000190       0x40 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_aranges
+                0x00000000000001d0       0x58 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_aranges
+                0x0000000000000228       0x30 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_aranges
+                0x0000000000000258       0x60 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_aranges
+                0x00000000000002b8       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_aranges
+                0x00000000000002d8       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .debug_aranges
+                0x00000000000002f8       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_aranges
+                0x0000000000000318       0x40 fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_aranges
+                0x0000000000000358       0x50 fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_aranges
+                0x00000000000003a8       0x28 fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_aranges
+                0x00000000000003d0       0x40 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_aranges
+                0x0000000000000410       0x68 fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_aranges
+                0x0000000000000478       0x28 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_aranges
+                0x00000000000004a0       0x28 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .debug_aranges
+                0x00000000000004c8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .debug_aranges
+                0x00000000000004e8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+
+.debug_ranges   0x0000000000000000     0x16d8
+ .debug_ranges  0x0000000000000000      0x250 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_ranges  0x0000000000000250      0x470 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_ranges  0x00000000000006c0      0x148 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_ranges  0x0000000000000808       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .debug_ranges  0x0000000000000818       0x78 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_ranges  0x0000000000000890      0x400 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_ranges  0x0000000000000c90       0x60 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_ranges  0x0000000000000cf0       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_ranges  0x0000000000000d10       0x88 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_ranges  0x0000000000000d98       0xf8 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_ranges  0x0000000000000e90       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .debug_ranges  0x0000000000000ea0       0x10 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_ranges  0x0000000000000eb0      0x298 fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_ranges  0x0000000000001148      0x238 fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_ranges  0x0000000000001380      0x178 fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_ranges  0x00000000000014f8       0x70 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_ranges  0x0000000000001568      0x138 fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_ranges  0x00000000000016a0       0x18 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_ranges  0x00000000000016b8       0x20 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+
+.debug_line     0x0000000000000000     0x77d9
+ .debug_line    0x0000000000000000     0x172d CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_line    0x000000000000172d     0x1637 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_line    0x0000000000002d64      0x4a1 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_line    0x0000000000003205      0x186 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .debug_line    0x000000000000338b      0x495 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_line    0x0000000000003820      0x86d CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_line    0x000000000000408d      0x398 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_line    0x0000000000004425      0x1b2 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_line    0x00000000000045d7      0x4ac CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_line    0x0000000000004a83      0x306 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_line    0x0000000000004d89       0xee CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .debug_line    0x0000000000004e77      0x2cd CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_line    0x0000000000005144      0x637 fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_line    0x000000000000577b      0x903 fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_line    0x000000000000607e      0x7d4 fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_line    0x0000000000006852      0x3f4 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_line    0x0000000000006c46      0x6a4 fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_line    0x00000000000072ea      0x225 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_line    0x000000000000750f       0xd4 fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+ .debug_line    0x00000000000075e3      0x138 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+ .debug_line    0x000000000000771b       0xbe /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+
+.debug_str      0x0000000000000000     0x2daf
+ .debug_str     0x0000000000000000     0x127b CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+                                       0x13b1 (size before relaxing)
+ .debug_str     0x000000000000127b      0x41c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+                                        0xbf6 (size before relaxing)
+ .debug_str     0x0000000000001697       0x4f CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+                                        0x481 (size before relaxing)
+ .debug_str     0x00000000000016e6       0x65 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+                                        0x38a (size before relaxing)
+ .debug_str     0x000000000000174b       0x82 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+                                        0x7ce (size before relaxing)
+ .debug_str     0x00000000000017cd      0x8dd CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+                                        0xd76 (size before relaxing)
+ .debug_str     0x00000000000020aa       0x7d CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+                                        0x4cd (size before relaxing)
+ .debug_str     0x0000000000002127      0x110 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+                                        0x2f0 (size before relaxing)
+ .debug_str     0x0000000000002237       0x85 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+                                        0x416 (size before relaxing)
+ .debug_str     0x00000000000022bc      0x14c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+                                        0x46b (size before relaxing)
+ .debug_str     0x0000000000002408       0x7c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+                                        0x21d (size before relaxing)
+ .debug_str     0x0000000000002484       0xc7 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+                                        0x3f8 (size before relaxing)
+ .debug_str     0x000000000000254b      0x102 fw/libp2_stage1_cl.a(meas.c.obj)
+                                        0x39c (size before relaxing)
+ .debug_str     0x000000000000264d       0xa6 fw/libp2_stage1_cl.a(fault.c.obj)
+                                        0x536 (size before relaxing)
+ .debug_str     0x00000000000026f3      0x159 fw/libp2_stage1_cl.a(converter.c.obj)
+                                        0x8be (size before relaxing)
+ .debug_str     0x000000000000284c       0x99 fw/libp2_stage1_cl.a(ramp.c.obj)
+                                        0x30e (size before relaxing)
+ .debug_str     0x00000000000028e5       0xe1 fw/libp2_stage1_cl.a(pi.c.obj)
+                                        0x39a (size before relaxing)
+ .debug_str     0x00000000000029c6      0x14a fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+                                        0x419 (size before relaxing)
+ .debug_str     0x0000000000002b10       0x7f fw/libst_device_s4.a(startup_stm32g474xx.s.obj)
+                                         0xd8 (size before relaxing)
+ .debug_str     0x0000000000002b8f      0x16a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)
+                                        0x20b (size before relaxing)
+ .debug_str     0x0000000000002cf9       0xb6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-memcpy.o)
+
+.debug_frame    0x0000000000000000      0xa6c
+ .debug_frame   0x0000000000000000      0x268 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+ .debug_frame   0x0000000000000268       0xf4 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+ .debug_frame   0x000000000000035c       0x80 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+ .debug_frame   0x00000000000003dc       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+ .debug_frame   0x00000000000003fc       0x84 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+ .debug_frame   0x0000000000000480       0x8c CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+ .debug_frame   0x000000000000050c       0xb0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+ .debug_frame   0x00000000000005bc       0x40 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+ .debug_frame   0x00000000000005fc       0xa0 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+ .debug_frame   0x000000000000069c       0x30 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+ .debug_frame   0x00000000000006cc       0x20 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+ .debug_frame   0x00000000000006ec       0x30 CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+ .debug_frame   0x000000000000071c       0x7c fw/libp2_stage1_cl.a(meas.c.obj)
+ .debug_frame   0x0000000000000798       0xa8 fw/libp2_stage1_cl.a(fault.c.obj)
+ .debug_frame   0x0000000000000840       0x9c fw/libp2_stage1_cl.a(converter.c.obj)
+ .debug_frame   0x00000000000008dc       0x60 fw/libp2_stage1_cl.a(ramp.c.obj)
+ .debug_frame   0x000000000000093c       0xd4 fw/libp2_stage1_cl.a(pi.c.obj)
+ .debug_frame   0x0000000000000a10       0x30 fw/libst_device_s4.a(system_stm32g4xx.c.obj)
+ .debug_frame   0x0000000000000a40       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(lib_a-init.o)

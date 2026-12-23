@@ -1,0 +1,13 @@
+Negative linker tests (S5-03C assertions), 2026-12-21T14:01:13Z
+neg_ram: RAM LENGTH 128K; neg_msp: _estack = 0x20020000
+== neg_ram
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/bin/ld: S5-03C: RAM region reaches into the CCM SRAM alias 0x20018000
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/bin/ld: S5-03C: initial MSP inside the CCM SRAM alias
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/bin/ld: S5-03C: initial MSP is not the end of SRAM2
+collect2: error: ld returned 1 exit status
+ld exit=1
+== neg_msp
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/bin/ld: S5-03C: initial MSP inside the CCM SRAM alias
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/bin/ld: S5-03C: initial MSP is not the end of SRAM2
+collect2: error: ld returned 1 exit status
+ld exit=1

@@ -1,0 +1,13 @@
+--- /tmp/claude-1000/orig/p3_app.c	2026-12-23 11:27:29.551026830 +0800
++++ firmware/integration/p3_app.c	2026-12-23 11:32:12.362997423 +0800
+@@ -217,6 +217,10 @@
+     if (ok) {
+         app->restarts++;
+         app->bcl_seen = 0u;
++        /* gbt_node_restart_session() re-initializes the node (connected = 0, step IDLE); start the
++         * new session exactly as p3_app_init() does. The output command stays disabled and the
++         * adapter stays DISARMED: only an operator ARM permits a later start. */
++        gbt_node_set_connected(&app->node, 1u, app->now_ms);
+     }
+     p3_app_event(app, P3_EV_RESTART, 0u, (uint16_t)(ok ? 0u : 1u), 0u);
+     return ok;

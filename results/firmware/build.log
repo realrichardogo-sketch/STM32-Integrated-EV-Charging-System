@@ -1,0 +1,93 @@
+[1/1] Cleaning all built files...
+Cleaning... 0 files.
+[1/57] Building C object CMakeFiles/p3_system.dir/p2/Stage2_STM32_Drivers/Stage2_FW/third_party/stm32cubeg4/device/system_stm32g4xx.c.obj
+[2/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/common/gbt_types.c.obj
+[3/57] Building C object CMakeFiles/p2_stage1_cl.dir/p2/Stage1_SW_Simulation/Stage1_SW/src/ramp.c.obj
+[4/57] Building C object CMakeFiles/p2_stage1_cl.dir/p2/Stage1_SW_Simulation/Stage1_SW/src/pi.c.obj
+[5/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj
+[6/57] Building C object CMakeFiles/p2_stage1_cl.dir/p2/Stage1_SW_Simulation/Stage1_SW/src/converter.c.obj
+[7/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Core/Src/fdcan.c.obj
+[8/57] Building C object CMakeFiles/p2_stage1_cl.dir/p2/Stage1_SW_Simulation/Stage1_SW/src/meas.c.obj
+[9/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+[10/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
+[11/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+[12/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_outbox.c.obj
+[13/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj
+[14/57] Building C object CMakeFiles/p2_stage1_cl.dir/p2/Stage1_SW_Simulation/Stage1_SW/src/fault.c.obj
+[15/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_timer.c.obj
+[16/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_ring.c.obj
+[17/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_id.c.obj
+[18/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_bits.c.obj
+[19/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
+[20/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_safety.c.obj
+[21/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/ports/common/gbt_spsc.c.obj
+[22/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+[23/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj
+[24/57] Linking C static library libp2_stage1_cl.a
+-- Portability check PASSED: /home/jiatu/projects/project3/build/fw/libp2_stage1_cl.a has no external symbols outside the archive (no soft-double, no libc/libm).
+[25/57] Building C object CMakeFiles/p3_fw.dir/p1/Project1_G474/Core/Src/stm32g4xx_hal_msp.c.obj
+[26/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj
+[27/57] Building C object CMakeFiles/p3_fw.dir/integration/p3_hal_glue.c.obj
+[28/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_vehicle_sm.c.obj
+[29/57] Building C object CMakeFiles/p3_fw.dir/integration/p3_uart.c.obj
+[30/57] Building C object CMakeFiles/p3_fw.dir/integration/p3_meas.c.obj
+[31/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_charger_sm.c.obj
+[32/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_codec_ext.c.obj
+[33/57] Building C object CMakeFiles/p3_fw.dir/integration/p3_evlog.c.obj
+[34/57] Building C object CMakeFiles/p3_fw.dir/integration/p3_app.c.obj
+[35/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/app/gbt_integration.c.obj
+[36/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+[37/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_tp.c.obj
+[38/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_node.c.obj
+[39/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+[40/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+[41/57] Building C object CMakeFiles/p3_fw.dir/p3_vectors.c.obj
+[42/57] Building ASM object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/third_party/stm32cubeg4/startup/startup_stm32g474xx.s.obj
+[43/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+[44/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+[45/57] Building C object CMakeFiles/p1_hal.dir/p1/Project1_G474/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c.obj
+[46/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/protocol/gbt_codec.c.obj
+[47/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+[48/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/diag/s5_ccm_c/s5_ccm_text_c.c.obj
+[49/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+[50/57] Linking C static library libp1_hal.a
+[51/57] Building C object CMakeFiles/p1_core.dir/p1/Project1_SharedCore/ports/stm32/g474/port_g474.c.obj
+[52/57] Linking C static library libp1_core.a
+[53/57] Building C object CMakeFiles/p3_fw.dir/integration/main_p3.c.obj
+[54/57] Building C object CMakeFiles/p3_fw.dir/p2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+[55/57] Building C object CMakeFiles/p3_fw.dir/integration/output_p2.c.obj
+[56/57] Building C object CMakeFiles/p3_fw.dir/integration/p3_diag.c.obj
+[57/57] Linking C executable p3_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:       10024 B        32 KB     30.59%
+             RAM:       13704 B        96 KB     13.94%
+             ROM:       55172 B       512 KB     10.52%
+/home/jiatu/projects/project3/build/fw/p3_fw.elf  :
+section               size        addr
+.isr_vector            472   134217728
+.ccmram_text         10024   268435456
+.text                41824   134228224
+.rodata               2828   134270048
+.ARM.extab               0   134272876
+.ARM                     0   134272876
+.preinit_array           0   134272876
+.init_array              8   134272876
+.fini_array              4   134272884
+.data                   12   536870912
+.bss                  9084   536870924
+._user_heap_stack     4608   536880008
+.ARM.attributes         48           0
+.comment                51           0
+.debug_info         233032           0
+.debug_abbrev        30890           0
+.debug_loc          137610           0
+.debug_aranges        5440           0
+.debug_ranges        21128           0
+.debug_line         113616           0
+.debug_str           35006           0
+.debug_frame         15188           0
+Total               660873
+
+
+-- S5-03 placement: 38 per-tick functions in CCM SRAM; start-up/main code in flash
+-- S5-03C memory map: MSP=0x20018000, Reset=0x8006fcd, ADC1_2=0x10000059; RAM sections below 0x20018000

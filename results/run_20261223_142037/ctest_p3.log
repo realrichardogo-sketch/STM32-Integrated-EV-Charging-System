@@ -1,0 +1,86 @@
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/host/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/host/DartConfiguration.tcl
+Test project /home/jiatu/projects/project3/build/host
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: test_p3_unit
+
+1: Test command: /home/jiatu/projects/project3/build/host/test_p3_unit
+1: Test timeout computed to be: 10000000
+1: test_rounding                                    ok
+1: test_ccs_current_encoding                        ok
+1: test_allowlist_and_envelope                      ok
+1: test_refusals                                    ok
+1: test_start_sequence_and_repeat                   ok
+1: test_stop_during_pending_start                   ok
+1: test_reject_fault_clear                          ok
+1: test_conv_fault_and_p2_clear                     ok
+1: test_supervision                                 ok
+1: test_meas_timestamp_order                        ok
+1: test_bcl_change_without_new_command              ok
+1: test_run_time_limit                              ok
+1: test_operator_stop                               ok
+1: test_feedback                                    ok
+1: test_meas_from_status                            ok
+1: test_evlog_wrap                                  ok
+1: test_freeze_and_persist                          ok
+1: test_p3_unit: 411 checks, 0 failures
+1/3 Test #1: test_p3_unit .....................   Passed    0.00 sec
+test 2
+    Start 2: test_p3_session
+
+2: Test command: /home/jiatu/projects/project3/build/host/test_p3_session
+2: Test timeout computed to be: 10000000
+2:   normal: CCS frames 12, off 2 ms after BST, vload 1.999 V, iout 0 mA
+2:   restart: second session CHM 1, refusals 1 (NOT_ARMED), final phase 7
+2:   restart: third (armed) session vload 1.999 V, END
+2: test_normal_session                              ok
+2: test_unarmed_session                             ok
+2: test_restart_rejected                            ok
+2:   BCL timeout: output off 998 ms after the last BCL
+2: test_bcl_timeout                                 ok
+2: test_hw_overcurrent                              ok
+2:   load short: adapter faults 0x2, converter latched 0x48
+2: test_load_overcurrent                            ok
+2: test_uart_stop                                   ok
+2: test_can_failures                                ok
+2: test_isr_stall_and_meas                          ok
+2:   demand 5000 mV / 500 mA: refusal CLAMPED, CST 100
+2:   demand 2100 mV / 500 mA: refusal CLAMPED, CST 100
+2:   demand 1900 mV / 500 mA: refusal NONE, CST 100
+2:   demand 2000 mV / 200 mA: refusal CURRENT, CST 100
+2: test_out_of_range                                ok
+2:   demand change 2 V -> 5 V (sim): vload 4.999 V, CCS 50 x0.1 V
+2: test_demand_change                               ok
+2: test_diag                                        ok
+2: test_p3_session: 180 checks, 0 failures
+2/3 Test #2: test_p3_session ..................   Passed   12.46 sec
+test 3
+    Start 3: test_p3_f103b_compat
+
+3: Test command: /home/jiatu/projects/project3/build/host/test_p3_f103b_compat
+3: Test timeout computed to be: 10000000
+3: test_static_profile                              ok
+3:   TC01: CCS 20 x0.1 V / 2 x0.1 A, BCL 41 frames, END on both nodes
+3: test_tc01_normal                                 ok
+3: test_tc02_vehicle_stop                           ok
+3: test_tc03_charger_stop                           ok
+3:   TC04: output off 1001 ms after the last BCL; 20 BCL frames dropped by the vehicle
+3: test_tc04_bcl_dropout                            ok
+3:   TC05a 5 V demand: refused CLAMPED, CST 100, converter starts 0
+3:   TC05b 200 mA demand: refused CURRENT, CST 100, converter starts 0
+3:   TC05c CC mode: refused MODE_CC, CST 100, converter starts 0
+3: test_tc05_unsupported                            ok
+3: test_tc06_demand_change_default_profile          ok
+3: test_unarmed_and_unknown                         ok
+3: test_p3_f103b_compat: 94 checks, 0 failures
+3/3 Test #3: test_p3_f103b_compat .............   Passed    7.61 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =  20.08 sec

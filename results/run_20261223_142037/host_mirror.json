@@ -1,0 +1,19 @@
+{
+ "target": "mirror",
+ "results": [
+  {
+   "id": "H-MIRROR",
+   "name": "Project 1 regression tests the integrated shared-core files (41 symlinks)",
+   "category": "static",
+   "environment": "host",
+   "firmware": "-",
+   "preconditions": "-",
+   "input": "-",
+   "expected": "every harness file resolves to firmware/p1/Project1_SharedCore",
+   "observed": "PASS",
+   "status": "PASS",
+   "failure_reason": "",
+   "evidence": "docs/reference/p1/SYMLINKS.txt"
+  }
+ ]
+}

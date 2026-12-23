@@ -1,0 +1,27 @@
+Stage2_FW/build/s5-ccm-c-diag-release/p2_s4_integration_ccm_diag_c_fw.elf  :
+section               size        addr
+.isr_vector            472   134217728
+.ccmram_text         10008   268435456
+.text                 5032   134228208
+.rodata                212   134233240
+.ARM.extab               0   134233452
+.ARM                     0   134233452
+.preinit_array           0   134233452
+.init_array              8   134233452
+.fini_array              4   134233460
+.data                    4   536870912
+.bss                  1044   536870916
+._user_heap_stack     1536   536871960
+.ARM.attributes         48           0
+.comment                51           0
+.debug_info          54568           0
+.debug_abbrev         9096           0
+.debug_loc           36026           0
+.debug_aranges        1288           0
+.debug_ranges         5848           0
+.debug_line          30681           0
+.debug_str           11695           0
+.debug_frame          2668           0
+Total               170289
+
+

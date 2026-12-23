@@ -1,0 +1,164 @@
+{
+ "generated": "2026-12-23T14:16:05",
+ "run": "results/hw_20261223_141530",
+ "firmware": {
+  "id": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0",
+  "elf_sha256": "394e9ca69f613e381898a5aee581595af023a89f97083ea1e2ab0b61e0b02109",
+  "hex_sha256": "868591c4dca1714832576ff06536c10bbdafeaa7808eb4d5b63815830742a19f",
+  "bin_sha256": "561f9a261f2862d988a004c544d1a5baab9f8b9dc3b863b227a8e8af8e3cdf94",
+  "map_sha256": "16395225c641f191adf16f7605a0f685b428d1265e3881a915c40eca1ea3a340",
+  "bin_bytes": 55172,
+  "toolchain": "arm-none-eabi-gcc (15:10.3-2021.07-4) 10.3.1 20210621 (release)"
+ },
+ "sources": [],
+ "summary": {
+  "hw_comm": {
+   "NOT RUN": 2
+  },
+  "hw_power": {
+   "NOT RUN": 8
+  }
+ },
+ "results": [
+  {
+   "id": "HW3-P1",
+   "name": "G474 passive diagnostics (three-board bench)",
+   "category": "hw_comm",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-P2",
+   "name": "Unarmed session with the F103 B tc01 vehicle (no output)",
+   "category": "hw_comm",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC01",
+   "name": "TC01 with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC02",
+   "name": "TC02 with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC03",
+   "name": "TC03 with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC04",
+   "name": "TC04 with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC05A",
+   "name": "TC05A with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC05B",
+   "name": "TC05B with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC05C",
+   "name": "TC05C with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  },
+  {
+   "id": "HW3-TC06",
+   "name": "TC06 with the F103 B vehicle at 2.0 V",
+   "category": "hw_power",
+   "environment": "NUCLEO-G474RE + Buck Rev B (owner)",
+   "firmware": "p3_fw",
+   "preconditions": "owner-operated bench",
+   "input": "-",
+   "expected": "see docs/HARDWARE_HANDOVER.md",
+   "observed": "-",
+   "status": "NOT RUN",
+   "failure_reason": "no hardware run in this session (not authorized / not executed)",
+   "evidence": "-"
+  }
+ ]
+}

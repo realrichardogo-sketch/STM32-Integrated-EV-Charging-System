@@ -1,0 +1,22 @@
+
+========== CLEAR ==========
+OK CLEAR result=PENDING
+
+
+========== STATUS ==========
+D P1 phase=7 step=42 stop=0 out_state=0 inhibit=1 cmd_seq=1 cmd_en=0 cmd_mv=0 cmd_ma=0 timeouts=1 out_fail=0 rx_ovf=0 tx_disc=0 stop_req=0
+D AD state=OFF faults=0x00000000 detail=0x00000000 ref=NONE refusals=0 armed=0 arm_mv=0 target_mv=0 ilim_ma=0 starts=0 stops=0 conv_cmd=3 conv_res=1 vmask=0x00000001
+D CONV conv=0 mode=0 run=0 vin_mv=11945 vout_mv=0 vout_meas_mv=0 iout_ma=0 duty_x1e4=0 flt=0x00000000 present=0x00000000 prim=0 stop=0 moe=0 bif=0 comp1=0 valid=1 age_ms=0 seq=1388551
+D CAN state=1 tec=0 rec=0 rx_ovf_sw=0 rx_ovf_hw=0 rx_invalid=0 tx_error=0 bus_off_ev=0 rx=0 tx=64 tx_conf=64 tx_dropped=0
+D SYS t_ms=138857 isr_max=2000 isr_last=1670 isr_off=2000 isr_en=0 isr_up=0 isr_n=1388554 reset=0x04000000 wdg=1 halt=0 init_err=0x00000000 stack_free=86964 nvic_ok=1 uart_rxovf=0 uart_rxerr=0 uart_txdrop=0 b1=0 events=24 out_en=0
+OK STATUS
+
+
+========== FAULT ==========
+D FAULT ad_faults=0x00000000 ad_detail=0x00000000 ad_state=OFF last_ref=NONE conv_latched=0x00000000 conv_present=0x00000000 conv_primary=0 conv_stop=0 bif=0 comp1=0 freeze=0 freeze_count=0 clear=OK
+OK FAULT
+
+
+========== FREEZE ==========
+OK FREEZE valid=0
+

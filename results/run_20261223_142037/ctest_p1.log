@@ -1,0 +1,290 @@
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/p1_regression/DartConfiguration.tcl
+Parse Config file:/home/jiatu/projects/project3/build/p1_regression/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/p1_regression/DartConfiguration.tcl
+Parse Config file:/home/jiatu/projects/project3/build/p1_regression/DartConfiguration.tcl
+Test project /home/jiatu/projects/project3/build/p1_regression
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start  1: bootstrap_smoke
+
+1: Test command: /home/jiatu/projects/project3/build/p1_regression/bootstrap_smoke
+1: Test timeout computed to be: 1500
+1: Bootstrap smoke test passed.
+ 1/30 Test  #1: bootstrap_smoke ..................   Passed    0.00 sec
+test 2
+      Start  2: test_ring
+
+2: Test command: /home/jiatu/projects/project3/build/p1_regression/test_ring
+2: Test timeout computed to be: 1500
+2: test_ring: 33 checks, 0 failures
+ 2/30 Test  #2: test_ring ........................   Passed    0.00 sec
+test 3
+      Start  3: test_outbox
+
+3: Test command: /home/jiatu/projects/project3/build/p1_regression/test_outbox
+3: Test timeout computed to be: 1500
+3: test_outbox: 225 checks, 0 failures
+ 3/30 Test  #3: test_outbox ......................   Passed    0.00 sec
+test 4
+      Start  4: test_timer
+
+4: Test command: /home/jiatu/projects/project3/build/p1_regression/test_timer
+4: Test timeout computed to be: 1500
+4: test_timer: 26 checks, 0 failures
+ 4/30 Test  #4: test_timer .......................   Passed    0.00 sec
+test 5
+      Start  5: test_id
+
+5: Test command: /home/jiatu/projects/project3/build/p1_regression/test_id
+5: Test timeout computed to be: 1500
+5: test_id: 203 checks, 0 failures
+ 5/30 Test  #5: test_id ..........................   Passed    0.00 sec
+test 6
+      Start  6: test_codec
+
+6: Test command: /home/jiatu/projects/project3/build/p1_regression/test_codec
+6: Test timeout computed to be: 1500
+6: test_codec: 122 checks, 0 failures
+ 6/30 Test  #6: test_codec .......................   Passed    0.00 sec
+test 7
+      Start  7: test_bits
+
+7: Test command: /home/jiatu/projects/project3/build/p1_regression/test_bits
+7: Test timeout computed to be: 1500
+7: test_bits: 16 checks, 0 failures
+ 7/30 Test  #7: test_bits ........................   Passed    0.00 sec
+test 8
+      Start  8: test_codec_ext
+
+8: Test command: /home/jiatu/projects/project3/build/p1_regression/test_codec_ext
+8: Test timeout computed to be: 1500
+8: test_codec_ext: 71 checks, 0 failures
+ 8/30 Test  #8: test_codec_ext ...................   Passed    0.00 sec
+test 9
+      Start  9: test_tp
+
+9: Test command: /home/jiatu/projects/project3/build/p1_regression/test_tp
+9: Test timeout computed to be: 1500
+9: test_tp: 348 checks, 0 failures
+ 9/30 Test  #9: test_tp ..........................   Passed    0.00 sec
+test 10
+      Start 10: test_hal_fake
+
+10: Test command: /home/jiatu/projects/project3/build/p1_regression/test_hal_fake
+10: Test timeout computed to be: 1500
+10: test_hal_fake: 152 checks, 0 failures
+10/30 Test #10: test_hal_fake ....................   Passed    0.00 sec
+test 11
+      Start 11: test_sil_infra
+
+11: Test command: /home/jiatu/projects/project3/build/p1_regression/test_sil_infra
+11: Test timeout computed to be: 1500
+11: test_sil_infra: 40 checks, 0 failures
+11/30 Test #11: test_sil_infra ...................   Passed    0.00 sec
+test 12
+      Start 12: test_sil_session
+
+12: Test command: /home/jiatu/projects/project3/build/p1_regression/test_sil_session
+12: Test timeout computed to be: 1500
+12: SIL normal session + vehicle stop (order 0): T-1 latency 1 ms
+12: SIL first BRM/BCP/BCS sessions (order 0): DT 7/2/2 = 11, CTS 1/1/1, EOM 1/1/1
+12: SIL driver acceptance (order 0): vehicle TP.DT 27 TP.CM 11, charger TP.CM 22, all frames vehicle 93 charger 76
+12: SIL TP statistics (order 0): sessions 11 (BRM 1, BCP 1, BCS 9), DT 27, RTS/CTS/EOM 11/11/11, completions tx 11 rx 11, aborts 0, timeouts 0, charger output shutdowns 1
+12: SIL C2.4 (order 0): charger steps 2 3 4 5 7 8 9 10 13 41; vehicle steps 22 23 25 26 29 30 31 32 33 41
+12: SIL C2.4 (order 0): completions charger rx BRM/BCP/BCS/other 1/1/9/0, vehicle tx 1/1/9/0; BRM snapshot 49 B identical; max DT interval tx 10 rx 10 ms; max session tx 62 rx 61 ms; event log entries charger 81 vehicle 81
+12: SIL FI-04 vehicle stop (BST): shutdowns 1, seq 3, T0 102766, T1 102767, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL normal session + vehicle stop (order 1): T-1 latency 0 ms
+12: SIL first BRM/BCP/BCS sessions (order 1): DT 7/2/2 = 11, CTS 1/1/1, EOM 1/1/1
+12: SIL driver acceptance (order 1): vehicle TP.DT 27 TP.CM 11, charger TP.CM 22, all frames vehicle 93 charger 76
+12: SIL TP statistics (order 1): sessions 11 (BRM 1, BCP 1, BCS 9), DT 27, RTS/CTS/EOM 11/11/11, completions tx 11 rx 11, aborts 0, timeouts 0, charger output shutdowns 1
+12: SIL C2.4 (order 1): charger steps 2 3 4 5 7 8 9 10 13 41; vehicle steps 22 23 25 26 29 30 31 32 33 41
+12: SIL C2.4 (order 1): completions charger rx BRM/BCP/BCS/other 1/1/9/0, vehicle tx 1/1/9/0; BRM snapshot 49 B identical; max DT interval tx 10 rx 10 ms; max session tx 62 rx 61 ms; event log entries charger 81 vehicle 81
+12: SIL FI-04 vehicle stop (BST): shutdowns 1, seq 3, T0 102766, T1 102767, elapsed 1 ms (trigger latency 0 ms), ref flags 0x00, verdict 1
+12: SIL charger stop: T-2 latency 1 ms, BST frames 5
+12: SIL FI-04 charger stop: shutdowns 1, seq 3, T0 101066, T1 101067, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL BCL timeout: T-4 latency 1 ms after TO-14 deadline, CEM frames 4
+12: SIL FI-04 BCL timeout (TO-14): shutdowns 1, seq 3, T0 102065, T1 102066, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL CCS timeout: charger output disabled 1 ms after BEM
+12: SIL FI-04 CCS timeout (BEM): shutdowns 1, seq 3, T0 102066, T1 102067, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL out-of-range current: T-3a latency 1 ms
+12: SIL FI-04 out-of-range current: shutdowns 1, seq 3, T0 101066, T1 101067, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL missing TP_DT: transport failures 1, CEM 0, session continued
+12: SIL missing TP_DT statistics: charger abort_tx 1 (reason 7), vehicle abort_rx 1, completions 4
+12: SIL T-3c voltage minimum: 200.0 V accepted for 1000 ms; 199.9 V -> output disabled 1 ms, CST 1 ms after the BCL; CST 10 00 00 C4; BST frames 5
+12: SIL FI-04 voltage minimum: shutdowns 1, seq 4, T0 102115, T1 102116, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL T-5 software RX queue full: 4 frame(s) lost -> output disabled 1 ms, CST 1 ms after the loss
+12: SIL FI-04 software RX queue full: shutdowns 1, seq 3, T0 101066, T1 101067, elapsed 1 ms (trigger latency 1 ms), ref flags 0x08, verdict 3
+12: SIL T-5 hardware FIFO overflow: 1 frame(s) lost -> output disabled 1 ms, CST 1 ms after the loss
+12: SIL FI-04 hardware FIFO overflow: shutdowns 1, seq 3, T0 101066, T1 101067, elapsed 1 ms (trigger latency 1 ms), ref flags 0x08, verdict 3
+12: SIL T-5 outside charging: charger overflow counted (1), no stop, charging reached; vehicle overflow counted (1), vehicle phase 3
+12: SIL driver refusal (300 ms window): TP RTS queued +1, driver accepted +0, dropped +8; 3 s after recovery: accepted +97, sender TP timeouts 1
+12: SIL start order A (vehicle first, charger +30 s): both END (steps 41/41), TP BRM/BCP/BCS 1/1/9
+12: SIL start order B (charger first, vehicle +12 s): vehicle phase 7 step 42 last RX 081FF456, charger step 42 rx 0 (reproduces the pre-C2.4 hardware observation)
+12: FI-04 unit: transition, repeat, sink error, abort, seq mismatch, no-prev / RX-limit / RX-error / overflow / status references, wrap, 9 ms PASS, 10 ms FAIL checked
+12: SIL FI-04 repeated stop requests: shutdowns 1, seq 3, T0 101066, T1 101067, elapsed 1 ms (trigger latency 1 ms), ref flags 0x00, verdict 1
+12: SIL FI-04 sink refusal 20 ms: refused 20, first seq 3, accepted seq 23, elapsed 21 ms, verdict 2 (FAIL expected); legacy output_shutdowns 1
+12: SIL FI-04 RX frame limit: shutdowns 1, seq 3, T0 101067, T1 101068, elapsed 1 ms (trigger latency 1 ms), ref flags 0x02, verdict 3
+12: SIL FI-04 T1 freshness: plant accepted at 101067, T1 101070 (3 ms backend time included), elapsed 4 ms
+12: test_sil_session: 1087 checks, 0 failures
+12/30 Test #12: test_sil_session .................   Passed    0.01 sec
+test 13
+      Start 13: test_port_linux
+
+13: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_linux
+13: Test timeout computed to be: 1500
+13: test_port_linux: 25 checks, 0 failures
+13/30 Test #13: test_port_linux ..................   Passed    0.00 sec
+test 14
+      Start 14: test_spsc
+
+14: Test command: /home/jiatu/projects/project3/build/p1_regression/test_spsc
+14: Test timeout computed to be: 1500
+14: test_spsc: 506 checks, 0 failures
+14/30 Test #14: test_spsc ........................   Passed    0.00 sec
+test 15
+      Start 15: test_spsc_signal
+
+15: Test command: /home/jiatu/projects/project3/build/p1_regression/test_spsc_signal
+15: Test timeout computed to be: 60
+15: spsc signal stress: 20006 interrupts, 50015 produced, 40016 consumed, 9999 dropped
+15: test_spsc_signal: 9 checks, 0 failures
+15/30 Test #15: test_spsc_signal .................   Passed    1.01 sec
+test 16
+      Start 16: test_port_g474
+
+16: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_g474
+16: Test timeout computed to be: 1500
+16: test_port_g474: 614 checks, 0 failures
+16/30 Test #16: test_port_g474 ...................   Passed    0.00 sec
+test 17
+      Start 17: test_port_g474_session
+
+17: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_g474_session
+17: Test timeout computed to be: 1500
+17: G474 adapter session (C2.4): TX FIFO accepted 77, TXBTO confirmed 77, pending 0; acceptance mask 0x0; event log 75 entries; BRM RX snapshot == vehicle TX snapshot
+17: G474 adapter session FI-04: shutdowns 1, seq 3, T0 102764, T1 102765, elapsed 1 ms, verdict 1
+17: G474 adapter session: charger END via FDCAN fake; V->C frames 89, C->V frames 77, TX FIFO full retries 0
+17: test_port_g474_session: 297 checks, 0 failures
+17/30 Test #17: test_port_g474_session ...........   Passed    0.00 sec
+test 18
+      Start 18: test_port_g474_asan
+
+18: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_g474_asan
+18: Test timeout computed to be: 1500
+18: test_port_g474: 614 checks, 0 failures
+18/30 Test #18: test_port_g474_asan ..............   Passed    0.01 sec
+test 19
+      Start 19: test_port_f103
+
+19: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_f103
+19: Test timeout computed to be: 1500
+19: test_port_f103: 571 checks, 0 failures
+19/30 Test #19: test_port_f103 ...................   Passed    0.00 sec
+test 20
+      Start 20: test_port_f103_session
+
+20: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_f103_session
+20: Test timeout computed to be: 1500
+20: F103 adapter normal (C2.4): mailbox loads 93, TXOK 93; TP tx complete BRM/BCP/BCS 1/1/9; acceptance mask 0x0; event log 81 entries
+20: F103 adapter normal + vehicle stop: V->C 93 frames (RTS 11), C->V 80 frames (CTS 11, EOM 11), TX busy retries 18, BST 1
+20: F103 adapter charger stop: V->C 36 frames (RTS 4), C->V 28 frames (CTS 4, EOM 4), TX busy retries 4, BST 5
+20: test_port_f103_session: 439 checks, 0 failures
+20/30 Test #20: test_port_f103_session ...........   Passed    0.00 sec
+test 21
+      Start 21: test_port_f103_asan
+
+21: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_f103_asan
+21: Test timeout computed to be: 1500
+21: test_port_f103: 571 checks, 0 failures
+21/30 Test #21: test_port_f103_asan ..............   Passed    0.01 sec
+test 22
+      Start 22: test_port_f103_session_asan
+
+22: Test command: /home/jiatu/projects/project3/build/p1_regression/test_port_f103_session_asan
+22: Test timeout computed to be: 1500
+22: F103 adapter normal (C2.4): mailbox loads 93, TXOK 93; TP tx complete BRM/BCP/BCS 1/1/9; acceptance mask 0x0; event log 81 entries
+22: F103 adapter normal + vehicle stop: V->C 93 frames (RTS 11), C->V 80 frames (CTS 11, EOM 11), TX busy retries 18, BST 1
+22: F103 adapter charger stop: V->C 36 frames (RTS 4), C->V 28 frames (CTS 4, EOM 4), TX busy retries 4, BST 5
+22: test_port_f103_session: 439 checks, 0 failures
+22/30 Test #22: test_port_f103_session_asan ......   Passed    0.01 sec
+test 23
+      Start 23: linux_sil_vcan
+
+23: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/run_linux_sil.sh" "/home/jiatu/projects/project3/build/p1_regression" "/home/jiatu/projects/project3/build/p1_regression/linux_sil" "vcan0"
+23: Test timeout computed to be: 180
+23: SocketCAN interface 'vcan0' not present: two-process SIL NOT RUN.
+23: Enable it once (requires root), then re-run:
+23:   sudo modprobe vcan
+23:   sudo ip link add dev vcan0 type vcan
+23:   sudo ip link set up vcan0
+23/30 Test #23: linux_sil_vcan ...................***Skipped   0.00 sec
+test 24
+      Start 24: architecture_rules
+
+24: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/check_architecture.sh" "/home/jiatu/projects/project3/tests/p1_regression"
+24: Test timeout computed to be: 1500
+24: architecture rules: PASS
+24/30 Test #24: architecture_rules ...............   Passed    0.01 sec
+test 25
+      Start 25: protocol_no_writable_statics
+
+25: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/check_no_writable_statics.sh" "/usr/bin/nm" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/common/gbt_types.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_ring.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_outbox.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_timer.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_id.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_codec.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_bits.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_codec_ext.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_tp.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_safety.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_charger_sm.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_vehicle_sm.c.o" "/home/jiatu/projects/project3/build/p1_regression/CMakeFiles/gbt_protocol.dir/protocol/gbt_node.c.o"
+25: Test timeout computed to be: 1500
+25: no writable static data in 13 protocol object(s): PASS
+25/30 Test #25: protocol_no_writable_statics .....   Passed    0.01 sec
+test 26
+      Start 26: source_manifest
+
+26: Test command: /usr/bin/sha256sum "-c" "SOURCES.sha256"
+26: Test timeout computed to be: 1500
+26: 01.2_PROTOCOL_TABLES.md: OK
+26: 01.2_STATE_MACHINES.md: OK
+26: 01.2_TIMEOUT_TABLE.md: OK
+26: PHASE01_EXIT_APPROVAL_RECORD.md: OK
+26: PHASE01_EXIT_OWNER_DECISION_RECORD.md: OK
+26: REQUIREMENTS_BASELINE.md: OK
+26: STANDARD_SOURCE_REGISTER.md: OK
+26: VERIFICATION_TEST_DEFINITION.md: OK
+26/30 Test #26: source_manifest ..................   Passed    0.00 sec
+test 27
+      Start 27: cross_c99_cortex_m
+
+27: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/check_cross_c99.sh" "/usr/bin/arm-none-eabi-gcc" "/home/jiatu/projects/project3/tests/p1_regression" "/home/jiatu/projects/project3/build/p1_regression/cross_c99"
+27: Test timeout computed to be: 1500
+27: no writable static data in 13 protocol object(s): PASS
+27: no writable static data in 13 protocol object(s): PASS
+27: cross C99 compile (/usr/bin/arm-none-eabi-gcc): PASS
+27/30 Test #27: cross_c99_cortex_m ...............   Passed    0.94 sec
+test 28
+      Start 28: cross_c99_spsc
+
+28: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/check_cross_spsc.sh" "/usr/bin/arm-none-eabi-gcc" "/home/jiatu/projects/project3/tests/p1_regression" "/home/jiatu/projects/project3/build/p1_regression/cross_spsc"
+28: Test timeout computed to be: 1500
+28: cross C99 gbt_spsc (M3/M4F, -Os/-O2): PASS
+28/30 Test #28: cross_c99_spsc ...................   Passed    0.10 sec
+test 29
+      Start 29: cross_c99_g474
+
+29: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/check_cross_g474.sh" "/usr/bin/arm-none-eabi-gcc" "/home/jiatu/projects/project3/tests/p1_regression" "/home/jiatu/projects/step06_3_reverse_can_workspace/reference/Project1_G474" "/home/jiatu/projects/project3/build/p1_regression/cross_g474"
+29: Test timeout computed to be: 1500
+29: cross C99 G474 adapter vs real HAL 1.2.4 headers (M4F, -Os/-O0): PASS
+29/30 Test #29: cross_c99_g474 ...................   Passed    0.21 sec
+test 30
+      Start 30: cross_c99_f103
+
+30: Test command: /usr/bin/sh "/home/jiatu/projects/project3/tests/p1_regression/tools/check_cross_f103.sh" "/usr/bin/arm-none-eabi-gcc" "/home/jiatu/projects/project3/tests/p1_regression" "/home/jiatu/projects/step07_stm32_workspace/baseline/G474+F103/Project1_F103B_Receiver_CubeMX" "/home/jiatu/projects/project3/build/p1_regression/cross_f103"
+30: Test timeout computed to be: 1500
+30: cross C99 F103 adapter vs real F1 HAL 1.1.10 headers (M3, -O0/-O3): PASS
+30/30 Test #30: cross_c99_f103 ...................   Passed    0.24 sec
+
+100% tests passed, 0 tests failed out of 30
+
+Total Test time (real) =   2.59 sec
+
+The following tests did not run:
+	 23 - linux_sil_vcan (Skipped)

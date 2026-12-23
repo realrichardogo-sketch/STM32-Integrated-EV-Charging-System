@@ -1,0 +1,227 @@
+{
+ "target": "sil",
+ "wall_s": 4.17,
+ "results": [
+  {
+   "id": "TC01",
+   "name": "Normal charging session",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "fresh SIL; bench profile (2.0 V only)",
+   "input": "ARM 2000; vehicle BCL 2.0 V / 0.5 A CV; 1 s charging; vehicle stop",
+   "expected": "handshake + parameters complete; converter RUN; CCS 2.0 V / 0.2 A measured; STATUS vout 1.95-2.05 V, iout 160-215 mA; normal end (P1 END, output off, no fault)",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; CCS voltage 2000 mV; CCS current 200 mA (0.1 A steps, nearest); STATUS vout 2002 mV; STATUS iout 201 mA; MOE = 1 while charging; vehicle END (CSD received); P1 phase 5 (5 = END); adapter OFF; no adapter fault; MOE = 0 after the session; exactly one converter start",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:29",
+   "duration_ms": 264.2,
+   "sim_time_ms": 1885,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000",
+    "  101820 DIAG STATUS -> OK STATUS",
+    "  101885 DIAG STATUS -> OK STATUS"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC01.log"
+  },
+  {
+   "id": "TC02",
+   "name": "Vehicle-initiated stop",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "charging at 2.0 V (SIL)",
+   "input": "vehicle BST (SOC reached)",
+   "expected": "output off <= 50 ms after BST; CST reason 'vehicle stop'; BSD/CSD; P1 END; no fault",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; output off 2 ms after BST request; vehicle END; CST reason [0, 0, 0, 1] (index 3 = vehicle stop); P1 END; no adapter fault",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:29",
+   "duration_ms": 150.8,
+   "sim_time_ms": 1133,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000",
+    "  101133 DIAG STATUS -> OK STATUS"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC02.log"
+  },
+  {
+   "id": "TC03",
+   "name": "Charger-initiated stop (diagnostic STOP)",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "charging at 2.0 V (SIL)",
+   "input": "UART STOP",
+   "expected": "MOE off immediately; CST reason 'manual stop'; vehicle BST/BSD; P1 END; no fault latched",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; STOP: OK STOP; MOE = 0 when STOP was answered; vehicle END; CST reason [0, 1, 0, 0] (index 1 = manual stop); P1 phase 5; no adapter fault; adapter -> Project 1 stop request (REQUEST)",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:29",
+   "duration_ms": 149.9,
+   "sim_time_ms": 1124,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000",
+    "  101119 DIAG STOP -> OK STOP",
+    "  101124 DIAG STATUS -> OK STATUS"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC03.log"
+  },
+  {
+   "id": "TC04",
+   "name": "BCL timeout",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "charging at 2.0 V (SIL)",
+   "input": "vehicle stops BCL (all else continues)",
+   "expected": "CEM with BCL timeout 0.9-1.2 s after the last BCL; output off; P1 TIMEOUT; freeze frame (trigger 3, CRC ok); COMM_TIMEOUT event",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; CEM received; CEM 1001 ms after the last BCL; CEM BCL field 1 (raw fcf0c4f0); output off; P1 phase 6 (6 = TIMEOUT); freeze trigger 3 crc_ok 1; COMM_TIMEOUT in EVENTS",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:29",
+   "duration_ms": 292.0,
+   "sim_time_ms": 2128,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000",
+    "  102118 DIAG STATUS -> OK STATUS",
+    "  102119 DIAG FREEZE -> OK FREEZE valid=1",
+    "  102128 DIAG EVENTS -> OK EVENTS n=32 total=32"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC04.log"
+  },
+  {
+   "id": "TC05",
+   "name": "Out-of-range demand",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "fresh SIL per case; ARM 2000",
+   "input": "BCL 5.0 V; 2.1 V; 1.9 V; 2.0 V/0.2 A; 2.0 V CC mode; ARM 5000",
+   "expected": "no converter start in any case; session stopped (CST); refusal reason as listed; ARM 5000 refused",
+   "observed": "5000 mV/500 mA mode 1: no converter start; 5000 mV/500 mA mode 1: CST received; 5000 mV/500 mA mode 1: refusal CLAMPED; 2100 mV/500 mA mode 1: no converter start; 2100 mV/500 mA mode 1: CST received; 2100 mV/500 mA mode 1: refusal CLAMPED; 1900 mV/500 mA mode 1: no converter start; 1900 mV/500 mA mode 1: CST received; 1900 mV/500 mA mode 1: rejected by Project 1 (below min voltage) before the adapter; 2000 mV/200 mA mode 1: no converter start; 2000 mV/200 mA mode 1: CST received; 2000 mV/200 mA mode 1: refusal CURRENT; 2000 mV/500 mA mode 2: no converter start; 2000 mV/500 mA mode 2: CST received; 2000 mV/500 mA mode 2: refusal MODE_CC; ARM 5000: ERR ARM result=PARAM mv=0",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:29",
+   "duration_ms": 1831.8,
+   "sim_time_ms": 1,
+   "log_excerpt": [
+    "  100001 DIAG ARM 5000 -> ERR ARM result=PARAM mv=0"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC05_arm.log"
+  },
+  {
+   "id": "TC06",
+   "name": "Demand change (SIMULATED converter only)",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "SIL with the host-only 5 V profile (--enable-5v); default profile for the second part",
+   "input": "2.0 V -> 5.0 V -> 2.5 V; default profile: 2.0 V -> 5.0 V",
+   "expected": "5 V profile: tracks 5.0 V without restart (CCS 5.0 V), 2.5 V refused -> stop; default profile: 5.0 V refused -> stop (physical transitions stay disabled)",
+   "observed": "ARM 5000: OK ARM result=OK mv=5000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; CCS 5000 mV after the change; no restart (enables 1); 2.5 V: output 0, refusal VOLTAGE; ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; default 5 V: output 0, refusal CLAMPED; session stopped (CST)",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:31",
+   "duration_ms": 459.9,
+   "sim_time_ms": 1118,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC06_default.log"
+  },
+  {
+   "id": "TC07",
+   "name": "Hardware overcurrent propagation, CLEAR, no automatic restart",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "charging (SIL)",
+   "input": "COMP1 forced high (simulated break), then released; CLEAR; new BCL",
+   "expected": "output off; CST fault stop; freeze frame trigger 2; CLEAR -> OFF; converter not restarted",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; output off; converter fault 0x8 (HW_OC); CST reason [0, 0, 1, 0] (index 2 = fault stop); freeze trigger 2; CLEAR: OK CLEAR result=PENDING; after CLEAR: OFF fault 0x0; no automatic restart",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:32",
+   "duration_ms": 272.7,
+   "sim_time_ms": 2150,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000",
+    "  101129 DIAG FREEZE -> OK FREEZE valid=1",
+    "  101130 DIAG CLEAR -> OK CLEAR result=PENDING"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC07.log"
+  },
+  {
+   "id": "TC08",
+   "name": "Valid session without ARM",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "fresh SIL",
+   "input": "complete session, no ARM",
+   "expected": "converter never started; refusal NOT_ARMED; CST",
+   "observed": "no converter start; refusal NOT_ARMED; CST received",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:32",
+   "duration_ms": 388.7,
+   "sim_time_ms": 3000,
+   "log_excerpt": [
+    "  100767 V->C   100767 181C56F4 7 32 FA 00 FA 00 46 4B",
+    "  100767 C->V   100768 181DF456 8 00 00 00 00 04 03 02 01",
+    "  100776 V->C   100776 1CEB56F4 8 02 00 00 FF FF FF FF FF",
+    "  100776 C->V   100777 1CECF456 8 13 09 00 02 FF 00 11 00",
+    "  101017 C->V   101018 181DF456 8 00 00 00 00 04 03 02 01",
+    "  101267 C->V   101268 181DF456 8 00 00 00 00 04 03 02 01",
+    "  101517 C->V   101518 181DF456 8 00 00 00 00 04 03 02 01",
+    "  101767 C->V   101768 181DF456 8 00 00 00 00 04 03 02 01",
+    "  102017 C->V   102018 181DF456 8 00 00 00 00 04 03 02 01",
+    "  102267 C->V   102268 181DF456 8 00 00 00 00 04 03 02 01",
+    "  102517 C->V   102518 181DF456 8 00 00 00 00 04 03 02 01",
+    "  102767 C->V   102768 181DF456 8 00 00 00 00 04 03 02 01"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC08.log"
+  },
+  {
+   "id": "TC09",
+   "name": "CAN bus-off while charging",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "charging (SIL)",
+   "input": "fake HAL bus-off",
+   "expected": "output off within 5 ms; adapter fault BUS_OFF (0x40)",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; output off; adapter faults 0x40",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:32",
+   "duration_ms": 106.6,
+   "sim_time_ms": 823,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC09.log"
+  },
+  {
+   "id": "TC10",
+   "name": "Control-ISR stall and invalid measurement while charging",
+   "category": "sil",
+   "environment": "SIL host: p3_sil (real p3_app + Project 1 + Project 2 supervisor, SIMULATED converter, virtual time)",
+   "firmware": "P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 sha256(elf)=394e9ca69f613e38",
+   "preconditions": "charging (SIL)",
+   "input": "simulated ISR stop; separately measurement status error",
+   "expected": "output off; adapter fault ISR_STALL / MEAS_STALE; session stopped",
+   "observed": "ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; stall: output off; stall: adapter faults 0x8; ARM 2000: OK ARM result=OK mv=2000; vehicle reached CHARGING at t=100765; converter adapter RUNNING; invalid measurement: output off; session stopped (CST)",
+   "status": "PASS",
+   "t_start": "2026-12-23T14:21:32",
+   "duration_ms": 252.3,
+   "sim_time_ms": 1128,
+   "log_excerpt": [
+    "  100001 DIAG ARM 2000 -> OK ARM result=OK mv=2000"
+   ],
+   "failure_reason": "",
+   "evidence": "results/run_20261223_142037/logs/TC10_meas.log"
+  }
+ ]
+}

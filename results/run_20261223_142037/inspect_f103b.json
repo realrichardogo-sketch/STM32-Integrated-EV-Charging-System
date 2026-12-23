@@ -1,0 +1,62 @@
+{
+ "checks": [
+  {
+   "id": "F-tc01",
+   "name": "F103 B image tc01: vectors, CAN RX0 handler, identity (scenario 1), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=1 profile=BENCH2V p1=STEP07-FI04; text 27380 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc02",
+   "name": "F103 B image tc02: vectors, CAN RX0 handler, identity (scenario 2), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=2 profile=BENCH2V p1=STEP07-FI04; text 27380 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc03",
+   "name": "F103 B image tc03: vectors, CAN RX0 handler, identity (scenario 3), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=3 profile=BENCH2V p1=STEP07-FI04; text 27380 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc04",
+   "name": "F103 B image tc04: vectors, CAN RX0 handler, identity (scenario 4), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=4 profile=BENCH2V p1=STEP07-FI04; text 27380 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc05a",
+   "name": "F103 B image tc05a: vectors, CAN RX0 handler, identity (scenario 51), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=51 profile=BENCH2V p1=STEP07-FI04; text 27384 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc05b",
+   "name": "F103 B image tc05b: vectors, CAN RX0 handler, identity (scenario 52), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=52 profile=BENCH2V p1=STEP07-FI04; text 27384 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc05c",
+   "name": "F103 B image tc05c: vectors, CAN RX0 handler, identity (scenario 53), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=53 profile=BENCH2V p1=STEP07-FI04; text 27384 data 20 bss 4484"
+  },
+  {
+   "id": "F-tc06",
+   "name": "F103 B image tc06: vectors, CAN RX0 handler, identity (scenario 6), symbols",
+   "status": "PASS",
+   "detail": "MSP 0x20010000; CAN RX0 vector -> USB_LP_CAN1_RX0_IRQHandler ok; strong handlers/MSP/CAN callbacks ok; P3-F103B-VEHICLE fw=0.1.0 scenario=6 profile=BENCH2V p1=STEP07-FI04; text 27380 data 20 bss 4484"
+  },
+  {
+   "id": "F-CAN",
+   "name": "bxCAN configuration unchanged: prescaler 9, BS1 13, BS2 2 (250 kbit/s), remap 2 PB8/PB9",
+   "status": "PASS",
+   "detail": "firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/can.c (imported, hash-recorded)"
+  }
+ ],
+ "summary": {
+  "PASS": 9,
+  "FAIL": 0
+ }
+}

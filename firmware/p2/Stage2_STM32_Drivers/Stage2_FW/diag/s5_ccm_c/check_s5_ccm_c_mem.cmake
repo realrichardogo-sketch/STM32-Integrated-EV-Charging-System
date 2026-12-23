@@ -1,0 +1,73 @@
+# S5-03C post-link memory-map guard for p2_s4_integration_ccm_diag_c_fw.
+#   cmake -DOBJDUMP=<objdump> -DNM=<nm> -DELF=<elf> -P check_s5_ccm_c_mem.cmake
+# RM0440 (STM32G474, category 3): CCM SRAM 0x10000000..0x10007FFF is aliased at
+# 0x20018000..0x2001FFFF. Fails the build unless:
+#   - vector[0] (initial MSP) = _estack = 0x20018000 (end of SRAM2, outside the alias);
+#   - vector[1] (Reset_Handler) and vector[50] (ADC1_2, offset 0x88) point to the linked symbols;
+#   - every allocated section in 0x2xxxxxxx ends at or below 0x20018000;
+#   - .ccmram_text is the only section in 0x1xxxxxxx and lies inside 0x10000000..0x10008000.
+execute_process(COMMAND ${OBJDUMP} -s -j .isr_vector --start-address=0x08000000
+                        --stop-address=0x08000090 ${ELF}
+                OUTPUT_VARIABLE vec RESULT_VARIABLE rc)
+if(NOT rc EQUAL 0)
+  message(FATAL_ERROR "objdump failed on ${ELF}")
+endif()
+function(le_word line_addr idx out)   # idx = 0..3 word within the 16-byte dump line
+  string(REGEX MATCH " ${line_addr} ([0-9a-f]+) ([0-9a-f]+) ([0-9a-f]+) ([0-9a-f]+)" m "${vec}")
+  if(NOT m)
+    message(FATAL_ERROR "S5-03C: vector dump line ${line_addr} not found")
+  endif()
+  math(EXPR g "${idx} + 1")
+  set(w "${CMAKE_MATCH_${g}}")
+  string(SUBSTRING "${w}" 0 2 b0)
+  string(SUBSTRING "${w}" 2 2 b1)
+  string(SUBSTRING "${w}" 4 2 b2)
+  string(SUBSTRING "${w}" 6 2 b3)
+  set(${out} "${b3}${b2}${b1}${b0}" PARENT_SCOPE)
+endfunction()
+execute_process(COMMAND ${NM} -n ${ELF} OUTPUT_VARIABLE syms)
+function(sym name out)
+  string(REGEX MATCH "([0-9a-f]+) [A-Za-z] ${name}\n" m "${syms}")
+  if(NOT m)
+    message(FATAL_ERROR "S5-03C: symbol ${name} not found")
+  endif()
+  set(${out} "${CMAKE_MATCH_1}" PARENT_SCOPE)
+endfunction()
+
+le_word(8000000 0 msp)
+le_word(8000000 1 reset)
+le_word(8000080 2 adc12)
+sym(_estack estack)
+sym(Reset_Handler rh)
+sym(ADC1_2_IRQHandler adc)
+if(NOT msp STREQUAL "20018000" OR NOT estack STREQUAL "20018000")
+  message(FATAL_ERROR "S5-03C: initial MSP 0x${msp} / _estack 0x${estack}, required 0x20018000")
+endif()
+math(EXPR rh1 "0x${rh} | 1" OUTPUT_FORMAT HEXADECIMAL)
+math(EXPR adc1 "0x${adc} | 1" OUTPUT_FORMAT HEXADECIMAL)
+math(EXPR v_rh "0x${reset}" OUTPUT_FORMAT HEXADECIMAL)
+math(EXPR v_adc "0x${adc12}" OUTPUT_FORMAT HEXADECIMAL)
+if(NOT v_rh EQUAL rh1 OR NOT v_adc EQUAL adc1)
+  message(FATAL_ERROR "S5-03C: vector Reset ${v_rh} (want ${rh1}), ADC1_2 ${v_adc} (want ${adc1})")
+endif()
+if(NOT adc MATCHES "^1000[0-7]")
+  message(FATAL_ERROR "S5-03C: ADC1_2_IRQHandler not in CCM SRAM")
+endif()
+
+execute_process(COMMAND ${OBJDUMP} -h -w ${ELF} OUTPUT_VARIABLE hdr)
+string(REGEX MATCHALL "\n *[0-9]+ [^ ]+ +[0-9a-f]+ +[0-9a-f]+ +[0-9a-f]+ +[0-9a-f]+ +[^ ]+ +[^\n]*ALLOC[^\n]*" secs "${hdr}")
+foreach(s IN LISTS secs)
+  string(REGEX MATCH "[0-9]+ ([^ ]+) +([0-9a-f]+) +([0-9a-f]+)" m "${s}")
+  set(n "${CMAKE_MATCH_1}")
+  math(EXPR end "0x${CMAKE_MATCH_3} + 0x${CMAKE_MATCH_2}")
+  if(CMAKE_MATCH_3 MATCHES "^2")
+    if(end GREATER 0x20018000)
+      message(FATAL_ERROR "S5-03C: section ${n} ends above 0x20018000 (CCM SRAM alias)")
+    endif()
+  elseif(CMAKE_MATCH_3 MATCHES "^1")
+    if(NOT n STREQUAL ".ccmram_text" OR end GREATER 0x10008000)
+      message(FATAL_ERROR "S5-03C: unexpected or oversized CCM section ${n}")
+    endif()
+  endif()
+endforeach()
+message(STATUS "S5-03C memory map: MSP=0x${msp}, Reset=${v_rh}, ADC1_2=${v_adc}; RAM sections below 0x20018000")

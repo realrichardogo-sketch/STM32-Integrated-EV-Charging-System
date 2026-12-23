@@ -1,0 +1,153 @@
+--- /tmp/claude-1000/orig/test_p3_session.c	2026-12-23 11:27:29.551026830 +0800
++++ tests/p3_host/test_p3_session.c	2026-12-23 11:31:18.875003000 +0800
+@@ -29,6 +29,7 @@
+     uint32_t       ccs_n;
+     gbt_ccs_t      ccs_last;
+     uint32_t       cst_n, cem_n, csd_n;
++    uint32_t       chm_n;        /* CHM frames sent by the charger */
+     gbt_stop_t     cst_last;
+     int            drop_bcl;     /* vehicle -> charger BCL frames dropped */
+ } sess_t;
+@@ -41,7 +42,9 @@
+     sess_t *s = ctx;
+     gbt_msg_t m;
+     if (from == 0u && gbt_id_classify(f->id, &m) == GBT_ID_OK) {
+-        if (m == GBT_MSG_CCS) {
++        if (m == GBT_MSG_CHM) {
++            s->chm_n++;
++        } else if (m == GBT_MSG_CCS) {
+             s->ccs_n++;
+             (void)gbt_decode_ccs(f, &s->ccs_last);
+         } else if (m == GBT_MSG_CST) {
+@@ -115,6 +118,65 @@
+     return false;
+ }
+ 
++/* RESTART regression (HW3-P2): after a session reached END, RESTART must start a NEW session
++ * (HANDSHAKE, CHM transmitted again), not leave the node in IDLE. The new session is unarmed: the
++ * adapter refuses the first enable command (built from the valid 2.0 V CV BCL) with NOT_ARMED, the
++ * converter is never started and MOE stays 0 throughout. Unchanged Project 1 behaviour for a
++ * refused command, identical to a boot-time unarmed session: the refusal happens in C09 on the
++ * first BCL, the charger sends CST (STOPPING, never CHARGING) and both nodes end in EXIT.
++ * Caller: the charger node is right after an accepted RESTART; the vehicle node is in END/EXIT. */
++static void second_unarmed_session_(sess_t *s)
++{
++    const uint32_t enables0 = s->r.conv.enables;
++    const uint32_t refusals0 = s->r.app.out.refusals;
++    const uint32_t chm0 = s->chm_n;
++    const uint32_t cst0 = s->cst_n;
++    CHECK_EQ(GBT_NODE_PHASE_HANDSHAKE, phase_(&s->r.app.node));   /* not IDLE */
++    CHECK_EQ(0, s->r.app.out.armed);                               /* RESTART never arms */
++    CHECK_EQ(P3_AD_OFF, s->r.app.out.state);
++    /* a second RESTART is rejected while the new session runs (eligibility unchanged) */
++    p3_rig_uart_clear(&s->r);
++    p3_rig_uart_in(&s->r, "RESTART");
++    run_(s, 2u);
++    CHECK(p3_rig_uart_find(&s->r, "ERR RESTART") != NULL);
++    CHECK_EQ(GBT_NODE_PHASE_HANDSHAKE, phase_(&s->r.app.node));
++    /* vehicle reset (F103 B): fresh vehicle session waiting for CHM; demand re-applied before the
++     * connection, as main_f103b.c does at boot (gbt_node_restart_session() clears it) */
++    CHECK(gbt_node_restart_session(&s->veh, s->r.now_ms));
++    gbt_node_set_vehicle_demand(&s->veh, &s->dem);
++    gbt_node_set_connected(&s->veh, 1u, s->r.now_ms);
++    bool seen_stopping = false;
++    bool seen_charging = false;
++    bool running = false;
++    bool moe = false;
++    for (uint32_t i = 0u; i < 8000u; ++i) {
++        run_(s, 1u);
++        seen_stopping = seen_stopping || (phase_(&s->r.app.node) == GBT_NODE_PHASE_STOPPING);
++        seen_charging = seen_charging || (phase_(&s->r.app.node) == GBT_NODE_PHASE_CHARGING);
++        running = running || (s->r.app.out.state == P3_AD_RUNNING);
++        moe = moe || s->r.conv.moe || (s->r.app.out.meas.moe != 0u);
++    }
++    CHECK(s->chm_n > chm0);                                        /* CHM transmission resumed */
++    CHECK_EQ(20, s->r.app.node.s.bcl.voltage_demand_raw);         /* valid BCL demand: 2.0 V CV */
++    CHECK_EQ(GBT_BCL_MODE_CV, s->r.app.node.s.bcl.mode);
++    CHECK(s->r.app.out.refusals > refusals0);
++    CHECK_EQ(P3_REF_NOT_ARMED, s->r.app.out.last_refusal);
++    CHECK(!running);
++    CHECK(!moe);
++    CHECK_EQ(enables0, s->r.conv.enables);                         /* converter never started */
++    CHECK_EQ(0, s->r.app.out.armed);
++    CHECK_EQ(P3_AD_OFF, s->r.app.out.state);
++    CHECK_EQ(0u, s->r.app.out.faults);
++    CHECK(s->r.app.node.diag.output_failures >= 1u);               /* refusal reported to P1 */
++    CHECK(seen_stopping);                                          /* CST path */
++    CHECK(!seen_charging);
++    CHECK(s->cst_n > cst0);
++    CHECK_EQ(GBT_NODE_PHASE_EXIT, phase_(&s->r.app.node));        /* terminal: RESTART-eligible */
++    printf("  restart: second session CHM %u, refusals %u (NOT_ARMED), final phase %u\n",
++           (unsigned)(s->chm_n - chm0), (unsigned)(s->r.app.out.refusals - refusals0),
++           (unsigned)phase_(&s->r.app.node));
++}
++
+ /* TC01 equivalent with the Project 1 vehicle: full session at 2.0 V, measured CCS, normal end. */
+ static void test_normal_session(void)
+ {
+@@ -156,6 +218,34 @@
+     p3_rig_uart_in(&s.r, "RESTART");
+     run_(&s, 2u);
+     CHECK(p3_rig_uart_find(&s.r, "OK RESTART") != NULL);
++    second_unarmed_session_(&s);
++    /* Demo order HW3-P2 -> TC01: RESTART from EXIT, operator ARM, vehicle reset -> 2.0 V again */
++    p3_rig_uart_clear(&s.r);
++    p3_rig_uart_in(&s.r, "RESTART");
++    run_(&s, 2u);
++    CHECK(p3_rig_uart_find(&s.r, "OK RESTART") != NULL);
++    CHECK_EQ(GBT_NODE_PHASE_HANDSHAKE, phase_(&s.r.app.node));
++    CHECK_EQ(0, s.r.app.out.armed);
++    p3_rig_uart_in(&s.r, "ARM 2000");
++    run_(&s, 1u);
++    CHECK(p3_rig_uart_find(&s.r, "OK ARM") != NULL);
++    CHECK(gbt_node_restart_session(&s.veh, s.r.now_ms));
++    gbt_node_set_vehicle_demand(&s.veh, &s.dem);
++    gbt_node_set_connected(&s.veh, 1u, s.r.now_ms);
++    CHECK(run_until_(&s, 5000u, P3_AD_RUNNING));
++    CHECK_EQ(GBT_NODE_PHASE_CHARGING, phase_(&s.r.app.node));
++    run_(&s, 500u);
++    CHECK_EQ(2, s.r.conv.enables);
++    const float vl3 = p3_simconv_vload(&s.r.conv);
++    CHECK(vl3 > 1.95f && vl3 < 2.05f);
++    gbt_node_request_stop(&s.veh, GBT_STOP_REASON_REQUEST, s.r.now_ms);
++    run_(&s, 3000u);
++    CHECK(!s.r.conv.moe);
++    CHECK_EQ(GBT_NODE_PHASE_END, phase_(&s.r.app.node));
++    CHECK_EQ(P3_AD_OFF, s.r.app.out.state);
++    CHECK_EQ(0u, s.r.app.out.faults);
++    CHECK_EQ(0, s.r.app.out.armed);
++    printf("  restart: third (armed) session vload %.3f V, END\n", (double)vl3);
+ }
+ 
+ /* A valid session without ARM must not start the converter. */
+@@ -170,6 +260,22 @@
+     CHECK(!s.r.conv.moe);
+ }
+ 
++/* RESTART is rejected while a session is in progress (not END/EXIT): no state change. */
++static void test_restart_rejected(void)
++{
++    static sess_t s;
++    sess_init_(&s, P3_VMASK_2V, 2000u, 500u, GBT_BCL_MODE_CV);
++    run_(&s, 1u);
++    CHECK_EQ(GBT_NODE_PHASE_HANDSHAKE, phase_(&s.r.app.node));
++    p3_rig_uart_in(&s.r, "RESTART");
++    run_(&s, 2u);
++    CHECK(p3_rig_uart_find(&s.r, "ERR RESTART") != NULL);
++    CHECK_EQ(0u, s.r.app.restarts);
++    run_(&s, 5000u);                                            /* the session continues as before */
++    CHECK_EQ(P3_REF_NOT_ARMED, s.r.app.out.last_refusal);
++    CHECK_EQ(0, s.r.conv.enables);
++}
++
+ /* TC04 equivalent: BCL lost -> TO-14 (1 s) -> CEM, converter off, freeze frame. */
+ static void test_bcl_timeout(void)
+ {
+@@ -429,6 +535,7 @@
+ {
+     RUN(test_normal_session);
+     RUN(test_unarmed_session);
++    RUN(test_restart_rejected);
+     RUN(test_bcl_timeout);
+     RUN(test_hw_overcurrent);
+     RUN(test_load_overcurrent);

@@ -1,0 +1,177 @@
+{
+ "elf": "build/fw/p3_fw.elf",
+ "checks": [
+  {
+   "id": "S01",
+   "name": "Entry point = Reset_Handler",
+   "status": "PASS",
+   "detail": "e_entry 0x08006FCD, Reset_Handler 0x08006FCC"
+  },
+  {
+   "id": "V01",
+   "name": "Initial MSP = 0x20018000 (end of SRAM2, outside the CCM alias)",
+   "status": "PASS",
+   "detail": "0x20018000"
+  },
+  {
+   "id": "V02",
+   "name": "Owned vectors point to their handlers (Reset, faults, SysTick, ADC1_2, FDCAN1_IT0, USART2)",
+   "status": "PASS",
+   "detail": "10 owned vectors resolved"
+  },
+  {
+   "id": "V03",
+   "name": "Every other vector is the safe-halt alias (p2_unexpected_irq -> s22_safe_halt)",
+   "status": "PASS",
+   "detail": "101 aliased; non-aliased: 1:Reset_Handler, 2:NMI_Handler, 3:HardFault_Handler, 4:MemManage_Handler, 5:BusFault_Handler, 6:UsageFault_Handler, 15:SysTick_Handler, 34:ADC1_2_IRQHandler, 37:FDCAN1_IT0_IRQHandler, 54:USART2_IRQHandler"
+  },
+  {
+   "id": "V04.FDCAN1_IT1",
+   "name": "FDCAN1_IT1 (unused) routed to the safe halt",
+   "status": "PASS",
+   "detail": "safe-halt alias"
+  },
+  {
+   "id": "V04.EXTI15_10",
+   "name": "EXTI15_10 (unused) routed to the safe halt",
+   "status": "PASS",
+   "detail": "safe-halt alias"
+  },
+  {
+   "id": "V04.TIM1_BRK_TIM15",
+   "name": "TIM1_BRK_TIM15 (unused) routed to the safe halt",
+   "status": "PASS",
+   "detail": "safe-halt alias"
+  },
+  {
+   "id": "V05",
+   "name": "No vector points to the vendor Default_Handler loop",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "V06",
+   "name": "ADC1_2 vector targets CCM SRAM (S5-03C arrangement)",
+   "status": "PASS",
+   "detail": "ADC1_2_IRQHandler 0x10000058 (S5-03C image: 0x10000058)"
+  },
+  {
+   "id": "C01",
+   "name": "CCM SRAM holds only the control-ISR call tree (Project 2 objects + the ISR of main_p3.c)",
+   "status": "PASS",
+   "detail": "54 functions from 13 objects; foreign: []"
+  },
+  {
+   "id": "C02",
+   "name": "Protocol, UART, HAL and protection paths stay in flash",
+   "status": "PASS",
+   "detail": "in CCM: []"
+  },
+  {
+   "id": "C03",
+   "name": "CCM load image: LMA in flash = _siccm_text, VMA = 0x10000000",
+   "status": "PASS",
+   "detail": "size 10024 B, VMA 0x10000000, LMA 0x080001D8"
+  },
+  {
+   "id": "C04",
+   "name": "CCM copy runs as a constructor before main (in .init_array, flash)",
+   "status": "PASS",
+   "detail": "init_array ['0x8002969', '0x8006f1d'], loader 0x08006F1C"
+  },
+  {
+   "id": "C05",
+   "name": "CCM loader writes SYSCFG_SWPR (write protection of the code pages)",
+   "status": "PASS",
+   "detail": "source s5_ccm_text_c.c unchanged from S5-03C"
+  },
+  {
+   "id": "M01",
+   "name": "Flash usage",
+   "status": "PASS",
+   "detail": "55172 B of 512 KiB (10.5 %)"
+  },
+  {
+   "id": "M02",
+   "name": "RAM usage (.data + .bss) and reserve",
+   "status": "PASS",
+   "detail": ".data+.bss 9096 B; heap+min stack 4608 B; free between _ebss and MSP 89208 B"
+  },
+  {
+   "id": "M03",
+   "name": "CCM usage",
+   "status": "PASS",
+   "detail": "10024 B of 32 KiB"
+  },
+  {
+   "id": "K01",
+   "name": "Static worst-case stack: main + all four ISRs nested (FPU frames), vs reserve",
+   "status": "PASS",
+   "detail": "main 948 B (main > p3_app_step > p3_diag_poll > gen_.constprop.0 > gbt_hal_can_get_status > HAL_FDCAN_GetErrorCounters...); ISRs ADC1_2_IRQHandler 484 B, FDCAN1_IT0_IRQHandler 144 B, USART2_IRQHandler 8 B, SysTick_Handler 0 B; nested bound 2000 B < free 89208 B (indirect calls resolved by hand; runtime watermark: STATUS stack_free)"
+  },
+  {
+   "id": "Y01",
+   "name": "No symbol has two strong definitions",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "Y02",
+   "name": "Weak HAL / startup symbols resolved to the intended strong definitions in the linked ELF",
+   "status": "PASS",
+   "detail": "HAL_FDCAN_RxFifo0Callback:T:port_g474.c.obj; HAL_FDCAN_ErrorStatusCallback:T:port_g474.c.obj; HAL_FDCAN_ErrorCallback:T:port_g474.c.obj; SystemInit:T:s4_system.c.obj; HAL_MspInit:T:stm32g4xx_hal_msp.c.obj; HAL_FDCAN_MspInit:T:fdcan.c.obj; SysTick_Handler:T:p3_hal_glue.c.obj; FDCAN1_IT0_IRQHandler:T:p3_hal_glue.c.obj; USART2_IRQHandler:T:p3_uart.c.obj"
+  },
+  {
+   "id": "Y03",
+   "name": "Single main / SystemInit / Error_Handler / exception handlers",
+   "status": "PASS",
+   "detail": "main_p3.c / s4_system.c / p3_hal_glue.c"
+  },
+  {
+   "id": "Z01",
+   "name": "Fatal paths force the converter off (Error_Handler / unexpected IRQ / faults -> s22_safe_halt -> MOE off)",
+   "status": "PASS",
+   "detail": "Error_Handler->s22_safe_halt:yes; p2_unexpected_irq->s22_safe_halt:yes; HardFault_Handler->s22_safe_halt:yes; NMI_Handler->s22_safe_halt:yes; s22_safe_halt->s22_pwm_emergency_off:yes; SystemInit->p2_vendor_SystemInit:yes"
+  },
+  {
+   "id": "Z02",
+   "name": "Safety functions present in flash",
+   "status": "PASS",
+   "detail": "s22_safe_halt=0x08002EB0, s22_pwm_emergency_off=0x08006ECC, conv_stop_now_=0x08003070"
+  },
+  {
+   "id": "Z03",
+   "name": "Firmware identity strings in the image",
+   "status": "PASS",
+   "detail": "P2-S4 r1 profile=INTEGRATION OL=0 CL=1 8V=0 BENCH_PWM=0 OL_DUTY_MAX_X1E4=4500 | P3-INTEGRATED fw=0.1.0 p1=STEP07-FI04 p2=S5-03C-CCM profile=BENCH 5V=0 8V=0 | P2-S5-03C DIAGNOSTIC CCM_TEXT=1 RAM=96K MSP=0x20018000 - not a release image"
+  },
+  {
+   "id": "Z04",
+   "name": "No ISR other than the HAL time base / FDCAN / USART / control ISR can be entered without halting",
+   "status": "PASS",
+   "detail": "follows from V02/V03"
+  },
+  {
+   "id": "T01",
+   "name": "Application tick for UART commands / p3_app_step read after the telemetry snapshot (sample tick <= app tick)",
+   "status": "PASS",
+   "detail": "tick 'app_ms' read at +1943, snapshot at +1504, UART uses 'app_ms', p3_app_step uses 'app_ms'"
+  },
+  {
+   "id": "P01",
+   "name": "Project 2 controller / driver object code identical to the hardware-tested S5-03C build",
+   "status": "PASS",
+   "detail": "identical: 13 (s4_ctrl, s4_iface, cl_ctrl, s22_logic, s22_pwm, s22_analog, s22_time, s4_system, meas, fault, ramp, pi, converter); different: []"
+  },
+  {
+   "id": "P02",
+   "name": "Control ISR vs S5-03C: differences confined to the added sample-time store",
+   "status": "PASS",
+   "detail": "365 -> 372 instructions/words; code changes within a window of 13 instructions (uwTick load + s_tel_t_ms store, neighbouring stores rescheduled); 2 literal-pool change(s)"
+  }
+ ],
+ "summary": {
+  "PASS": 28,
+  "FAIL": 0
+ }
+}

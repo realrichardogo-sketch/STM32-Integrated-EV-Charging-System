@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "fw-base",
+      "hidden": true,
+      "generator": "Ninja",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi-stm32g474.cmake",
+      "binaryDir": "${sourceDir}/build/${presetName}"
+    },
+    {
+      "name": "fw-debug",
+      "displayName": "STM32G474RE bare-board firmware, -Og -g3 (bench/debugger)",
+      "inherits": "fw-base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+    },
+    {
+      "name": "fw-release",
+      "displayName": "STM32G474RE bare-board firmware, -O2 -g",
+      "inherits": "fw-base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "RelWithDebInfo" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "fw-debug", "configurePreset": "fw-debug" },
+    { "name": "fw-release", "configurePreset": "fw-release" }
+  ]
+}

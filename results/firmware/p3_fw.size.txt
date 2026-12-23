@@ -1,0 +1,27 @@
+build/fw/p3_fw.elf  :
+section               size        addr
+.isr_vector            472   134217728
+.ccmram_text         10024   268435456
+.text                41824   134228224
+.rodata               2828   134270048
+.ARM.extab               0   134272876
+.ARM                     0   134272876
+.preinit_array           0   134272876
+.init_array              8   134272876
+.fini_array              4   134272884
+.data                   12   536870912
+.bss                  9084   536870924
+._user_heap_stack     4608   536880008
+.ARM.attributes         48           0
+.comment                51           0
+.debug_info         233032           0
+.debug_abbrev        30890           0
+.debug_loc          137610           0
+.debug_aranges        5440           0
+.debug_ranges        21128           0
+.debug_line         113616           0
+.debug_str           35006           0
+.debug_frame         15188           0
+Total               660873
+
+

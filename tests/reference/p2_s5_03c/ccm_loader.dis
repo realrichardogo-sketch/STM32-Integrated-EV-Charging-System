@@ -1,0 +1,67 @@
+
+Stage2_FW/build/s5-ccm-c-diag-release/p2_s4_integration_ccm_diag_c_fw.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08003a9c <s5_ccm_text_c_load_>:
+ 8003a9c:	4b20      	ldr	r3, [pc, #128]	; (8003b20 <s5_ccm_text_c_load_+0x84>)
+ 8003a9e:	781b      	ldrb	r3, [r3, #0]
+ 8003aa0:	f3ef 8208 	mrs	r2, MSP
+ 8003aa4:	4b1f      	ldr	r3, [pc, #124]	; (8003b24 <s5_ccm_text_c_load_+0x88>)
+ 8003aa6:	429a      	cmp	r2, r3
+ 8003aa8:	d833      	bhi.n	8003b12 <s5_ccm_text_c_load_+0x76>
+ 8003aaa:	4b1f      	ldr	r3, [pc, #124]	; (8003b28 <s5_ccm_text_c_load_+0x8c>)
+ 8003aac:	4a1f      	ldr	r2, [pc, #124]	; (8003b2c <s5_ccm_text_c_load_+0x90>)
+ 8003aae:	4293      	cmp	r3, r2
+ 8003ab0:	b500      	push	{lr}
+ 8003ab2:	d212      	bcs.n	8003ada <s5_ccm_text_c_load_+0x3e>
+ 8003ab4:	f102 3cff 	add.w	ip, r2, #4294967295	; 0xffffffff
+ 8003ab8:	ebac 0c03 	sub.w	ip, ip, r3
+ 8003abc:	4a1c      	ldr	r2, [pc, #112]	; (8003b30 <s5_ccm_text_c_load_+0x94>)
+ 8003abe:	f02c 0c03 	bic.w	ip, ip, #3
+ 8003ac2:	f10c 0c04 	add.w	ip, ip, #4
+ 8003ac6:	eb0c 0e02 	add.w	lr, ip, r2
+ 8003aca:	4619      	mov	r1, r3
+ 8003acc:	f852 0b04 	ldr.w	r0, [r2], #4
+ 8003ad0:	f841 0b04 	str.w	r0, [r1], #4
+ 8003ad4:	4572      	cmp	r2, lr
+ 8003ad6:	d1f9      	bne.n	8003acc <s5_ccm_text_c_load_+0x30>
+ 8003ad8:	4463      	add	r3, ip
+ 8003ada:	4a16      	ldr	r2, [pc, #88]	; (8003b34 <s5_ccm_text_c_load_+0x98>)
+ 8003adc:	4293      	cmp	r3, r2
+ 8003ade:	d204      	bcs.n	8003aea <s5_ccm_text_c_load_+0x4e>
+ 8003ae0:	2100      	movs	r1, #0
+ 8003ae2:	f843 1b04 	str.w	r1, [r3], #4
+ 8003ae6:	4293      	cmp	r3, r2
+ 8003ae8:	d3fb      	bcc.n	8003ae2 <s5_ccm_text_c_load_+0x46>
+ 8003aea:	4a13      	ldr	r2, [pc, #76]	; (8003b38 <s5_ccm_text_c_load_+0x9c>)
+ 8003aec:	f5b2 4f00 	cmp.w	r2, #32768	; 0x8000
+ 8003af0:	d310      	bcc.n	8003b14 <s5_ccm_text_c_load_+0x78>
+ 8003af2:	f04f 33ff 	mov.w	r3, #4294967295	; 0xffffffff
+ 8003af6:	4a11      	ldr	r2, [pc, #68]	; (8003b3c <s5_ccm_text_c_load_+0xa0>)
+ 8003af8:	4811      	ldr	r0, [pc, #68]	; (8003b40 <s5_ccm_text_c_load_+0xa4>)
+ 8003afa:	6e11      	ldr	r1, [r2, #96]	; 0x60
+ 8003afc:	f041 0101 	orr.w	r1, r1, #1
+ 8003b00:	6611      	str	r1, [r2, #96]	; 0x60
+ 8003b02:	6e12      	ldr	r2, [r2, #96]	; 0x60
+ 8003b04:	6203      	str	r3, [r0, #32]
+ 8003b06:	f3bf 8f4f 	dsb	sy
+ 8003b0a:	f3bf 8f6f 	isb	sy
+ 8003b0e:	f85d fb04 	ldr.w	pc, [sp], #4
+ 8003b12:	e7fe      	b.n	8003b12 <s5_ccm_text_c_load_+0x76>
+ 8003b14:	0a92      	lsrs	r2, r2, #10
+ 8003b16:	2301      	movs	r3, #1
+ 8003b18:	4093      	lsls	r3, r2
+ 8003b1a:	3b01      	subs	r3, #1
+ 8003b1c:	e7eb      	b.n	8003af6 <s5_ccm_text_c_load_+0x5a>
+ 8003b1e:	bf00      	nop
+ 8003b20:	08003d0c 	.word	0x08003d0c
+ 8003b24:	20018000 	.word	0x20018000
+ 8003b28:	10000000 	.word	0x10000000
+ 8003b2c:	10002718 	.word	0x10002718
+ 8003b30:	080001d8 	.word	0x080001d8
+ 8003b34:	10008000 	.word	0x10008000
+ 8003b38:	00002b17 	.word	0x00002b17
+ 8003b3c:	40021000 	.word	0x40021000
+ 8003b40:	40010000 	.word	0x40010000

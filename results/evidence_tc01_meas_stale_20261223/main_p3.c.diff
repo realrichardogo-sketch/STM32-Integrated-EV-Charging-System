@@ -1,0 +1,25 @@
+--- results/evidence_tc01_meas_stale_20261223/pre_fix_sources/main_p3.c	2026-12-23 12:20:42.910678227 +0800
++++ firmware/integration/main_p3.c	2026-12-23 12:17:39.182693024 +0800
+@@ -815,15 +815,20 @@
+ 
+         tel_publish_();
+         p3_meas_from_status(&s_meas, &s_st, s_tel_ms);
++        /* Application time read AFTER the telemetry snapshot: s_tel_ms is the HAL tick at which
++         * the control ISR published the sample, so app_ms >= s_meas.t_ms (uwTick is monotonic).
++         * now_ms (read at the top of the pass) can be one tick older than the sample; using it
++         * here gave age = 0xFFFFFFFF -> P3_FLT_MEAS_STALE (TC01 hardware run 2026-12-23). */
++        const uint32_t app_ms = HAL_GetTick();
+ 
+         if (app_ok) {
+             p3_app_set_meas(&s_app, &s_meas);
+             uint8_t c;
+             for (uint32_t k = 0u; (k < 16u) && p3_uart_read(&c); ++k) {
+-                s_app.now_ms = now_ms;
++                s_app.now_ms = app_ms;
+                 p3_app_uart_rx(&s_app, c);
+             }
+-            p3_app_step(&s_app, now_ms);
++            p3_app_step(&s_app, app_ms);
+         }
+ 
+         if ((uint32_t)(now_ms - t_diag) >= 100u) {

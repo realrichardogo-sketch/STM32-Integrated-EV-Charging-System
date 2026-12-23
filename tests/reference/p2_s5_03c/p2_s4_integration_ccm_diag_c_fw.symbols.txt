@@ -1,0 +1,11 @@
+# address size type symbol (arm-none-eabi-nm -S -n), generated after link
+08002af4 0000002c T s22_safe_halt
+08002ee0 0000036c T main
+080035b8 00000040 T SystemInit
+08003b44 00000014 T p2_vendor_SystemInit
+08003c98 0000004e R g_s4_build_id
+10000058 000003e4 T ADC1_2_IRQHandler
+20000020 000000a8 B g_s4_status
+200000c8 00000028 B g_s4_cmd
+200000f0 00000068 B g_s4_adc
+20000158 00000050 B g_s4_debug

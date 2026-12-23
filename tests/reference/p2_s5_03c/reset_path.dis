@@ -1,0 +1,86 @@
+
+Stage2_FW/build/s5-ccm-c-diag-release/p2_s4_integration_ccm_diag_c_fw.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08003bcc <SystemCoreClockUpdate+0x74>:
+ 8003bcc:	20000000 	.word	0x20000000
+ 8003bd0:	08003d5c 	.word	0x08003d5c
+ 8003bd4:	00f42400 	.word	0x00f42400
+ 8003bd8:	016e3600 	.word	0x016e3600
+
+08003bdc <Reset_Handler>:
+ 8003bdc:	480d      	ldr	r0, [pc, #52]	; (8003c14 <LoopForever+0x2>)
+ 8003bde:	4685      	mov	sp, r0
+ 8003be0:	f7ff fcea 	bl	80035b8 <SystemInit>
+ 8003be4:	480c      	ldr	r0, [pc, #48]	; (8003c18 <LoopForever+0x6>)
+ 8003be6:	490d      	ldr	r1, [pc, #52]	; (8003c1c <LoopForever+0xa>)
+ 8003be8:	4a0d      	ldr	r2, [pc, #52]	; (8003c20 <LoopForever+0xe>)
+ 8003bea:	2300      	movs	r3, #0
+ 8003bec:	e002      	b.n	8003bf4 <LoopCopyDataInit>
+
+08003bee <CopyDataInit>:
+ 8003bee:	58d4      	ldr	r4, [r2, r3]
+ 8003bf0:	50c4      	str	r4, [r0, r3]
+ 8003bf2:	3304      	adds	r3, #4
+
+08003bf4 <LoopCopyDataInit>:
+ 8003bf4:	18c4      	adds	r4, r0, r3
+ 8003bf6:	428c      	cmp	r4, r1
+ 8003bf8:	d3f9      	bcc.n	8003bee <CopyDataInit>
+ 8003bfa:	4a0a      	ldr	r2, [pc, #40]	; (8003c24 <LoopForever+0x12>)
+ 8003bfc:	4c0a      	ldr	r4, [pc, #40]	; (8003c28 <LoopForever+0x16>)
+ 8003bfe:	2300      	movs	r3, #0
+ 8003c00:	e001      	b.n	8003c06 <LoopFillZerobss>
+
+08003c02 <FillZerobss>:
+ 8003c02:	6013      	str	r3, [r2, #0]
+ 8003c04:	3204      	adds	r2, #4
+
+08003c06 <LoopFillZerobss>:
+ 8003c06:	42a2      	cmp	r2, r4
+ 8003c08:	d3fb      	bcc.n	8003c02 <FillZerobss>
+ 8003c0a:	f7fe feb5 	bl	8002978 <__libc_init_array>
+ 8003c0e:	f7ff f967 	bl	8002ee0 <main>
+
+08003c12 <LoopForever>:
+ 8003c12:	e7fe      	b.n	8003c12 <LoopForever>
+ 8003c14:	20018000 	.word	0x20018000
+ 8003c18:	20000000 	.word	0x20000000
+
+Stage2_FW/build/s5-ccm-c-diag-release/p2_s4_integration_ccm_diag_c_fw.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08002978 <__libc_init_array>:
+ 8002978:	b570      	push	{r4, r5, r6, lr}
+ 800297a:	4e0d      	ldr	r6, [pc, #52]	; (80029b0 <__libc_init_array+0x38>)
+ 800297c:	4d0d      	ldr	r5, [pc, #52]	; (80029b4 <__libc_init_array+0x3c>)
+ 800297e:	1b76      	subs	r6, r6, r5
+ 8002980:	10b6      	asrs	r6, r6, #2
+ 8002982:	d006      	beq.n	8002992 <__libc_init_array+0x1a>
+ 8002984:	2400      	movs	r4, #0
+ 8002986:	f855 3b04 	ldr.w	r3, [r5], #4
+ 800298a:	3401      	adds	r4, #1
+ 800298c:	4798      	blx	r3
+ 800298e:	42a6      	cmp	r6, r4
+ 8002990:	d1f9      	bne.n	8002986 <__libc_init_array+0xe>
+ 8002992:	4e09      	ldr	r6, [pc, #36]	; (80029b8 <__libc_init_array+0x40>)
+ 8002994:	4d09      	ldr	r5, [pc, #36]	; (80029bc <__libc_init_array+0x44>)
+ 8002996:	1b76      	subs	r6, r6, r5
+ 8002998:	f001 f948 	bl	8003c2c <_init>
+ 800299c:	10b6      	asrs	r6, r6, #2
+ 800299e:	d006      	beq.n	80029ae <__libc_init_array+0x36>
+ 80029a0:	2400      	movs	r4, #0
+ 80029a2:	f855 3b04 	ldr.w	r3, [r5], #4
+ 80029a6:	3401      	adds	r4, #1
+ 80029a8:	4798      	blx	r3
+ 80029aa:	42a6      	cmp	r6, r4
+ 80029ac:	d1f9      	bne.n	80029a2 <__libc_init_array+0x2a>
+ 80029ae:	bd70      	pop	{r4, r5, r6, pc}
+ 80029b0:	08003d6c 	.word	0x08003d6c
+ 80029b4:	08003d6c 	.word	0x08003d6c
+ 80029b8:	08003d74 	.word	0x08003d74
+ 80029bc:	08003d6c 	.word	0x08003d6c

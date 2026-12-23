@@ -1,0 +1,1 @@
+../../../firmware/p1/Project1_SharedCore/common/gbt_types.h

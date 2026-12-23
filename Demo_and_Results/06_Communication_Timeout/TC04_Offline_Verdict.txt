@@ -1,0 +1,23 @@
+PASS session start (accepted RESTART) in EVENTS
+PASS ARM in the session
+PASS adapter RUNNING in the session
+PASS P1 phase 3 -> 6 (TIMEOUT) once after RUNNING (1 seen)
+PASS COMM_TIMEOUT at the transition (t=272056)
+PASS CEM: BCL timeout only (raw fcf0c4f0)
+PASS output command disabled within 20 ms of the timeout
+PASS DISARM within 20 ms of the timeout
+PASS adapter OFF within 20 ms of the timeout
+PASS converter OFF within 20 ms of the timeout
+PASS P1 phase 6 -> 7 (EXIT) after the timeout
+PASS TIMEOUT held 1000 ms (t_handle 1000 ms)
+PASS no re-start / fault after the timeout ([])
+PASS no converter fault in the session
+PASS freeze trigger 3 crc_ok 1
+PASS freeze captured at the timeout (t=272056, p1_phase 6)
+PASS freeze adapter faults 0x00000000
+PASS final P1 phase 7 (7 = EXIT after TIMEOUT)
+PASS final out_en 0 moe 0
+PASS final adapter OFF armed 0
+PASS final adapter faults 0x00000000 converter flt 0x00000000
+PASS final vout 0 mV, iout 0 mA
+OFFLINE EVALUATION (saved log, no hardware run): PASS

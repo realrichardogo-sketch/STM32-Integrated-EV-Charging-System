@@ -1,0 +1,189 @@
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/p2_host/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/p2_host/DartConfiguration.tcl
+Test project /home/jiatu/projects/project3/build/p2_host
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start  1: test_s22
+
+1: Test command: /home/jiatu/projects/project3/build/p2_host/test_s22
+1: Test timeout computed to be: 10000000
+1: [PASS] test_duty_to_ccr
+1: [PASS] test_vref_dac_normalize
+1: [PASS] test_ff_duty
+1: [PASS] test_start_rules
+1: [PASS] test_ramp_and_duty
+1: [PASS] test_duty_bound_8v
+1: [PASS] test_hw_break_and_clear
+1: [PASS] test_sw_ov_oc
+1: [PASS] test_stop_and_no_output
+1: [PASS] test_adc_path_scaling
+1: [PASS] test_vin_present
+1: [PASS] test_test_entry_check
+1: [PASS] test_cmd_fresh
+1: 13 tests, 2465 checks, 0 failures
+ 1/11 Test  #1: test_s22 ..............................   Passed    0.00 sec
+test 2
+      Start  2: test_cl
+
+2: Test command: /home/jiatu/projects/project3/build/p2_host/test_cl
+2: Test timeout computed to be: 10000000
+2: [PASS] test_off_after_init
+2: [PASS] test_zero_ref_soft_start
+2: [PASS] test_run_mapping_and_no_output
+2: [PASS] test_stop
+2: [PASS] test_break_priority
+2: [PASS] test_comp_then_break
+2: [PASS] test_invalid_measurement
+2: [PASS] test_clear_no_restart
+2: [PASS] test_failed_enable
+2: [PASS] test_errors_off
+2: 10 tests, 22777 checks, 0 failures
+ 2/11 Test  #2: test_cl ...............................   Passed    0.00 sec
+test 3
+      Start  3: test_s4
+
+3: Test command: /home/jiatu/projects/project3/build/p2_host/test_s4
+3: Test timeout computed to be: 10000000
+3: [PASS] test_cold_boot_off
+3: [PASS] test_init_failure_blocks
+3: [PASS] test_invalid_commands
+3: [PASS] test_invalid_mode_transitions
+3: [PASS] test_start_prerequisites
+3: [PASS] test_stop_precedence
+3: [PASS] test_clear_and_restart_rules
+3: [PASS] test_duty_validation_and_ccr
+3: [PASS] test_vset_validation
+3: [PASS] test_vin_start_limits
+3: [PASS] test_ovp_ocp_latch
+3: [PASS] test_open_loop_protections
+3: [PASS] test_break_prevents_restart
+3: [PASS] test_adc_invalid
+3: [PASS] test_stale_commands
+3: [PASS] test_bench_isolated
+3: [PASS] test_integration_default_power_disabled
+3: [PASS] test_ol_timeout
+3: [PASS] test_soft_start
+3: [PASS] test_cl_target_transitions
+3: [PASS] test_ol_on_plant
+3: [PASS] test_scaling
+3: [PASS] test_result_codes
+3: [PASS] test_stop_and_fault_same_tick
+3: [PASS] test_adc_monitor_mode
+3: 25 tests, 28568 checks, 0 failures
+ 3/11 Test  #3: test_s4 ...............................   Passed    0.31 sec
+test 4
+      Start  4: s4_guard_ok_integration
+
+4: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=2" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+4: Test timeout computed to be: 10000000
+ 4/11 Test  #4: s4_guard_ok_integration ...............   Passed    0.01 sec
+test 5
+      Start  5: s4_guard_ok_integration_power
+
+5: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=2" "-DP2_S4_ENABLE_OL=1" "-DP2_S4_ENABLE_CL=1" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+5: Test timeout computed to be: 10000000
+ 5/11 Test  #5: s4_guard_ok_integration_power .........   Passed    0.01 sec
+test 6
+      Start  6: s4_guard_ok_bench
+
+6: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=1" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+6: Test timeout computed to be: 10000000
+ 6/11 Test  #6: s4_guard_ok_bench .....................   Passed    0.00 sec
+test 7
+      Start  7: s4_guard_fail_no_profile
+
+7: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+7: Test timeout computed to be: 10000000
+7: In file included from /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:7:
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:25:2: error: #error "P2_S4_PROFILE must be defined (1 = BENCH, 2 = INTEGRATION)"
+7:    25 | #error "P2_S4_PROFILE must be defined (1 = BENCH, 2 = INTEGRATION)"
+7:       |  ^~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:53:4: error: #error "P2_S4_PROFILE must be 1 (BENCH) or 2 (INTEGRATION)"
+7:    53 | #  error "P2_S4_PROFILE must be 1 (BENCH) or 2 (INTEGRATION)"
+7:       |    ^~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:75:8: error: ‘P2_S4_ENABLE_OL’ undeclared here (not in a function); did you mean ‘P2_S4_ENABLE_8V’?
+7:    75 |      ((P2_S4_ENABLE_OL != 0) ? S4_CAP_OPEN_LOOP : 0u) |                       \
+7:       |        ^~~~~~~~~~~~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:11:32: note: in expansion of macro ‘S4_BUILD_CAPS’
+7:    11 | static const uint32_t k_caps = S4_BUILD_CAPS;
+7:       |                                ^~~~~~~~~~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:76:8: error: ‘P2_S4_ENABLE_CL’ undeclared here (not in a function); did you mean ‘P2_S4_ENABLE_8V’?
+7:    76 |      ((P2_S4_ENABLE_CL != 0) ? S4_CAP_CLOSED_LOOP : 0u) |                     \
+7:       |        ^~~~~~~~~~~~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:11:32: note: in expansion of macro ‘S4_BUILD_CAPS’
+7:    11 | static const uint32_t k_caps = S4_BUILD_CAPS;
+7:       |                                ^~~~~~~~~~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:78:8: error: ‘P2_S4_ENABLE_BENCH_PWM’ undeclared here (not in a function); did you mean ‘S4_CAP_BENCH_PWM’?
+7:    78 |      ((P2_S4_ENABLE_BENCH_PWM != 0) ? S4_CAP_BENCH_PWM : 0u))
+7:       |        ^~~~~~~~~~~~~~~~~~~~~~
+7: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:11:32: note: in expansion of macro ‘S4_BUILD_CAPS’
+7:    11 | static const uint32_t k_caps = S4_BUILD_CAPS;
+7:       |                                ^~~~~~~~~~~~~
+ 7/11 Test  #7: s4_guard_fail_no_profile ..............   Passed    0.01 sec
+test 8
+      Start  8: s4_guard_fail_bad_profile
+
+8: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=3" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+8: Test timeout computed to be: 10000000
+8: In file included from /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:7:
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:53:4: error: #error "P2_S4_PROFILE must be 1 (BENCH) or 2 (INTEGRATION)"
+8:    53 | #  error "P2_S4_PROFILE must be 1 (BENCH) or 2 (INTEGRATION)"
+8:       |    ^~~~~
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:75:8: error: ‘P2_S4_ENABLE_OL’ undeclared here (not in a function); did you mean ‘P2_S4_ENABLE_8V’?
+8:    75 |      ((P2_S4_ENABLE_OL != 0) ? S4_CAP_OPEN_LOOP : 0u) |                       \
+8:       |        ^~~~~~~~~~~~~~~
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:11:32: note: in expansion of macro ‘S4_BUILD_CAPS’
+8:    11 | static const uint32_t k_caps = S4_BUILD_CAPS;
+8:       |                                ^~~~~~~~~~~~~
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:76:8: error: ‘P2_S4_ENABLE_CL’ undeclared here (not in a function); did you mean ‘P2_S4_ENABLE_8V’?
+8:    76 |      ((P2_S4_ENABLE_CL != 0) ? S4_CAP_CLOSED_LOOP : 0u) |                     \
+8:       |        ^~~~~~~~~~~~~~~
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:11:32: note: in expansion of macro ‘S4_BUILD_CAPS’
+8:    11 | static const uint32_t k_caps = S4_BUILD_CAPS;
+8:       |                                ^~~~~~~~~~~~~
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:78:8: error: ‘P2_S4_ENABLE_BENCH_PWM’ undeclared here (not in a function); did you mean ‘S4_CAP_BENCH_PWM’?
+8:    78 |      ((P2_S4_ENABLE_BENCH_PWM != 0) ? S4_CAP_BENCH_PWM : 0u))
+8:       |        ^~~~~~~~~~~~~~~~~~~~~~
+8: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:11:32: note: in expansion of macro ‘S4_BUILD_CAPS’
+8:    11 | static const uint32_t k_caps = S4_BUILD_CAPS;
+8:       |                                ^~~~~~~~~~~~~
+ 8/11 Test  #8: s4_guard_fail_bad_profile .............   Passed    0.01 sec
+test 9
+      Start  9: s4_guard_fail_integration_bench_pwm
+
+9: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=2" "-DP2_S4_ENABLE_BENCH_PWM=1" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+9: Test timeout computed to be: 10000000
+9: In file included from /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:7:
+9: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:48:6: error: #error "Bench-only PWM must never be built into the INTEGRATION profile"
+9:    48 | #    error "Bench-only PWM must never be built into the INTEGRATION profile"
+9:       |      ^~~~~
+ 9/11 Test  #9: s4_guard_fail_integration_bench_pwm ...   Passed    0.00 sec
+test 10
+      Start 10: s4_guard_fail_duty_without_8v
+
+10: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=2" "-DP2_S4_ENABLE_OL=1" "-DP2_S4_OL_DUTY_MAX_X1E4=6000" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+10: Test timeout computed to be: 10000000
+10: In file included from /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:7:
+10: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:67:4: error: #error "Open-loop duty above 0.45 needs the 8 V release (P2_S4_ENABLE_8V, L1 qualification)"
+10:    67 | #  error "Open-loop duty above 0.45 needs the 8 V release (P2_S4_ENABLE_8V, L1 qualification)"
+10:       |    ^~~~~
+10/11 Test #10: s4_guard_fail_duty_without_8v .........   Passed    0.00 sec
+test 11
+      Start 11: s4_guard_fail_duty_above_limit
+
+11: Test command: /usr/bin/cc "-std=c11" "-Werror" "-fsyntax-only" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4" "-I/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../../../Stage1_SW_Simulation/Stage1_SW/include" "-DP2_S4_PROFILE=1" "-DP2_S4_ENABLE_8V=1" "-DP2_S4_OL_DUTY_MAX_X1E4=8001" "/home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c"
+11: Test timeout computed to be: 10000000
+11: In file included from /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/s4_profile_guard.c:7:
+11: /home/jiatu/projects/project3/firmware/p2/Stage2_STM32_Drivers/Stage2_FW/tests_host/../src/s4/s4_profile.h:70:4: error: #error "P2_S4_OL_DUTY_MAX_X1E4 must be within 100 .. 8000"
+11:    70 | #  error "P2_S4_OL_DUTY_MAX_X1E4 must be within 100 .. 8000"
+11:       |    ^~~~~
+11/11 Test #11: s4_guard_fail_duty_above_limit ........   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 11
+
+Total Test time (real) =   0.37 sec

@@ -1,0 +1,16 @@
+--- results/evidence_tc04_oracle_20261223/test_tc04_oracle.py	2026-12-23 14:11:48.301749123 +0800
++++ pc/tests/test_tc04_oracle.py	2026-12-23 14:19:32.929699866 +0800
+@@ -167,10 +167,12 @@
+         from pc.diagnostics.serial_client import DiagResponse
+         self.sent.append(cmd)
+         r = DiagResponse(cmd, final=f"OK {cmd.split()[0]}")
+-        if cmd == "EVENTS":
++        if cmd == "EVENTS":                  # final line format of p3_diag.c
+             r.lines = list(self.events)
++            r.final = f"OK EVENTS n={len(self.events)} total={len(self.events)}"
+         elif cmd == "FREEZE":
+             r.lines = ["D FREEZE " + self.freeze]
++            r.final = "OK FREEZE valid=1"
+         return r
+ 
+ 

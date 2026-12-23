@@ -1,0 +1,219 @@
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/p2_stage1/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/jiatu/projects/project3/build/p2_stage1/DartConfiguration.tcl
+Test project /home/jiatu/projects/project3/build/p2_stage1
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start  1: test_framework_smoke
+
+1: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_framework_smoke
+1: Test timeout computed to be: 30
+1: == test_framework_smoke ==
+1: [PASS] test_macros_pass
+1:   FAIL /home/jiatu/projects/project3/firmware/p2/Stage1_SW_Simulation/Stage1_SW/tests/test_framework_smoke.c:19 [test_failure_is_detected] 1 == 2: expected 1, got 2
+1: [PASS] test_failure_is_detected
+1: 2 tests, 6 checks, 0 failures
+ 1/10 Test  #1: test_framework_smoke .............   Passed    0.00 sec
+test 2
+      Start  2: test_config
+
+2: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_config
+2: Test timeout computed to be: 30
+2: == test_config ==
+2: [PASS] test_control_timing
+2: [PASS] test_duty_and_gains
+2: [PASS] test_ramp_and_setpoints
+2: [PASS] test_fault_thresholds
+2: [PASS] test_hardware_parameters
+2: 5 tests, 32 checks, 0 failures
+ 2/10 Test  #2: test_config ......................   Passed    0.00 sec
+test 3
+      Start  3: test_pi
+
+3: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_pi
+3: Test timeout computed to be: 30
+3: == test_pi ==
+3: [PASS] test_init_valid_defaults
+3: [PASS] test_init_reports_rev_b_first_step
+3: [PASS] test_reset_behaviour
+3: [PASS] test_proportional_only
+3: [PASS] test_integral_accumulation
+3: [PASS] test_control_period_scaling
+3: [PASS] test_lower_saturation
+3: [PASS] test_upper_saturation
+3: [PASS] test_integrator_clamping
+3: [PASS] test_integrator_invariant_random
+3: [PASS] test_antiwindup_upper
+3: [PASS] test_antiwindup_lower
+3: [PASS] test_recovery_from_upper
+3: [PASS] test_recovery_from_lower
+3: [PASS] test_zero_error
+3: [PASS] test_invalid_parameters
+3: [PASS] test_uninitialized_and_null
+3: [PASS] test_nonfinite_error
+3: [PASS] test_huge_finite_error
+3: [PASS] test_independent_instances
+3: [PASS] test_exact_limit_boundary
+3: [PASS] test_large_integral_step_reaches_limit
+3: 22 tests, 12250 checks, 0 failures
+ 3/10 Test  #3: test_pi ..........................   Passed    0.00 sec
+test 4
+      Start  4: test_ramp
+
+4: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_ramp
+4: Test timeout computed to be: 30
+4: == test_ramp ==
+4: [PASS] test_init
+4: [PASS] test_reset
+4: [PASS] test_ramp_0_to_2
+4: [PASS] test_ramp_0_to_5
+4: [PASS] test_ramp_0_to_8
+4: [PASS] test_exact_2000_steps_0_to_8
+4: [PASS] test_ramp_8_to_2
+4: [PASS] test_no_overshoot_non_multiple
+4: [PASS] test_hold_after_completion
+4: [PASS] test_retarget_during_upward
+4: [PASS] test_retarget_during_downward
+4: [PASS] test_already_at_target
+4: [PASS] test_invalid_rate
+4: [PASS] test_invalid_period
+4: [PASS] test_nonfinite_and_out_of_range
+4: [PASS] test_null_pointers
+4: [PASS] test_independent_instances
+4: 17 tests, 207468 checks, 0 failures
+ 4/10 Test  #4: test_ramp ........................   Passed    0.00 sec
+test 5
+      Start  5: test_meas
+
+5: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_meas
+5: Test timeout computed to be: 30
+5: == test_meas ==
+5: [PASS] test_zero_adc
+5: [PASS] test_vout_conversion
+5: [PASS] test_vin_conversion
+5: [PASS] test_current_conversion
+5: [PASS] test_full_scale
+5: [PASS] test_offset_correction
+5: [PASS] test_negative_current_clamped
+5: [PASS] test_compensation_0a2
+5: [PASS] test_compensation_0a5
+5: [PASS] test_compensation_0a8
+5: [PASS] test_uncorrected_preserved
+5: [PASS] test_invalid_offset
+5: [PASS] test_invalid_inputs
+5: [PASS] test_null_pointers
+5: [PASS] test_independence
+5: 15 tests, 182 checks, 0 failures
+ 5/10 Test  #5: test_meas ........................   Passed    0.00 sec
+test 6
+      Start  6: test_fault
+
+6: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_fault
+6: Test timeout computed to be: 30
+6: == test_fault ==
+6: [PASS] test_init_and_reset
+6: [PASS] test_thresholds_table
+6: [PASS] test_ov_uses_uncorrected
+6: [PASS] test_arming_tracking_ov
+6: [PASS] test_arming_no_output
+6: [PASS] test_vin_arming_s16
+6: [PASS] test_measurement_error
+6: [PASS] test_invalid_input
+6: [PASS] test_hw_break
+6: [PASS] test_simultaneous_and_priority
+6: [PASS] test_stays_latched
+6: [PASS] test_clear_rejected
+6: [PASS] test_clear_after_recovery
+6: [PASS] test_clear_changes_only_latch
+6: [PASS] test_null_and_uninit
+6: [PASS] test_repeatable
+6: 16 tests, 63990 checks, 0 failures
+ 6/10 Test  #6: test_fault .......................   Passed    0.00 sec
+test 7
+      Start  7: test_converter
+
+7: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_converter
+7: Test timeout computed to be: 30
+7: == test_converter ==
+7: [PASS] test_off_outputs_zero
+7: [PASS] test_start_rejections
+7: [PASS] test_vin0_idle_no_latch
+7: [PASS] test_start_enters_soft_start
+7: [PASS] test_ramp_8v_2000_ticks
+7: [PASS] test_stop
+7: [PASS] test_set_vref
+7: [PASS] test_fault_shutdown
+7: [PASS] test_invalid_measurement
+7: [PASS] test_clear_rejected
+7: [PASS] test_clear_success_no_restart
+7: [PASS] test_restart_is_fresh
+7: [PASS] test_vin_fault_while_running
+7: [PASS] test_null_and_uninit
+7: 14 tests, 174651 checks, 0 failures
+ 7/10 Test  #7: test_converter ...................   Passed    0.00 sec
+test 8
+      Start  8: test_buck_model
+
+8: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_buck_model
+8: Test timeout computed to be: 30
+8: == test_buck_model ==
+8: [PASS] test_zero_initial
+8: [PASS] test_zero_duty_no_energy
+8: [PASS] test_step_response_analytic
+8: [PASS] test_ideal_steady_state
+8: [PASS] test_nonideal_steady_state
+8: [PASS] test_pwm_disabled_discharge
+8: [PASS] test_nonnegative_current
+8:     CCM (smooth): |dV| 4/2 us 2.24e-11, 2/1 us 1.4e-12, 1/0.5 us 9.06e-14 V; |dI| 1/0.5 us 2.33e-15 A
+8:     start-up (clamp): |dV| 4/2 us 2.72e-06, 2/1 us 3.1e-07, 1/0.5 us 1.55e-07 V; |dI| 1/0.5 us 1.48e-07 A
+8: [PASS] test_convergence
+8: [PASS] test_invalid
+8: [PASS] test_deterministic_and_stable
+8: 10 tests, 224 checks, 0 failures
+ 8/10 Test  #8: test_buck_model ..................   Passed    0.51 sec
+test 9
+      Start  9: test_sim_hw
+
+9: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_sim_hw
+9: Test timeout computed to be: 30
+9: == test_sim_hw ==
+9: [PASS] test_adc_mapping
+9: [PASS] test_adc_boundaries
+9: [PASS] test_filters
+9: [PASS] test_corrected_uncorrected
+9: [PASS] test_duty_quantization
+9: [PASS] test_pwm_latency
+9: [PASS] test_pwm_disable_immediate
+9: [PASS] test_comp_and_break
+9: [PASS] test_open_loop_chain
+9: [PASS] test_open_loop_step_trips
+9: [PASS] test_negative_current_bound_s19
+9: [PASS] test_null_and_invalid
+9: 12 tests, 264 checks, 0 failures
+ 9/10 Test  #9: test_sim_hw ......................   Passed    0.06 sec
+test 10
+      Start 10: test_closed_loop
+
+10: Test command: /home/jiatu/projects/project3/build/p2_stage1/tests/test_closed_loop
+10: Test timeout computed to be: 120
+10: == test_closed_loop ==
+10:     2 V: v_ss 1.9999 V (err -0.11 mV), overshoot 7.6 mV, RUN after 500 ticks, settle 55.3 ms, steady p-p 14.9 mV
+10: [PASS] test_startup_2v
+10:     5 V: v_ss 5.0003 V (err +0.31 mV), overshoot 3.5 mV, RUN after 1250 ticks, settle 126.6 ms, steady p-p 7.8 mV
+10: [PASS] test_startup_5v
+10:     8 V: v_ss 8.0000 V (err -0.01 mV), overshoot 6.5 mV, RUN after 2000 ticks, settle 199.7 ms, steady p-p 12.7 mV
+10:     8 V ramp: reference 8.000 V at 200.0 ms, output 7.8488 V, max tracking lag 380 mV
+10: [PASS] test_startup_8v
+10:     5->6 V: overshoot 6.3 mV, settle 25.8 ms; 6->5 V: undershoot 3.1 mV, settle 26.6 ms
+10: [PASS] test_reference_steps
+10: [PASS] test_fault_recovery
+10: 5 tests, 5291 checks, 0 failures
+10/10 Test #10: test_closed_loop .................   Passed    0.36 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   0.95 sec

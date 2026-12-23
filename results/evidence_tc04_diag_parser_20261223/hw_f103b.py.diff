@@ -1,0 +1,124 @@
+--- results/evidence_tc04_diag_parser_20261223/pre_fix_sources/hw_f103b.py	2026-12-23 14:08:29.417769440 +0800
++++ pc/hw_f103b.py	2026-12-23 14:19:24.249698818 +0800
+@@ -17,7 +17,7 @@
+ import time
+ 
+ from . import tc04_oracle
+-from .diagnostics.serial_client import as_int
++from .diagnostics.serial_client import DiagCommError, as_int, query, response_problems
+ from .scenarios import Checker, Result
+ 
+ CONFIRM = "I SUPERVISE THE POWER STAGE AT 2 V"
+@@ -38,6 +38,44 @@
+ }
+ 
+ 
++# Fields every STATUS sample must carry (monitor and TC04 final state). A missing, empty or malformed
++# field is never read as 0: the sample is re-requested, then the test stops as BLOCKED.
++STATUS_FIELDS = {"P1": {"phase": int},
++                 "AD": {"state": str, "ref": str, "faults": int, "armed": int},
++                 "CONV": {"vout_mv": int, "iout_ma": int, "moe": int, "flt": int},
++                 "SYS": {"out_en": int}}
++FREEZE_FIELDS = {"FREEZE": {"crc_ok": int, "trigger": int, "t": int, "p1_phase": int, "ad_faults": int}}
++DIAG_ATTEMPTS = 3
++
++
++def _events_complete(r) -> list[str]:
++    """EVENTS: the number of 'D EV' lines must equal n= of the final line."""
++    n = r.final_kv().get("n", "")
++    got = sum(1 for ln in r.lines if ln.startswith("D EV "))
++    return [] if n.isdigit() and int(n) == got else [f"EVENTS {got} lines, final n={n or '?'}"]
++
++
++def _freeze_complete(r) -> list[str]:
++    """FREEZE: valid=0 is a valid answer (no freeze frame); valid=1 needs the complete record."""
++    v = r.final_kv().get("valid")
++    if v == "0":
++        return []
++    return response_problems(r, FREEZE_FIELDS) if v == "1" else [f"FREEZE final '{r.final}'"]
++
++
++def _safe_stop(diag) -> list[str]:
++    """Existing cleanup STOP then DISARM, each attempted even if the other fails; returns problems."""
++    probs = []
++    for cmd in ("STOP", "DISARM"):
++        try:
++            r = diag.command(cmd)
++            if not r.ok:
++                probs.append(f"{cmd} answered '{r.final or 'none'}'")
++        except Exception as e:          # noqa: BLE001 - cleanup must reach DISARM
++            probs.append(f"{cmd} raised {type(e).__name__}: {e}")
++    return probs
++
++
+ def _ask(prompt: str) -> str:
+     print(prompt, flush=True)
+     return sys.stdin.readline().strip()
+@@ -49,10 +87,8 @@
+          "phases": set(), "refs": set(), "last": {}, "stop_sent": False, "steady": []}
+     t0 = time.monotonic()
+     while time.monotonic() - t0 < seconds:
+-        st = diag.command("STATUS", 500)
++        st = query(diag, "STATUS", STATUS_FIELDS, DIAG_ATTEMPTS, 500)   # DiagCommError if not obtainable
+         ad, cv, p1, sysd = st.data("AD"), st.data("CONV"), st.data("P1"), st.data("SYS")
+-        if not ad:
+-            continue
+         m["states"].add(ad.get("state"))
+         m["refs"].add(ad.get("ref"))
+         m["phases"].add(p1.get("phase"))
+@@ -99,13 +135,19 @@
+     authorized = False
+     if a.allow_power and any(s in SCEN for s in sel):
+         authorized = _ask(f"POWER-STAGE TESTS at 2.0 V (S5-04A envelope). Type exactly: {CONFIRM}") == CONFIRM
++    aborted = ""
+     for tid, name, cat in names:
+         key = tid.split("-", 1)[1].lower()
+         r, c, t0 = mk(tid, name, cat), Checker(), time.monotonic()
++        blocked = ""
+         if key not in sel:
+             r.status, r.failure_reason = "NOT RUN", "not selected (--scenarios)"
+             out.append(r)
+             continue
++        if aborted:
++            r.status, r.failure_reason = "NOT RUN", f"session aborted after {aborted}"
++            out.append(r)
++            continue
+         try:
+             if key == "p1":
+                 v = diag.command("VERSION")
+@@ -157,19 +199,30 @@
+                 if exp_ref:
+                     c.check(exp_ref in m["refs"], f"refusal(s) {sorted(x for x in m['refs'] if x)} (want {exp_ref})")
+                 if key == "tc04":
+-                    ev = tc04_oracle.parse_events(diag.command("EVENTS", 3000).lines)
+-                    f = diag.command("FREEZE").data("FREEZE")
++                    ev = tc04_oracle.parse_events(query(diag, "EVENTS", {}, DIAG_ATTEMPTS, 3000, _events_complete).lines)
++                    f = query(diag, "FREEZE", {}, DIAG_ATTEMPTS, 1000, _freeze_complete).data("FREEZE")
+                     for ok, what in tc04_oracle.evaluate(ev, f, m["last"]):
+                         c.check(ok, what)
+                 c.check(m["last"]["SYS"].get("out_en") == "0", "output off at the end")
+                 c.check(m["last"]["AD"].get("faults") in ("0x00000000", None) or key == "tc04",
+                         f"adapter faults {m['last']['AD'].get('faults')}")
++        except DiagCommError as e:
++            blocked = f"diagnostic communication failure: {e}"
++        except Exception as e:          # noqa: BLE001 - recorded; cleanup below still runs
++            blocked = f"test aborted by {type(e).__name__}: {e}"
+         finally:
+             if key not in ("p1",):
+-                diag.command("STOP")
+-                diag.command("DISARM")
++                probs = _safe_stop(diag)
++                if probs:
++                    blocked = "; ".join(x for x in (blocked, "SAFE STOP/DISARM NOT CONFIRMED (" + "; ".join(probs)
++                                                    + ") - operator: B1 stop, switch VIN off") if x)
++                else:
++                    c.note("cleanup STOP + DISARM answered OK")
+         r.observed, r.failure_reason = "; ".join(c.obs), "; ".join(c.fail)
+-        if r.status == "NOT RUN":
++        if blocked:
++            r.status, r.failure_reason = "BLOCKED", "; ".join(x for x in (blocked, r.failure_reason) if x)
++            aborted = tid
++        elif r.status == "NOT RUN":
+             r.status = "PASS" if not c.fail else "FAIL"
+         r.duration_ms = round((time.monotonic() - t0) * 1000, 1)
+         out.append(r)

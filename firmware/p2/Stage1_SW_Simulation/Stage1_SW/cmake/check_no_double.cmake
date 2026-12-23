@@ -1,0 +1,47 @@
+# Post-build portability check for the Cortex-M4F static library.
+# Fails if the archive references soft-float DOUBLE-precision runtime helpers (__aeabi_d*, __*df*),
+# which would indicate unintended double arithmetic on the single-precision FPU, or any libc/libm
+# symbol outside the small allow-list (the control library must not depend on a hosted runtime).
+#
+# Invoked as: cmake -DNM=<nm> -DLIB=<archive> -P check_no_double.cmake
+if(NOT NM OR NOT LIB)
+  message(FATAL_ERROR "usage: cmake -DNM=<nm> -DLIB=<lib> -P check_no_double.cmake")
+endif()
+execute_process(COMMAND ${NM} -u ${LIB} OUTPUT_VARIABLE undef RESULT_VARIABLE rc)
+if(NOT rc EQUAL 0)
+  message(FATAL_ERROR "nm failed on ${LIB}")
+endif()
+# Symbols DEFINED in the archive itself (one module calling another, e.g. converter -> pi) are
+# internal references, not external dependencies (S1-6: first cross-module calls).
+execute_process(COMMAND ${NM} --defined-only ${LIB} OUTPUT_VARIABLE defs RESULT_VARIABLE rc2)
+if(NOT rc2 EQUAL 0)
+  message(FATAL_ERROR "nm --defined-only failed on ${LIB}")
+endif()
+string(REGEX MATCHALL "[0-9a-fA-F]+ [TDRB] [^\n]+" deflines "${defs}")
+set(defined "")
+foreach(d IN LISTS deflines)
+  string(REGEX REPLACE "^[0-9a-fA-F]+ [TDRB] +" "" dsym "${d}")
+  list(APPEND defined "${dsym}")
+endforeach()
+string(REGEX MATCHALL "[^\n]+" lines "${undef}")
+set(bad "")
+foreach(l IN LISTS lines)
+  string(STRIP "${l}" l)
+  if(l MATCHES "^U ")
+    string(REGEX REPLACE "^U +" "" sym "${l}")
+    list(FIND defined "${sym}" idx)
+    if(NOT idx EQUAL -1)
+      continue()
+    endif()
+    if(sym MATCHES "^__aeabi_d|df[0-9]?$|^__(add|sub|mul|div|neg|cmp|eq|ne|lt|le|gt|ge|unord|fix|float|extend|trunc).*df")
+      list(APPEND bad "${sym} (double-precision helper)")
+    else()
+      list(APPEND bad "${sym} (unexpected external dependency)")
+    endif()
+  endif()
+endforeach()
+if(bad)
+  string(REPLACE ";" "\n  " badtxt "${bad}")
+  message(FATAL_ERROR "Portability check FAILED for ${LIB}:\n  ${badtxt}")
+endif()
+message(STATUS "Portability check PASSED: ${LIB} has no external symbols outside the archive (no soft-double, no libc/libm).")

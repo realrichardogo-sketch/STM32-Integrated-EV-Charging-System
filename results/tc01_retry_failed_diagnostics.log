@@ -1,0 +1,83 @@
+
+========== STATUS ==========
+D P1 phase=7 step=42 stop=1 out_state=0 inhibit=1 cmd_seq=3 cmd_en=0 cmd_mv=0 cmd_ma=0 timeouts=2 out_fail=1 rx_ovf=0 tx_disc=0 stop_req=1
+D AD state=OFF faults=0x00000000 detail=0x00000000 ref=NOT_ARMED refusals=1 armed=0 arm_mv=2000 target_mv=0 ilim_ma=0 starts=0 stops=3 conv_cmd=3 conv_res=1 vmask=0x00000001
+D CONV conv=0 mode=0 run=0 vin_mv=11854 vout_mv=0 vout_meas_mv=0 iout_ma=0 duty_x1e4=0 flt=0x00000000 present=0x00000000 prim=0 stop=0 moe=0 bif=0 comp1=0 valid=1 age_ms=0 seq=2914726
+D CAN state=2 tec=108 rec=0 rx_ovf_sw=0 rx_ovf_hw=0 rx_invalid=0 tx_error=0 bus_off_ev=0 rx=175 tx=213 tx_conf=212 tx_dropped=0
+D SYS t_ms=291475 isr_max=2000 isr_last=1670 isr_off=2000 isr_en=0 isr_up=0 isr_n=2914730 reset=0x14000000 wdg=1 halt=0 init_err=0x00000000 stack_free=86884 nvic_ok=1 uart_rxovf=0 uart_rxerr=0 uart_txdrop=0 b1=0 events=58 out_en=0
+OK STATUS
+
+
+========== FAULT ==========
+D FAULT ad_faults=0x00000000 ad_detail=0x00000000 ad_state=OFF last_ref=NOT_ARMED conv_latched=0x00000000 conv_present=0x00000000 conv_primary=0 conv_stop=0 bif=0 comp1=0 freeze=1 freeze_count=1 clear=OK
+OK FAULT
+
+
+========== EVENTS ==========
+D EV i=0 t=0 type=BOOT prev=0 next=0 arg=335544320
+D EV i=1 t=0 type=OUT_CMD prev=0 next=0 arg=0
+D EV i=2 t=2 type=CAN_STATE prev=0 next=1 arg=0
+D EV i=3 t=2 type=P1_STEP prev=0 next=2 arg=0
+D EV i=4 t=2 type=P1_PHASE prev=0 next=1 arg=0
+D EV i=5 t=10000 type=P1_STEP prev=2 next=3 arg=0
+D EV i=6 t=10000 type=P1_STEP prev=3 next=4 arg=0
+D EV i=7 t=15000 type=P1_STEP prev=4 next=40 arg=0
+D EV i=8 t=15000 type=P1_PHASE prev=1 next=6 arg=0
+D EV i=9 t=15000 type=COMM_TIMEOUT prev=0 next=0 arg=4039176445
+D EV i=10 t=15000 type=FREEZE prev=0 next=0 arg=3
+D EV i=11 t=16000 type=P1_STEP prev=40 next=42 arg=0
+D EV i=12 t=16000 type=P1_PHASE prev=6 next=7 arg=0
+D EV i=13 t=36509 type=RESTART prev=0 next=0 arg=0
+D EV i=14 t=36509 type=P1_STEP prev=42 next=2 arg=0
+D EV i=15 t=36509 type=P1_PHASE prev=7 next=1 arg=0
+D EV i=16 t=36514 type=CAN_STATE prev=1 next=2 arg=96
+D EV i=17 t=36515 type=CAN_STATE prev=2 next=3 arg=128
+D EV i=18 t=38777 type=CAN_STATE prev=3 next=2 arg=127
+D EV i=19 t=38781 type=P1_STEP prev=2 next=4 arg=0
+D EV i=20 t=38843 type=P1_STEP prev=4 next=5 arg=0
+D EV i=21 t=38843 type=P1_PHASE prev=1 next=2 arg=0
+D EV i=22 t=39043 type=P1_STEP prev=5 next=7 arg=0
+D EV i=23 t=39294 type=P1_STEP prev=7 next=8 arg=0
+D EV i=24 t=39294 type=P1_STEP prev=8 next=9 arg=0
+D EV i=25 t=39544 type=OUT_CMD prev=1 next=20 arg=500
+D EV i=26 t=39544 type=AD_REFUSE prev=0 next=1 arg=2000
+D EV i=27 t=39544 type=OUT_CMD prev=0 next=0 arg=0
+D EV i=28 t=39544 type=P1_STEP prev=9 next=12 arg=0
+D EV i=29 t=39544 type=P1_PHASE prev=2 next=4 arg=0
+D EV i=30 t=39644 type=CAN_STATE prev=2 next=1 arg=95
+D EV i=31 t=40544 type=P1_STEP prev=12 next=42 arg=0
+D EV i=32 t=40544 type=P1_PHASE prev=4 next=7 arg=0
+D EV i=33 t=47345 type=OPER_STOP prev=0 next=2 arg=0
+D EV i=34 t=80090 type=CONV_STATE prev=0 next=3 arg=0
+D EV i=35 t=80090 type=CONV_FAULT prev=0 next=3 arg=8
+D EV i=36 t=124217 type=CONV_REQ prev=3 next=1 arg=0
+D EV i=37 t=124217 type=CLEAR prev=0 next=0 arg=1
+D EV i=38 t=124217 type=CONV_STATE prev=3 next=0 arg=0
+D EV i=39 t=163966 type=OPER_STOP prev=0 next=2 arg=0
+D EV i=40 t=192933 type=RESTART prev=0 next=0 arg=0
+D EV i=41 t=192933 type=P1_STEP prev=42 next=2 arg=0
+D EV i=42 t=192933 type=P1_PHASE prev=7 next=1 arg=0
+D EV i=43 t=192938 type=CAN_STATE prev=1 next=2 arg=96
+D EV i=44 t=192939 type=CAN_STATE prev=2 next=3 arg=128
+D EV i=45 t=202933 type=P1_STEP prev=2 next=3 arg=0
+D EV i=46 t=202933 type=P1_STEP prev=3 next=4 arg=0
+D EV i=47 t=207933 type=P1_STEP prev=4 next=40 arg=0
+D EV i=48 t=207933 type=P1_PHASE prev=1 next=6 arg=0
+D EV i=49 t=207933 type=COMM_TIMEOUT prev=0 next=0 arg=4039176445
+D EV i=50 t=207933 type=FREEZE prev=0 next=0 arg=3
+D EV i=51 t=208933 type=P1_STEP prev=40 next=42 arg=0
+D EV i=52 t=208933 type=P1_PHASE prev=6 next=7 arg=0
+D EV i=53 t=209965 type=ARM prev=0 next=0 arg=2000
+D EV i=54 t=213612 type=CAN_STATE prev=3 next=2 arg=127
+D EV i=55 t=226598 type=OPER_STOP prev=0 next=2 arg=0
+D EV i=56 t=226598 type=DISARM prev=0 next=1 arg=2000
+D EV i=57 t=226598 type=STOP_REQ prev=0 next=1 arg=5
+OK EVENTS n=58 total=58
+
+
+========== FREEZE ==========
+D FREEZE crc_ok=1 crc=0xA3B110F7 trigger=3 count=1 t=207933 fw=0x00000100 reset=0x14000000 p1_phase=6 p1_step=40 p1_stop=0 ad_state=OFF ad_faults=0x00000000 ad_detail=0x00000000
+D FREEZE_CMD en=0 mv=0 ma=0 can_state=3 tec=128 rec=0
+D FREEZE_MEAS vin_mv=11858 vout_mv=0 iout_ma=0 duty_x1e4=0 conv=0 flt=0x00000000 prim=0 moe=0 t=207933
+OK FREEZE valid=1
+

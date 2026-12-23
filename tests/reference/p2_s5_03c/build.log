@@ -1,0 +1,161 @@
+[1/84] Building ASM object fw/CMakeFiles/st_device.dir/third_party/stm32cubeg4/startup/startup_stm32g474xx.s.obj
+[2/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/fw/s22_vectors.c.obj
+[3/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_system.c.obj
+[4/84] Building C object fw/CMakeFiles/st_device.dir/third_party/stm32cubeg4/device/system_stm32g4xx.c.obj
+[5/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_time.c.obj
+[6/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_iface.c.obj
+[7/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_cl/cl_ctrl.c.obj
+[8/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/s5_ccm_text_c.c.obj
+[9/84] Building C object fw/CMakeFiles/p2_s2_1_pwm.dir/src/clock.c.obj
+[10/84] Building C object fw/CMakeFiles/p2_stage1_ol.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/meas.c.obj
+[11/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_pwm.c.obj
+[12/84] Linking C static library fw/libst_device.a
+[13/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_logic.c.obj
+[14/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/clock.c.obj
+[15/84] Building C object fw/CMakeFiles/p2_s2_1_pwm.dir/src/pwm_test.c.obj
+[16/84] Building C object fw/CMakeFiles/p2_s2_1_pwm.dir/src/main.c.obj
+[17/84] Building C object fw/CMakeFiles/p2_stage1_ol.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/ramp.c.obj
+[18/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/s22_vectors.c.obj
+[19/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s2_2/s22_analog.c.obj
+[20/84] Building C object fw/CMakeFiles/p2_stage1_ol.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/fault.c.obj
+[21/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/s2_2/s22_time.c.obj
+[22/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/s2_2/s22_pwm.c.obj
+[23/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/clock.c.obj
+[24/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/s2_2/s22_logic.c.obj
+[25/84] Building C object fw/CMakeFiles/p2_stage1_cl.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/meas.c.obj
+[26/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/s2_2/ol_ctrl.c.obj
+[27/84] Building C object fw/CMakeFiles/p2_stage1_cl.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/ramp.c.obj
+[28/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/s22_vectors.c.obj
+[29/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/s2_cl/cl_ctrl.c.obj
+[30/84] Linking C static library fw/libp2_stage1_ol.a
+-- Portability check PASSED: /home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/libp2_stage1_ol.a has no external symbols outside the archive (no soft-double, no libc/libm).
+[31/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/s2_2/s22_analog.c.obj
+[32/84] Building C object fw/CMakeFiles/p2_stage1_cl.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/pi.c.obj
+[33/84] Building C object fw/CMakeFiles/p2_stage1_cl.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/fault.c.obj
+[34/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/s2_2/s22_logic.c.obj
+[35/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/s2_2/s22_time.c.obj
+[36/84] Building C object fw/CMakeFiles/p2_stage1_cl.dir/home/jiatu/projects/project2/Stage1_SW_Simulation/Stage1_SW/src/converter.c.obj
+[37/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/s2_2/s22_pwm.c.obj
+[38/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/s2_2/s22_analog.c.obj
+[39/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/main_s4.c.obj
+[40/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/s22_vectors.c.obj
+[41/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/clock.c.obj
+[42/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/s2_cl/cl_ctrl.c.obj
+[43/84] Building ASM object fw/CMakeFiles/st_device_s4.dir/third_party/stm32cubeg4/startup/startup_stm32g474xx.s.obj
+[44/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/s2_2/s22_time.c.obj
+[45/84] Building C object CMakeFiles/p2_s4_integration_ccm_diag_c_fw.dir/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/src/s4/s4_ctrl.c.obj
+[46/84] Linking C static library fw/libp2_stage1_cl.a
+-- Portability check PASSED: /home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/libp2_stage1_cl.a has no external symbols outside the archive (no soft-double, no libc/libm).
+[47/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/clock.c.obj
+[48/84] Building C object fw/CMakeFiles/p2_s2_2_fw.dir/src/s2_2/main_s22.c.obj
+[49/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/s2_2/s22_pwm.c.obj
+[50/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/s2_2/s22_logic.c.obj
+[51/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s4/s4_system.c.obj
+[52/84] Building C object fw/CMakeFiles/st_system_s4.dir/third_party/stm32cubeg4/device/system_stm32g4xx.c.obj
+[53/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/s2_2/s22_analog.c.obj
+[54/84] Building C object fw/CMakeFiles/p2_s2_cl_fw.dir/src/s2_cl/main_cl.c.obj
+[55/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s2_cl/cl_ctrl.c.obj
+[56/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/s22_vectors.c.obj
+[57/84] Linking C static library fw/libst_device_s4.a
+[58/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s4/s4_iface.c.obj
+[59/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s2_2/s22_time.c.obj
+[60/84] Linking C executable fw/p2_s2_1_pwm.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:          0 GB        32 KB      0.00%
+             RAM:        1592 B       128 KB      1.21%
+             ROM:        2452 B       512 KB      0.47%
+   text	   data	    bss	    dec	    hex	filename
+   2448	      4	   1588	   4040	    fc8	/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/p2_s2_1_pwm.elf
+[61/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s2_2/s22_logic.c.obj
+[62/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s2_2/s22_analog.c.obj
+[63/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/clock.c.obj
+[64/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s4/s4_system.c.obj
+[65/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s2_2/s22_pwm.c.obj
+[66/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s2_cl/cl_ctrl.c.obj
+[67/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s4/s4_iface.c.obj
+[68/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/s22_vectors.c.obj
+[69/84] Building C object fw/CMakeFiles/p2_s2_cl_diag_fw.dir/src/s2_cl/main_cl.c.obj
+[70/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s2_2/s22_pwm.c.obj
+[71/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s2_2/s22_time.c.obj
+[72/84] Linking C executable fw/p2_s2_2_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:          0 GB        32 KB      0.00%
+             RAM:        1872 B       128 KB      1.43%
+             ROM:        9556 B       512 KB      1.82%
+   text	   data	    bss	    dec	    hex	filename
+   9552	      4	   1868	  11424	   2ca0	/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/p2_s2_2_fw.elf
+-- S2-2 debugger interface addresses: as documented
+[73/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s2_2/s22_analog.c.obj
+[74/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/clock.c.obj
+[75/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s2_2/s22_logic.c.obj
+[76/84] Linking C executable fw/p2_s2_cl_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:          0 GB        32 KB      0.00%
+             RAM:        1952 B       128 KB      1.49%
+             ROM:       10352 B       512 KB      1.97%
+   text	   data	    bss	    dec	    hex	filename
+  10348	      4	   1948	  12300	   300c	/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/p2_s2_cl_fw.elf
+-- S2 closed-loop debugger interface addresses: as documented
+[77/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s4/main_s4.c.obj
+[78/84] Building C object fw/CMakeFiles/p2_s4_bench_fw.dir/src/s4/s4_ctrl.c.obj
+[79/84] Linking C executable p2_s4_integration_ccm_diag_c_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:       10008 B        32 KB     30.54%
+             RAM:        2584 B        96 KB      2.63%
+             ROM:       15740 B       512 KB      3.00%
+/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/p2_s4_integration_ccm_diag_c_fw.elf  :
+section               size        addr
+.isr_vector            472   134217728
+.ccmram_text         10008   268435456
+.text                 5032   134228208
+.rodata                212   134233240
+.ARM.extab               0   134233452
+.ARM                     0   134233452
+.preinit_array           0   134233452
+.init_array              8   134233452
+.fini_array              4   134233460
+.data                    4   536870912
+.bss                  1044   536870916
+._user_heap_stack     1536   536871960
+.ARM.attributes         48           0
+.comment                51           0
+.debug_info          54568           0
+.debug_abbrev         9096           0
+.debug_loc           36026           0
+.debug_aranges        1288           0
+.debug_ranges         5848           0
+.debug_line          30681           0
+.debug_str           11695           0
+.debug_frame          2668           0
+Total               170289
+
+
+-- Stage 4 debugger interface addresses: as documented
+-- S5-03 placement: 38 per-tick functions in CCM SRAM; start-up/main code in flash
+-- S5-03C memory map: MSP=0x20018000, Reset=0x8003bdd, ADC1_2=0x10000059; RAM sections below 0x20018000
+[80/84] Linking C executable fw/p2_s2_cl_diag_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:          0 GB        32 KB      0.00%
+             RAM:        2080 B       128 KB      1.59%
+             ROM:       10596 B       512 KB      2.02%
+   text	   data	    bss	    dec	    hex	filename
+  10592	      4	   2076	  12672	   3180	/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/p2_s2_cl_diag_fw.elf
+-- S2 closed-loop debugger interface addresses: as documented
+[81/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s4/main_s4.c.obj
+[82/84] Building C object fw/CMakeFiles/p2_s4_integration_fw.dir/src/s4/s4_ctrl.c.obj
+[83/84] Linking C executable fw/p2_s4_bench_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:          0 GB        32 KB      0.00%
+             RAM:        2584 B       128 KB      1.97%
+             ROM:       15392 B       512 KB      2.94%
+   text	   data	    bss	    dec	    hex	filename
+  15388	      4	   2580	  17972	   4634	/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/p2_s4_bench_fw.elf
+-- Stage 4 debugger interface addresses: as documented
+[84/84] Linking C executable fw/p2_s4_integration_fw.elf
+Memory region         Used Size  Region Size  %age Used
+         CCMSRAM:          0 GB        32 KB      0.00%
+             RAM:        2584 B       128 KB      1.97%
+             ROM:       15404 B       512 KB      2.94%
+   text	   data	    bss	    dec	    hex	filename
+  15400	      4	   2580	  17984	   4640	/home/jiatu/projects/project2/Stage2_STM32_Drivers/Stage2_FW/build/s5-ccm-c-diag-release/fw/p2_s4_integration_fw.elf
+-- Stage 4 debugger interface addresses: as documented

@@ -1,0 +1,71 @@
+--- results/evidence_tc01_meas_stale_20261223/pre_fix_sources/test_p3_unit.c	2026-12-23 12:20:42.910678227 +0800
++++ tests/p3_host/test_p3_unit.c	2026-12-23 12:18:09.974692525 +0800
+@@ -464,6 +464,60 @@
+ 
+ /* Regression (found by SIL TC06): Project 1 clamps a BCL above the CML maximum to the SAME command,
+  * so no new seq reaches apply(); the adapter must still stop (no silent continuation). */
++/* TC01 hardware failure 2026-12-23 (P3_FLT_MEAS_STALE, detail 0xFFFFFFFF): the main loop read
++ * its tick (N) before copying an ISR sample stamped N+1. output_p2 freshness semantics are kept
++ * unchanged; the fix is the caller ordering in main_p3.c (application tick read after the
++ * telemetry snapshot, guarded by inspection T01), which guarantees sample tick <= app tick. */
++static void test_meas_timestamp_order(void)
++{
++    rig_t r;
++    /* 1. the hardware failure, reproduced: RUNNING, valid sample, seq != 0, t_ms = now + 1 */
++    rig_init_(&r);
++    start_(&r);
++    r.now++;
++    p3_meas_t m = meas_ok_(r.now + 1u, 2u, S4_RUN_STEADY, 1u, 2000, 192);
++    p3_out_set_meas(&r.a, &m);
++    p3_out_poll(&r.a, r.now, &r.link);
++    CHECK_EQ(P3_FLT_MEAS_STALE, r.a.faults);
++    CHECK_EQ(0xFFFFFFFFu, r.a.fault_detail);
++    CHECK_EQ(0, r.a.armed);                                   /* fault -> DISARM preserved */
++    /* 2. corrected ordering (sample tick <= app tick): no fault, still RUNNING */
++    rig_init_(&r);
++    start_(&r);
++    for (uint32_t lag = 0u; lag <= P3_MEAS_STALE_MS; ++lag) {
++        r.now++;
++        m = meas_ok_(r.now - lag, 2u, S4_RUN_STEADY, 1u, 2000, 192);
++        m.seq = r.now;
++        p3_out_set_meas(&r.a, &m);
++        p3_out_poll(&r.a, r.now, &r.link);
++    }
++    CHECK_EQ(0u, r.a.faults);
++    CHECK_EQ(P3_AD_RUNNING, r.a.state);
++    /* 3. freshness limit unchanged: 20 ms accepted, 21 ms rejected, also across the tick wrap */
++    m = meas_ok_(1000u, 2u, S4_RUN_STEADY, 1u, 2000, 192);
++    r.a.meas = m;
++    CHECK(p3_out_meas_fresh(&r.a, 1020u, P3_MEAS_STALE_MS));
++    CHECK(!p3_out_meas_fresh(&r.a, 1021u, P3_MEAS_STALE_MS));
++    CHECK(!p3_out_meas_fresh(&r.a, 999u, P3_MEAS_STALE_MS));  /* sample ahead: never fresh */
++    r.a.meas.t_ms = 0xFFFFFFF0u;
++    CHECK(p3_out_meas_fresh(&r.a, 0x00000004u, P3_MEAS_STALE_MS));   /* age 20 over the wrap */
++    CHECK(!p3_out_meas_fresh(&r.a, 0x00000005u, P3_MEAS_STALE_MS));  /* age 21 over the wrap */
++    r.a.meas.t_ms = 1000u;
++    r.a.meas.valid = 0u;
++    CHECK(!p3_out_meas_fresh(&r.a, 1000u, P3_MEAS_STALE_MS));
++    r.a.meas.valid = 1u;
++    r.a.meas.seq = 0u;
++    CHECK(!p3_out_meas_fresh(&r.a, 1000u, P3_MEAS_STALE_MS));
++    /* 4. ARM uses the same rule: a sample ahead of the ARM tick is refused, an equal tick accepted */
++    rig_init_(&r);
++    m = meas_ok_(r.now + 1u, 0u, S4_RUN_IDLE, 0u, 0, 0);
++    p3_out_set_meas(&r.a, &m);
++    CHECK_EQ(P3_RES_MEAS, p3_out_arm(&r.a, 2000u, r.now));
++    m = meas_ok_(r.now, 0u, S4_RUN_IDLE, 0u, 0, 0);
++    p3_out_set_meas(&r.a, &m);
++    CHECK_EQ(P3_RES_OK, p3_out_arm(&r.a, 2000u, r.now));
++}
++
+ static void test_bcl_change_without_new_command(void)
+ {
+     rig_t r;
+@@ -641,6 +695,7 @@
+     RUN(test_reject_fault_clear);
+     RUN(test_conv_fault_and_p2_clear);
+     RUN(test_supervision);
++    RUN(test_meas_timestamp_order);
+     RUN(test_bcl_change_without_new_command);
+     RUN(test_run_time_limit);
+     RUN(test_operator_stop);

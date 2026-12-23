@@ -1,0 +1,108 @@
+# objdump -h
+  0 .isr_vector   000001d8  08000000  08000000  00010000  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .ccmram_text  00002718  10000000  080001d8  00020000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .text         000013a8  080028f0  080028f0  000228f0  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  3 .rodata       000000d4  08003c98  08003c98  00023c98  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+--
+  5 .ARM          00000000  08003d6c  08003d6c  00030004  2**0
+                  CONTENTS
+  6 .preinit_array 00000000  08003d6c  08003d6c  00030004  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  7 .init_array   00000008  08003d6c  08003d6c  00023d6c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .fini_array   00000004  08003d74  08003d74  00023d74  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .data         00000004  20000000  08003d78  00030000  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 10 .bss          00000414  20000004  08003d7c  00030004  2**2
+                  ALLOC
+ 11 ._user_heap_stack 00000600  20000418  08003d7c  00030418  2**0
+                  ALLOC
+
+# vector[0..3] and vector @0x88 (ADC1_2)
+ 8000000 00800120 dd3b0008 212b0008 292b0008  ... .;..!+..)+..
+ 8000088 59000010                             Y...            
+
+# key symbols
+00000200 A _Min_Heap_Size
+00000400 A _Min_Stack_Size
+080001d8 A _siccm_text
+08003a9c t s5_ccm_text_c_load_
+08003bdc W Reset_Handler
+08003d0c R g_s5_ccm_build_id
+10000000 T _sccm_text
+10000058 T ADC1_2_IRQHandler
+10002718 T _eccm_text
+20000000 D _sdata
+20000004 D _edata
+20000004 B _sbss
+20000020 B g_s4_status
+200000c8 B g_s4_cmd
+200000f0 B g_s4_adc
+20000158 B g_s4_debug
+2000029c b s_mon
+20000418 B _ebss
+20018000 A P2_CCM_ALIAS_BASE
+20018000 R _estack
+20020000 A P2_CCM_ALIAS_END
+
+# .init_array
+ 8003d6c 59290008 9d3a0008                    Y)...:..        
+
+# CCM functions
+10000000 00000058 t mon_publish_
+10000058 000003e4 T ADC1_2_IRQHandler
+1000043c 00000064 T s4_config_valid
+100004a0 00000074 T s4_ctrl_init
+10000514 00000050 T s4_clear_reaches_converter
+10000564 00000af0 T s4_step
+10001054 00000078 T s4_output_result
+100010cc 00000024 T cl_ctrl_init
+100010f0 0000001a T cl_ctrl_takes_cmd
+1000110c 00000100 T cl_ctrl_step
+1000120c 0000002a T cl_ctrl_output_result
+10001238 0000001c T s4_mon_reset
+10001254 0000004c T s4_mon_add
+100012a0 00000064 T s22_duty_to_ccr
+10001304 00000050 T s22_vrefp_from_vrefint
+10001354 00000044 T s22_vrefp_valid
+10001398 0000006c T s22_dac_code
+10001404 00000074 T s22_normalize_counts
+10001478 00000064 T s22_vin_present
+100014dc 000000d4 T s22_test_entry_check
+100015b0 0000000a T s22_cmd_fresh
+100015bc 0000000c T s22_pwm_set_ccr
+100015c8 00000050 T s22_pwm_output_on
+10001618 00000018 T s22_pwm_output_off
+10001630 00000010 T s22_pwm_moe
+10001640 00000010 T s22_pwm_bif
+10001650 00000024 T s22_pwm_try_clear_bif
+10001674 0000000c T s22_cycles
+10001680 00000024 T s22_analog_read_injected
+100016a4 00000010 T s22_comp1_high
+100016b4 00000010 T meas_cal_init
+100016c4 00000068 T meas_cal_set_offset_from_adc
+1000172c 00000170 T meas_from_adc
+1000189c 00000020 T fault_init
+100018bc 00000364 T fault_evaluate
+10001c20 00000048 T fault_clear_blockers
+10001c68 0000004c T fault_clear
+10001cb4 00000018 T fault_latched_mask
+10001ccc 00000018 T fault_present_mask
+10001ce4 00000030 T fault_primary
+10001d14 00000060 T converter_init
+10001d74 000003ae T converter_step
+10002124 000000ac T ramp_init
+100021d0 00000068 T ramp_reset
+10002238 00000070 T ramp_set_target
+100022a8 0000007c T ramp_step
+10002324 0000002c T ramp_at_target
+10002350 0000003c T pi_params_default
+1000238c 00000108 T pi_params_validate
+10002494 00000074 T pi_init
+10002508 00000078 T pi_reset
+10002580 00000198 T pi_step

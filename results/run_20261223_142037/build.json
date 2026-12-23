@@ -1,0 +1,61 @@
+{
+ "target": "build",
+ "results": [
+  {
+   "id": "B01",
+   "name": "Integrated firmware build (arm-none-eabi-gcc, -Werror on P1/P2/P3 code)",
+   "category": "static",
+   "environment": "WSL2 host, GNU toolchains",
+   "firmware": "p3_fw",
+   "preconditions": "-",
+   "input": "-",
+   "expected": "build succeeds, 0 errors",
+   "observed": "0 errors, 0 warnings",
+   "status": "PASS",
+   "evidence": "build/fw_build.log",
+   "failure_reason": ""
+  },
+  {
+   "id": "B02",
+   "name": "Project 2 S5-03C image reproduced byte-identically from the Project 3 copy",
+   "category": "static",
+   "environment": "WSL2 host, GNU toolchains",
+   "firmware": "p3_fw",
+   "preconditions": "-",
+   "input": "-",
+   "expected": "build succeeds, 0 errors",
+   "observed": "HEX/BIN SHA-256 equal to the archived hardware-tested image",
+   "status": "PASS",
+   "evidence": "build/p2_baseline_build.log",
+   "failure_reason": ""
+  },
+  {
+   "id": "B03",
+   "name": "Host builds (P3 tests + SIL, ASan/UBSan, P1 regression, P2 host, Stage 1)",
+   "category": "static",
+   "environment": "WSL2 host, GNU toolchains",
+   "firmware": "p3_fw",
+   "preconditions": "-",
+   "input": "-",
+   "expected": "build succeeds, 0 errors",
+   "observed": "0 warnings",
+   "status": "PASS",
+   "evidence": "build/host_build.log",
+   "failure_reason": ""
+  },
+  {
+   "id": "B04",
+   "name": "F103 B vehicle firmware, 8 scenario images (arm-none-eabi-gcc, -Werror on P3/P1 code)",
+   "category": "static",
+   "environment": "WSL2 host, GNU toolchains",
+   "firmware": "p3_fw",
+   "preconditions": "-",
+   "input": "-",
+   "expected": "build succeeds, 0 errors",
+   "observed": "0 warnings",
+   "status": "PASS",
+   "evidence": "build/f103b_build.log",
+   "failure_reason": ""
+  }
+ ]
+}

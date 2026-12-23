@@ -1,0 +1,1507 @@
+Archive member included to satisfy reference by file (symbol)
+
+libf1_core.a(gbt_id.c.obj)    CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj (gbt_id_classify)
+libf1_core.a(gbt_node.c.obj)  CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (gbt_node_set_connected)
+libf1_core.a(gbt_integration.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (gbt_integ_attach)
+libf1_core.a(sim_plant.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (sim_plant_init)
+libf1_core.a(battery_model.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj (battery_model_init)
+libf1_core.a(port_f103.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (gbt_port_f103_init)
+libf1_core.a(gbt_types.c.obj)
+                              libf1_core.a(gbt_node.c.obj) (gbt_can_frame_is_valid)
+libf1_core.a(gbt_outbox.c.obj)
+                              libf1_core.a(gbt_node.c.obj) (gbt_outbox_init)
+libf1_core.a(gbt_timer.c.obj)
+                              libf1_core.a(gbt_node.c.obj) (gbt_time_elapsed)
+libf1_core.a(gbt_tp.c.obj)    libf1_core.a(gbt_node.c.obj) (gbt_tp_init)
+libf1_core.a(gbt_safety.c.obj)
+                              libf1_core.a(gbt_node.c.obj) (gbt_safety_disable)
+libf1_core.a(gbt_charger_sm.c.obj)
+                              libf1_core.a(gbt_node.c.obj) (gbt_csm_accept_tp)
+libf1_core.a(gbt_vehicle_sm.c.obj)
+                              libf1_core.a(gbt_node.c.obj) (gbt_vsm_start)
+libf1_core.a(gbt_spsc.c.obj)  libf1_core.a(port_f103.c.obj) (gbt_spsc_init)
+libf1_core.a(gbt_ring.c.obj)  libf1_core.a(gbt_outbox.c.obj) (gbt_ring_init)
+libf1_core.a(gbt_codec.c.obj)
+                              libf1_core.a(gbt_safety.c.obj) (gbt_current_raw_to_magnitude_ma)
+libf1_core.a(gbt_codec_ext.c.obj)
+                              libf1_core.a(gbt_charger_sm.c.obj) (gbt_encode_ccs)
+libf1_core.a(gbt_bits.c.obj)  libf1_core.a(gbt_codec_ext.c.obj) (gbt_bits_get)
+libf1_hal.a(can.c.obj)        CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (MX_CAN_Init)
+libf1_hal.a(gpio.c.obj)       CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (MX_GPIO_Init)
+libf1_hal.a(system_stm32f1xx.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj (SystemInit)
+libf1_hal.a(stm32f1xx_hal.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (HAL_Init)
+libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                              libf1_hal.a(can.c.obj) (HAL_CAN_Init)
+libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+                              libf1_hal.a(stm32f1xx_hal.c.obj) (HAL_NVIC_SetPriorityGrouping)
+libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+                              libf1_hal.a(can.c.obj) (HAL_GPIO_Init)
+libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+                              CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj (HAL_RCC_OscConfig)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (atexit)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (exit)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (__libc_fini_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o) (_global_impure_ptr)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (__libc_init_array)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+                              libf1_core.a(port_f103.c.obj) (memcpy)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (memset)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+                              CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj (strcmp)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o) (__register_exitproc)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o) (__call_exitprocs)
+/usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+                              /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+ .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+ .rodata        0x0000000000000000       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+ .text          0x0000000000000000       0x70 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.extab     0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.exidx     0x0000000000000000       0x10 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .debug_line    0x0000000000000000       0x87 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .debug_str     0x0000000000000000       0x94 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.attributes
+                0x0000000000000000       0x1b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .text          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .text.p3v_scenario_name
+                0x0000000000000000       0x18 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+ .text          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+ .text          0x0000000000000000       0x14 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+ .data          0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+ .bss           0x0000000000000000        0x0 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_id.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_id.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_id.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_node.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_node.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_period_ms
+                0x0000000000000000        0xc libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_tx_disable_all
+                0x0000000000000000       0x18 libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_push
+                0x0000000000000000       0x20 libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_peer_error
+                0x0000000000000000       0x3c libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_restart_session
+                0x0000000000000000       0xcc libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_shutdown
+                0x0000000000000000       0x44 libf1_core.a(gbt_node.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_integration.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_integration.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_fi04_pass_begin
+                0x0000000000000000       0x48 libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_fi04_pass_note
+                0x0000000000000000        0xc libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_fi04_pass_end
+                0x0000000000000000        0x8 libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_fi04_on_apply
+                0x0000000000000000      0x124 libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_integ_set_evlog
+                0x0000000000000000       0x20 libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_integ_detach
+                0x0000000000000000       0x3c libf1_core.a(gbt_integration.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(sim_plant.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(sim_plant.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(sim_plant.c.obj)
+ .text.sim_plant_arm_disable_capture
+                0x0000000000000000        0xc libf1_core.a(sim_plant.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(battery_model.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(battery_model.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(battery_model.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(port_f103.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(port_f103.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(port_f103.c.obj)
+ .text.gbt_port_f103_deinit
+                0x0000000000000000       0x40 libf1_core.a(port_f103.c.obj)
+ .text.gbt_port_f103_get_diag
+                0x0000000000000000       0xc8 libf1_core.a(port_f103.c.obj)
+ .text.gbt_hal_release
+                0x0000000000000000       0x20 libf1_core.a(port_f103.c.obj)
+ .text.gbt_hal_event
+                0x0000000000000000       0x2c libf1_core.a(port_f103.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_types.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_types.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_types.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_outbox.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_outbox.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_outbox.c.obj)
+ .text.gbt_outbox_count
+                0x0000000000000000        0x8 libf1_core.a(gbt_outbox.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_timer.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_timer.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_timer.c.obj)
+ .text.gbt_timer_is_armed
+                0x0000000000000000        0xc libf1_core.a(gbt_timer.c.obj)
+ .text.gbt_timer_elapsed
+                0x0000000000000000       0x10 libf1_core.a(gbt_timer.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_tp.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_tp.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_tp.c.obj)
+ .text.gbt_tp_default_params
+                0x0000000000000000       0x3c libf1_core.a(gbt_tp.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_safety.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_safety.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_safety.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_charger_sm.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_charger_sm.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_charger_sm.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_vehicle_sm.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_vehicle_sm.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_vehicle_sm.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_spsc.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_spsc.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_spsc.c.obj)
+ .text.gbt_spsc_count
+                0x0000000000000000       0x10 libf1_core.a(gbt_spsc.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_ring.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_ring.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_ring.c.obj)
+ .text.gbt_ring_count
+                0x0000000000000000       0x2c libf1_core.a(gbt_ring.c.obj)
+ .text.gbt_ring_capacity
+                0x0000000000000000       0x2c libf1_core.a(gbt_ring.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_codec.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_codec.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_codec_put_u24
+                0x0000000000000000        0xc libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_codec_get_u24
+                0x0000000000000000       0x10 libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_codec_get_u32
+                0x0000000000000000        0x4 libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_voltage_0p01v_raw_to_mv
+                0x0000000000000000        0x8 libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_temp_raw_to_degc
+                0x0000000000000000        0x4 libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_decode_chm
+                0x0000000000000000       0x5c libf1_core.a(gbt_codec.c.obj)
+ .text.gbt_decode_bsd
+                0x0000000000000000       0x68 libf1_core.a(gbt_codec.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_codec_ext.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_codec_ext.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_codec_ext.c.obj)
+ .text.decode_stop.part.0
+                0x0000000000000000       0x94 libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_decode_bst
+                0x0000000000000000       0x24 libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_decode_cst
+                0x0000000000000000       0x24 libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_decode_bem
+                0x0000000000000000       0x5c libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_decode_cem
+                0x0000000000000000       0x5c libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_decode_csd
+                0x0000000000000000       0x44 libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_csd_charger_number
+                0x0000000000000000        0x4 libf1_core.a(gbt_codec_ext.c.obj)
+ .text          0x0000000000000000        0x0 libf1_core.a(gbt_bits.c.obj)
+ .data          0x0000000000000000        0x0 libf1_core.a(gbt_bits.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_core.a(gbt_bits.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(can.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(can.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(can.c.obj)
+ .text.HAL_CAN_MspDeInit
+                0x0000000000000000       0x38 libf1_hal.a(can.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(gpio.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(gpio.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(gpio.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(system_stm32f1xx.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(system_stm32f1xx.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(system_stm32f1xx.c.obj)
+ .text.SystemCoreClockUpdate
+                0x0000000000000000       0x5c libf1_hal.a(system_stm32f1xx.c.obj)
+ .rodata.APBPrescTable
+                0x0000000000000000        0x8 libf1_hal.a(system_stm32f1xx.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_MspInit
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_MspDeInit
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DeInit
+                0x0000000000000000       0x20 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetTickPrio
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_SetTickFreq
+                0x0000000000000000       0x28 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetTickFreq
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_Delay
+                0x0000000000000000       0x24 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_SuspendTick
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_ResumeTick
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetHalVersion
+                0x0000000000000000        0x8 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetREVID
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetDEVID
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetUIDw0
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetUIDw1
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_GetUIDw2
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DBGMCU_EnableDBGSleepMode
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DBGMCU_DisableDBGSleepMode
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DBGMCU_EnableDBGStopMode
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DBGMCU_DisableDBGStopMode
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DBGMCU_EnableDBGStandbyMode
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text.HAL_DBGMCU_DisableDBGStandbyMode
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_MspInit
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_MspDeInit
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_DeInit
+                0x0000000000000000       0x7c libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_Stop
+                0x0000000000000000       0x60 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_RequestSleep
+                0x0000000000000000       0x28 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_WakeUp
+                0x0000000000000000       0x5c libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_IsSleepActive
+                0x0000000000000000       0x18 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_AbortTxRequest
+                0x0000000000000000       0x4c libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_GetTxTimestamp
+                0x0000000000000000       0x24 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_RxFifo0MsgPendingCallback
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_ErrorCallback
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_GetState
+                0x0000000000000000       0x28 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_GetError
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text.HAL_CAN_ResetError
+                0x0000000000000000       0x20 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_DisableIRQ
+                0x0000000000000000       0x28 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_SystemReset
+                0x0000000000000000       0x24 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_GetPriorityGrouping
+                0x0000000000000000       0x10 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_GetPriority
+                0x0000000000000000       0x68 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_SetPendingIRQ
+                0x0000000000000000       0x20 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_GetPendingIRQ
+                0x0000000000000000       0x24 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_ClearPendingIRQ
+                0x0000000000000000       0x20 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_NVIC_GetActive
+                0x0000000000000000       0x24 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_SYSTICK_CLKSourceConfig
+                0x0000000000000000       0x18 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_SYSTICK_Callback
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text.HAL_SYSTICK_IRQHandler
+                0x0000000000000000        0x8 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_DeInit
+                0x0000000000000000      0x13c libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_ReadPin
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_WritePin
+                0x0000000000000000        0x8 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_TogglePin
+                0x0000000000000000       0x14 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_LockPin
+                0x0000000000000000       0x2c libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_EXTI_Callback
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text.HAL_GPIO_EXTI_IRQHandler
+                0x0000000000000000       0x18 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .text          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .data          0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .bss           0x0000000000000000        0x0 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_DeInit
+                0x0000000000000000       0xe0 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_MCOConfig
+                0x0000000000000000       0x4c libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_EnableCSS
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_DisableCSS
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_GetSysClockFreq
+                0x0000000000000000       0x50 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_GetHCLKFreq
+                0x0000000000000000        0xc libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_GetPCLK1Freq
+                0x0000000000000000       0x20 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_GetPCLK2Freq
+                0x0000000000000000       0x20 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_GetOscConfig
+                0x0000000000000000       0x84 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_GetClockConfig
+                0x0000000000000000       0x40 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_CSSCallback
+                0x0000000000000000        0x4 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text.HAL_RCC_NMI_IRQHandler
+                0x0000000000000000       0x1c libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .text          0x0000000000000000        0xc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_info    0x0000000000000000      0x100 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_abbrev  0x0000000000000000       0xb7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_loc     0x0000000000000000       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_line    0x0000000000000000       0xc0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_str     0x0000000000000000      0x1e1 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-atexit.o)
+ .text          0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_info    0x0000000000000000      0x81a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_abbrev  0x0000000000000000      0x1ba /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_loc     0x0000000000000000       0x22 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_line    0x0000000000000000      0x16d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_str     0x0000000000000000      0x520 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .debug_frame   0x0000000000000000       0x28 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-exit.o)
+ .text          0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_info    0x0000000000000000      0x102 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_abbrev  0x0000000000000000       0xcf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_loc     0x0000000000000000       0x68 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_line    0x0000000000000000       0xed /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_str     0x0000000000000000      0x1d9 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .debug_frame   0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-fini.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .data          0x0000000000000000       0x64 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .rodata        0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_info    0x0000000000000000      0x863 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_abbrev  0x0000000000000000      0x151 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_aranges
+                0x0000000000000000       0x18 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_line    0x0000000000000000       0xe4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .debug_str     0x0000000000000000      0x556 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-impure.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+ .text          0x0000000000000000       0xac /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .bss           0x0000000000000000       0x8c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_info    0x0000000000000000      0x269 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_abbrev  0x0000000000000000      0x1bd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_loc     0x0000000000000000      0x1c4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_line    0x0000000000000000      0x1fc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_str     0x0000000000000000      0x28f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .debug_frame   0x0000000000000000       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__atexit.o)
+ .text          0x0000000000000000       0xc0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .bss           0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_info    0x0000000000000000      0x249 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_abbrev  0x0000000000000000      0x179 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_loc     0x0000000000000000      0x17d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_ranges  0x0000000000000000       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_line    0x0000000000000000      0x200 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_str     0x0000000000000000      0x253 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .debug_frame   0x0000000000000000       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-__call_atexit.o)
+ .text          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_info    0x0000000000000000       0xa3 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_abbrev  0x0000000000000000       0x6a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_loc     0x0000000000000000       0x15 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_line    0x0000000000000000       0x75 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_str     0x0000000000000000      0x179 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .ARM.attributes
+                0x0000000000000000       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(_exit.o)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+ .rodata        0x0000000000000000       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+ .eh_frame      0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+ .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+ .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000008000000 0x0000000000080000 xr
+RAM              0x0000000020000000 0x0000000000010000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+LOAD CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+LOAD CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+LOAD CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+LOAD CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+LOAD CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+LOAD libf1_core.a
+LOAD libf1_hal.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+                0x0000000020010000                _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000000000000800                _Min_Stack_Size = 0x800
+
+.isr_vector     0x0000000008000000      0x1e4
+ *(.isr_vector)
+ .isr_vector    0x0000000008000000      0x1e4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+                0x0000000008000000                g_pfnVectors
+                0x00000000080001e4                . = ALIGN (0x4)
+
+.eh_frame       0x00000000080001e4        0x0
+ .eh_frame      0x00000000080001e4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+
+.text           0x00000000080001e4     0x6910
+ *(.text*)
+ .text          0x00000000080001e4       0x88 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+ .text.SystemClock_Config
+                0x000000000800026c       0x6c CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+                0x000000000800026c                SystemClock_Config
+ .text.startup.main
+                0x00000000080002d8      0x19c CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+                0x00000000080002d8                main
+ .text.Error_Handler
+                0x0000000008000474        0x4 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+                0x0000000008000474                Error_Handler
+ .text.p3v_vehicle_params
+                0x0000000008000478       0x3c CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+                0x0000000008000478                p3v_vehicle_params
+ .text.p3v_init
+                0x00000000080004b4       0xd4 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+                0x00000000080004b4                p3v_init
+ .text.p3v_step
+                0x0000000008000588      0x120 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+                0x0000000008000588                p3v_step
+ .text.p3v_tx_filter
+                0x00000000080006a8       0x34 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+                0x00000000080006a8                p3v_tx_filter
+ .text.NMI_Handler
+                0x00000000080006dc        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006dc                NMI_Handler
+ .text.HardFault_Handler
+                0x00000000080006e0        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006e0                HardFault_Handler
+ .text.MemManage_Handler
+                0x00000000080006e4        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006e4                MemManage_Handler
+ .text.BusFault_Handler
+                0x00000000080006e8        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006e8                BusFault_Handler
+ .text.UsageFault_Handler
+                0x00000000080006ec        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006ec                UsageFault_Handler
+ .text.SVC_Handler
+                0x00000000080006f0        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006f0                SVC_Handler
+ .text.DebugMon_Handler
+                0x00000000080006f4        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006f4                DebugMon_Handler
+ .text.PendSV_Handler
+                0x00000000080006f8        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006f8                PendSV_Handler
+ .text.SysTick_Handler
+                0x00000000080006fc        0x4 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x00000000080006fc                SysTick_Handler
+ .text.USB_LP_CAN1_RX0_IRQHandler
+                0x0000000008000700        0xc CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+                0x0000000008000700                USB_LP_CAN1_RX0_IRQHandler
+ .text.HAL_MspInit
+                0x000000000800070c       0x44 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x000000000800070c                HAL_MspInit
+ .text.Reset_Handler
+                0x0000000008000750       0x48 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+                0x0000000008000750                Reset_Handler
+ .text.Default_Handler
+                0x0000000008000798        0x2 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+                0x0000000008000798                RTC_Alarm_IRQHandler
+                0x0000000008000798                EXTI2_IRQHandler
+                0x0000000008000798                TIM8_TRG_COM_IRQHandler
+                0x0000000008000798                TIM8_CC_IRQHandler
+                0x0000000008000798                TIM1_CC_IRQHandler
+                0x0000000008000798                TIM6_IRQHandler
+                0x0000000008000798                PVD_IRQHandler
+                0x0000000008000798                SDIO_IRQHandler
+                0x0000000008000798                EXTI3_IRQHandler
+                0x0000000008000798                EXTI0_IRQHandler
+                0x0000000008000798                I2C2_EV_IRQHandler
+                0x0000000008000798                ADC1_2_IRQHandler
+                0x0000000008000798                SPI1_IRQHandler
+                0x0000000008000798                TAMPER_IRQHandler
+                0x0000000008000798                TIM8_UP_IRQHandler
+                0x0000000008000798                DMA2_Channel2_IRQHandler
+                0x0000000008000798                DMA1_Channel4_IRQHandler
+                0x0000000008000798                USART3_IRQHandler
+                0x0000000008000798                RTC_IRQHandler
+                0x0000000008000798                DMA1_Channel7_IRQHandler
+                0x0000000008000798                CAN1_RX1_IRQHandler
+                0x0000000008000798                UART5_IRQHandler
+                0x0000000008000798                ADC3_IRQHandler
+                0x0000000008000798                TIM4_IRQHandler
+                0x0000000008000798                DMA2_Channel1_IRQHandler
+                0x0000000008000798                I2C1_EV_IRQHandler
+                0x0000000008000798                DMA1_Channel6_IRQHandler
+                0x0000000008000798                UART4_IRQHandler
+                0x0000000008000798                TIM3_IRQHandler
+                0x0000000008000798                RCC_IRQHandler
+                0x0000000008000798                TIM1_TRG_COM_IRQHandler
+                0x0000000008000798                DMA1_Channel1_IRQHandler
+                0x0000000008000798                Default_Handler
+                0x0000000008000798                EXTI15_10_IRQHandler
+                0x0000000008000798                TIM7_IRQHandler
+                0x0000000008000798                TIM5_IRQHandler
+                0x0000000008000798                EXTI9_5_IRQHandler
+                0x0000000008000798                SPI2_IRQHandler
+                0x0000000008000798                DMA1_Channel5_IRQHandler
+                0x0000000008000798                EXTI4_IRQHandler
+                0x0000000008000798                USB_HP_CAN1_TX_IRQHandler
+                0x0000000008000798                DMA1_Channel3_IRQHandler
+                0x0000000008000798                FSMC_IRQHandler
+                0x0000000008000798                TIM1_UP_IRQHandler
+                0x0000000008000798                WWDG_IRQHandler
+                0x0000000008000798                TIM2_IRQHandler
+                0x0000000008000798                TIM1_BRK_IRQHandler
+                0x0000000008000798                EXTI1_IRQHandler
+                0x0000000008000798                DMA2_Channel4_5_IRQHandler
+                0x0000000008000798                USART2_IRQHandler
+                0x0000000008000798                I2C2_ER_IRQHandler
+                0x0000000008000798                DMA1_Channel2_IRQHandler
+                0x0000000008000798                TIM8_BRK_IRQHandler
+                0x0000000008000798                CAN1_SCE_IRQHandler
+                0x0000000008000798                FLASH_IRQHandler
+                0x0000000008000798                USART1_IRQHandler
+                0x0000000008000798                SPI3_IRQHandler
+                0x0000000008000798                I2C1_ER_IRQHandler
+                0x0000000008000798                USBWakeUp_IRQHandler
+                0x0000000008000798                DMA2_Channel3_IRQHandler
+ *fill*         0x000000000800079a        0x2 
+ .text.gbt_msg_def
+                0x000000000800079c       0x14 libf1_core.a(gbt_id.c.obj)
+                0x000000000800079c                gbt_msg_def
+ .text.gbt_id_make
+                0x00000000080007b0       0x2c libf1_core.a(gbt_id.c.obj)
+                0x00000000080007b0                gbt_id_make
+ .text.gbt_id_parse
+                0x00000000080007dc       0x34 libf1_core.a(gbt_id.c.obj)
+                0x00000000080007dc                gbt_id_parse
+ .text.gbt_id_for_msg
+                0x0000000008000810       0x44 libf1_core.a(gbt_id.c.obj)
+                0x0000000008000810                gbt_id_for_msg
+ .text.gbt_id_classify
+                0x0000000008000854       0x74 libf1_core.a(gbt_id.c.obj)
+                0x0000000008000854                gbt_id_classify
+ .text.accept_none
+                0x00000000080008c8        0x4 libf1_core.a(gbt_node.c.obj)
+ .text.gbt_node_tx_enable
+                0x00000000080008cc       0x10 libf1_core.a(gbt_node.c.obj)
+                0x00000000080008cc                gbt_node_tx_enable
+ .text.gbt_node_tx_disable
+                0x00000000080008dc        0xc libf1_core.a(gbt_node.c.obj)
+                0x00000000080008dc                gbt_node_tx_disable
+ .text.gbt_node_timer_start
+                0x00000000080008e8       0x1c libf1_core.a(gbt_node.c.obj)
+                0x00000000080008e8                gbt_node_timer_start
+ .text.gbt_node_timer_stop
+                0x0000000008000904       0x10 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000904                gbt_node_timer_stop
+ .text.gbt_node_timer_expired
+                0x0000000008000914       0x14 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000914                gbt_node_timer_expired
+ .text.gbt_node_set_step
+                0x0000000008000928       0x64 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000928                gbt_node_set_step
+ .text.gbt_node_enter_timeout
+                0x000000000800098c       0x80 libf1_core.a(gbt_node.c.obj)
+                0x000000000800098c                gbt_node_enter_timeout
+ .text.gbt_node_init
+                0x0000000008000a0c       0x9c libf1_core.a(gbt_node.c.obj)
+                0x0000000008000a0c                gbt_node_init
+ .text.gbt_node_set_connected
+                0x0000000008000aa8       0x78 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000aa8                gbt_node_set_connected
+ .text.gbt_node_on_rx
+                0x0000000008000b20      0x154 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000b20                gbt_node_on_rx
+ .text.gbt_node_on_rx_overflow
+                0x0000000008000c74       0x34 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000c74                gbt_node_on_rx_overflow
+ .text.gbt_node_tick
+                0x0000000008000ca8      0x178 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000ca8                gbt_node_tick
+ .text.gbt_node_tx_check
+                0x0000000008000e20       0x48 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000e20                gbt_node_tx_check
+ .text.gbt_node_pop_tx
+                0x0000000008000e68       0x94 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000e68                gbt_node_pop_tx
+ .text.gbt_node_get_output
+                0x0000000008000efc       0x18 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000efc                gbt_node_get_output
+ .text.gbt_node_confirm_output
+                0x0000000008000f14       0x68 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000f14                gbt_node_confirm_output
+ .text.gbt_node_set_feedback
+                0x0000000008000f7c       0x20 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000f7c                gbt_node_set_feedback
+ .text.gbt_node_request_stop
+                0x0000000008000f9c       0x40 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000f9c                gbt_node_request_stop
+ .text.gbt_node_set_vehicle_demand
+                0x0000000008000fdc       0x20 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000fdc                gbt_node_set_vehicle_demand
+ .text.gbt_node_get_status
+                0x0000000008000ffc       0x64 libf1_core.a(gbt_node.c.obj)
+                0x0000000008000ffc                gbt_node_get_status
+ .text.apply    0x0000000008001060      0x1d4 libf1_core.a(gbt_integration.c.obj)
+ .text.observe  0x0000000008001234      0x290 libf1_core.a(gbt_integration.c.obj)
+ .text.gbt_integ_attach
+                0x00000000080014c4       0x64 libf1_core.a(gbt_integration.c.obj)
+                0x00000000080014c4                gbt_integ_attach
+ .text.gbt_integ_step
+                0x0000000008001528      0x3fc libf1_core.a(gbt_integration.c.obj)
+                0x0000000008001528                gbt_integ_step
+ .text.plant_feedback
+                0x0000000008001924       0x24 libf1_core.a(sim_plant.c.obj)
+ .text.plant_apply
+                0x0000000008001948       0x64 libf1_core.a(sim_plant.c.obj)
+ .text.sim_plant_init
+                0x00000000080019ac       0x14 libf1_core.a(sim_plant.c.obj)
+                0x00000000080019ac                sim_plant_init
+ .text.output_if_make_sink
+                0x00000000080019c0       0x24 libf1_core.a(sim_plant.c.obj)
+                0x00000000080019c0                output_if_make_sink
+ .text.battery_model_init
+                0x00000000080019e4       0x34 libf1_core.a(battery_model.c.obj)
+                0x00000000080019e4                battery_model_init
+ .text.battery_model_step
+                0x0000000008001a18       0x64 libf1_core.a(battery_model.c.obj)
+                0x0000000008001a18                battery_model_step
+ .text.tx_poll  0x0000000008001a7c       0xa4 libf1_core.a(port_f103.c.obj)
+ .text.HAL_CAN_RxFifo0MsgPendingCallback
+                0x0000000008001b20      0x198 libf1_core.a(port_f103.c.obj)
+                0x0000000008001b20                HAL_CAN_RxFifo0MsgPendingCallback
+ .text.HAL_CAN_ErrorCallback
+                0x0000000008001cb8       0x50 libf1_core.a(port_f103.c.obj)
+                0x0000000008001cb8                HAL_CAN_ErrorCallback
+ .text.gbt_port_f103_init
+                0x0000000008001d08       0xcc libf1_core.a(port_f103.c.obj)
+                0x0000000008001d08                gbt_port_f103_init
+ .text.gbt_hal_bind_output_sink
+                0x0000000008001dd4       0x44 libf1_core.a(port_f103.c.obj)
+                0x0000000008001dd4                gbt_hal_bind_output_sink
+ .text.gbt_hal_unbind_output_sink
+                0x0000000008001e18       0x2c libf1_core.a(port_f103.c.obj)
+                0x0000000008001e18                gbt_hal_unbind_output_sink
+ .text.gbt_hal_claim
+                0x0000000008001e44       0x28 libf1_core.a(port_f103.c.obj)
+                0x0000000008001e44                gbt_hal_claim
+ .text.gbt_hal_can_send
+                0x0000000008001e6c      0x114 libf1_core.a(port_f103.c.obj)
+                0x0000000008001e6c                gbt_hal_can_send
+ .text.gbt_hal_can_receive
+                0x0000000008001f80       0x30 libf1_core.a(port_f103.c.obj)
+                0x0000000008001f80                gbt_hal_can_receive
+ .text.gbt_hal_now_ms
+                0x0000000008001fb0       0x10 libf1_core.a(port_f103.c.obj)
+                0x0000000008001fb0                gbt_hal_now_ms
+ .text.gbt_hal_output_apply
+                0x0000000008001fc0       0x48 libf1_core.a(port_f103.c.obj)
+                0x0000000008001fc0                gbt_hal_output_apply
+ .text.gbt_hal_output_feedback
+                0x0000000008002008       0x3c libf1_core.a(port_f103.c.obj)
+                0x0000000008002008                gbt_hal_output_feedback
+ .text.gbt_hal_can_get_status
+                0x0000000008002044      0x13c libf1_core.a(port_f103.c.obj)
+                0x0000000008002044                gbt_hal_can_get_status
+ .text.gbt_can_frame_is_valid
+                0x0000000008002180       0x30 libf1_core.a(gbt_types.c.obj)
+                0x0000000008002180                gbt_can_frame_is_valid
+ .text.gbt_outbox_init
+                0x00000000080021b0       0x14 libf1_core.a(gbt_outbox.c.obj)
+                0x00000000080021b0                gbt_outbox_init
+ .text.gbt_outbox_push
+                0x00000000080021c4        0xc libf1_core.a(gbt_outbox.c.obj)
+                0x00000000080021c4                gbt_outbox_push
+ .text.gbt_outbox_peek
+                0x00000000080021d0        0xc libf1_core.a(gbt_outbox.c.obj)
+                0x00000000080021d0                gbt_outbox_peek
+ .text.gbt_outbox_pop
+                0x00000000080021dc        0xc libf1_core.a(gbt_outbox.c.obj)
+                0x00000000080021dc                gbt_outbox_pop
+ .text.gbt_time_elapsed
+                0x00000000080021e8        0x4 libf1_core.a(gbt_timer.c.obj)
+                0x00000000080021e8                gbt_time_elapsed
+ .text.gbt_timer_arm
+                0x00000000080021ec        0xc libf1_core.a(gbt_timer.c.obj)
+                0x00000000080021ec                gbt_timer_arm
+ .text.gbt_timer_disarm
+                0x00000000080021f8        0x8 libf1_core.a(gbt_timer.c.obj)
+                0x00000000080021f8                gbt_timer_disarm
+ .text.gbt_timer_expired
+                0x0000000008002200       0x1c libf1_core.a(gbt_timer.c.obj)
+                0x0000000008002200                gbt_timer_expired
+ .text.emit_abort
+                0x000000000800221c       0x98 libf1_core.a(gbt_tp.c.obj)
+ .text.tx_send_dt
+                0x00000000080022b4      0x164 libf1_core.a(gbt_tp.c.obj)
+ .text.gbt_tp_init
+                0x0000000008002418       0x74 libf1_core.a(gbt_tp.c.obj)
+                0x0000000008002418                gbt_tp_init
+ .text.gbt_tp_tx_busy
+                0x000000000800248c       0x10 libf1_core.a(gbt_tp.c.obj)
+                0x000000000800248c                gbt_tp_tx_busy
+ .text.gbt_tp_tx_start
+                0x000000000800249c      0x150 libf1_core.a(gbt_tp.c.obj)
+                0x000000000800249c                gbt_tp_tx_start
+ .text.gbt_tp_on_frame
+                0x00000000080025ec      0x728 libf1_core.a(gbt_tp.c.obj)
+                0x00000000080025ec                gbt_tp_on_frame
+ .text.gbt_tp_tick
+                0x0000000008002d14      0x10c libf1_core.a(gbt_tp.c.obj)
+                0x0000000008002d14                gbt_tp_tick
+ .text.gbt_safety_disable
+                0x0000000008002e20       0x48 libf1_core.a(gbt_safety.c.obj)
+                0x0000000008002e20                gbt_safety_disable
+ .text.gbt_safety_zero_current
+                0x0000000008002e68       0x20 libf1_core.a(gbt_safety.c.obj)
+                0x0000000008002e68                gbt_safety_zero_current
+ .text.gbt_safety_voltage_below_min
+                0x0000000008002e88       0x18 libf1_core.a(gbt_safety.c.obj)
+                0x0000000008002e88                gbt_safety_voltage_below_min
+ .text.gbt_safety_apply_bcl
+                0x0000000008002ea0       0xc8 libf1_core.a(gbt_safety.c.obj)
+                0x0000000008002ea0                gbt_safety_apply_bcl
+ .text.gbt_csm_stop.part.0
+                0x0000000008002f68       0x8c libf1_core.a(gbt_charger_sm.c.obj)
+ .text.on_bcl   0x0000000008002ff4       0x8c libf1_core.a(gbt_charger_sm.c.obj)
+ .text.gbt_csm_accept_tp
+                0x0000000008003080       0x38 libf1_core.a(gbt_charger_sm.c.obj)
+                0x0000000008003080                gbt_csm_accept_tp
+ .text.gbt_csm_start
+                0x00000000080030b8       0x20 libf1_core.a(gbt_charger_sm.c.obj)
+                0x00000000080030b8                gbt_csm_start
+ .text.gbt_csm_stop
+                0x00000000080030d8       0x10 libf1_core.a(gbt_charger_sm.c.obj)
+                0x00000000080030d8                gbt_csm_stop
+ .text.gbt_csm_on_msg
+                0x00000000080030e8      0x220 libf1_core.a(gbt_charger_sm.c.obj)
+                0x00000000080030e8                gbt_csm_on_msg
+ .text.gbt_csm_on_tp
+                0x0000000008003308       0xec libf1_core.a(gbt_charger_sm.c.obj)
+                0x0000000008003308                gbt_csm_on_tp
+ .text.gbt_csm_tick
+                0x00000000080033f4      0x1c4 libf1_core.a(gbt_charger_sm.c.obj)
+                0x00000000080033f4                gbt_csm_tick
+ .text.gbt_csm_build
+                0x00000000080035b8      0x1b0 libf1_core.a(gbt_charger_sm.c.obj)
+                0x00000000080035b8                gbt_csm_build
+ .text.gbt_vsm_stop.part.0
+                0x0000000008003768       0x74 libf1_core.a(gbt_vehicle_sm.c.obj)
+ .text.gbt_vsm_start
+                0x00000000080037dc        0x8 libf1_core.a(gbt_vehicle_sm.c.obj)
+                0x00000000080037dc                gbt_vsm_start
+ .text.gbt_vsm_stop
+                0x00000000080037e4        0xc libf1_core.a(gbt_vehicle_sm.c.obj)
+                0x00000000080037e4                gbt_vsm_stop
+ .text.gbt_vsm_on_msg
+                0x00000000080037f0      0x278 libf1_core.a(gbt_vehicle_sm.c.obj)
+                0x00000000080037f0                gbt_vsm_on_msg
+ .text.gbt_vsm_tick
+                0x0000000008003a68      0x11c libf1_core.a(gbt_vehicle_sm.c.obj)
+                0x0000000008003a68                gbt_vsm_tick
+ .text.gbt_vsm_build
+                0x0000000008003b84      0x170 libf1_core.a(gbt_vehicle_sm.c.obj)
+                0x0000000008003b84                gbt_vsm_build
+ .text.gbt_vsm_tp_payload
+                0x0000000008003cf4      0x1c8 libf1_core.a(gbt_vehicle_sm.c.obj)
+                0x0000000008003cf4                gbt_vsm_tp_payload
+ .text.gbt_spsc_init
+                0x0000000008003ebc      0x2a8 libf1_core.a(gbt_spsc.c.obj)
+                0x0000000008003ebc                gbt_spsc_init
+ .text.gbt_spsc_push
+                0x0000000008004164       0x78 libf1_core.a(gbt_spsc.c.obj)
+                0x0000000008004164                gbt_spsc_push
+ .text.gbt_spsc_pop
+                0x00000000080041dc       0x5c libf1_core.a(gbt_spsc.c.obj)
+                0x00000000080041dc                gbt_spsc_pop
+ .text.gbt_spsc_dropped
+                0x0000000008004238        0x8 libf1_core.a(gbt_spsc.c.obj)
+                0x0000000008004238                gbt_spsc_dropped
+ .text.gbt_ring_init
+                0x0000000008004240       0x30 libf1_core.a(gbt_ring.c.obj)
+                0x0000000008004240                gbt_ring_init
+ .text.gbt_ring_push
+                0x0000000008004270       0x60 libf1_core.a(gbt_ring.c.obj)
+                0x0000000008004270                gbt_ring_push
+ .text.gbt_ring_peek
+                0x00000000080042d0       0x40 libf1_core.a(gbt_ring.c.obj)
+                0x00000000080042d0                gbt_ring_peek
+ .text.gbt_ring_pop
+                0x0000000008004310       0x58 libf1_core.a(gbt_ring.c.obj)
+                0x0000000008004310                gbt_ring_pop
+ .text.gbt_codec_put_u16
+                0x0000000008004368        0x8 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004368                gbt_codec_put_u16
+ .text.gbt_codec_put_u32
+                0x0000000008004370       0x14 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004370                gbt_codec_put_u32
+ .text.gbt_codec_get_u16
+                0x0000000008004384        0x4 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004384                gbt_codec_get_u16
+ .text.gbt_codec_frame_begin
+                0x0000000008004388       0x34 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004388                gbt_codec_frame_begin
+ .text.gbt_codec_frame_check
+                0x00000000080043bc       0x48 libf1_core.a(gbt_codec.c.obj)
+                0x00000000080043bc                gbt_codec_frame_check
+ .text.gbt_current_raw_is_valid
+                0x0000000008004404        0xc libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004404                gbt_current_raw_is_valid
+ .text.gbt_current_raw_to_magnitude_ma
+                0x0000000008004410       0x28 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004410                gbt_current_raw_to_magnitude_ma
+ .text.gbt_voltage_0p1v_raw_to_mv
+                0x0000000008004438        0x8 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004438                gbt_voltage_0p1v_raw_to_mv
+ .text.gbt_encode_chm
+                0x0000000008004440       0x40 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004440                gbt_encode_chm
+ .text.gbt_encode_bhm
+                0x0000000008004480       0x40 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004480                gbt_encode_bhm
+ .text.gbt_decode_bhm
+                0x00000000080044c0       0x54 libf1_core.a(gbt_codec.c.obj)
+                0x00000000080044c0                gbt_decode_bhm
+ .text.gbt_encode_crm
+                0x0000000008004514       0x68 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004514                gbt_encode_crm
+ .text.gbt_decode_crm
+                0x000000000800457c       0x80 libf1_core.a(gbt_codec.c.obj)
+                0x000000000800457c                gbt_decode_crm
+ .text.gbt_encode_brm_payload
+                0x00000000080045fc      0x12c libf1_core.a(gbt_codec.c.obj)
+                0x00000000080045fc                gbt_encode_brm_payload
+ .text.gbt_decode_brm_payload
+                0x0000000008004728      0x200 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004728                gbt_decode_brm_payload
+ .text.gbt_encode_cml
+                0x0000000008004928       0x58 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004928                gbt_encode_cml
+ .text.gbt_decode_cml
+                0x0000000008004980       0x60 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004980                gbt_decode_cml
+ .text.gbt_encode_bro
+                0x00000000080049e0       0x3c libf1_core.a(gbt_codec.c.obj)
+                0x00000000080049e0                gbt_encode_bro
+ .text.gbt_decode_bro
+                0x0000000008004a1c       0x54 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004a1c                gbt_decode_bro
+ .text.gbt_encode_cro
+                0x0000000008004a70       0x3c libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004a70                gbt_encode_cro
+ .text.gbt_decode_cro
+                0x0000000008004aac       0x54 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004aac                gbt_decode_cro
+ .text.gbt_encode_bcl
+                0x0000000008004b00       0x4c libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004b00                gbt_encode_bcl
+ .text.gbt_decode_bcl
+                0x0000000008004b4c       0x80 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004b4c                gbt_decode_bcl
+ .text.gbt_encode_bsd
+                0x0000000008004bcc       0x54 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008004bcc                gbt_encode_bsd
+ .text.encode_stop.part.0
+                0x0000000008004c20       0x9c libf1_core.a(gbt_codec_ext.c.obj)
+ .text.gbt_encode_ccs
+                0x0000000008004cbc       0x6c libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004cbc                gbt_encode_ccs
+ .text.gbt_decode_ccs
+                0x0000000008004d28       0x6c libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004d28                gbt_decode_ccs
+ .text.gbt_encode_bsm
+                0x0000000008004d94       0x7c libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004d94                gbt_encode_bsm
+ .text.gbt_decode_bsm
+                0x0000000008004e10       0x78 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004e10                gbt_decode_bsm
+ .text.gbt_encode_bst
+                0x0000000008004e88       0x10 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004e88                gbt_encode_bst
+ .text.gbt_encode_cst
+                0x0000000008004e98       0x10 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004e98                gbt_encode_cst
+ .text.gbt_encode_bem
+                0x0000000008004ea8       0x68 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004ea8                gbt_encode_bem
+ .text.gbt_encode_cem
+                0x0000000008004f10       0x68 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004f10                gbt_encode_cem
+ .text.gbt_encode_csd
+                0x0000000008004f78       0x40 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004f78                gbt_encode_csd
+ .text.gbt_encode_bcp_payload
+                0x0000000008004fb8       0x54 libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008004fb8                gbt_encode_bcp_payload
+ .text.gbt_decode_bcp_payload
+                0x000000000800500c       0x6c libf1_core.a(gbt_codec_ext.c.obj)
+                0x000000000800500c                gbt_decode_bcp_payload
+ .text.gbt_encode_bcs_payload
+                0x0000000008005078       0x5c libf1_core.a(gbt_codec_ext.c.obj)
+                0x0000000008005078                gbt_encode_bcs_payload
+ .text.gbt_decode_bcs_payload
+                0x00000000080050d4       0x70 libf1_core.a(gbt_codec_ext.c.obj)
+                0x00000000080050d4                gbt_decode_bcs_payload
+ .text.gbt_bits_get
+                0x0000000008005144       0x54 libf1_core.a(gbt_bits.c.obj)
+                0x0000000008005144                gbt_bits_get
+ .text.gbt_bits_set
+                0x0000000008005198       0x58 libf1_core.a(gbt_bits.c.obj)
+                0x0000000008005198                gbt_bits_set
+ .text.MX_CAN_Init
+                0x00000000080051f0       0x40 libf1_hal.a(can.c.obj)
+                0x00000000080051f0                MX_CAN_Init
+ .text.HAL_CAN_MspInit
+                0x0000000008005230       0xac libf1_hal.a(can.c.obj)
+                0x0000000008005230                HAL_CAN_MspInit
+ .text.MX_GPIO_Init
+                0x00000000080052dc       0x30 libf1_hal.a(gpio.c.obj)
+                0x00000000080052dc                MX_GPIO_Init
+ .text.SystemInit
+                0x000000000800530c        0x4 libf1_hal.a(system_stm32f1xx.c.obj)
+                0x000000000800530c                SystemInit
+ .text.HAL_InitTick
+                0x0000000008005310       0x48 libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x0000000008005310                HAL_InitTick
+ .text.HAL_Init
+                0x0000000008005358       0x24 libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x0000000008005358                HAL_Init
+ .text.HAL_IncTick
+                0x000000000800537c       0x18 libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x000000000800537c                HAL_IncTick
+ .text.HAL_GetTick
+                0x0000000008005394        0xc libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x0000000008005394                HAL_GetTick
+ .text.HAL_CAN_Init
+                0x00000000080053a0      0x104 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080053a0                HAL_CAN_Init
+ .text.HAL_CAN_ConfigFilter
+                0x00000000080054a4       0xfc libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080054a4                HAL_CAN_ConfigFilter
+ .text.HAL_CAN_Start
+                0x00000000080055a0       0x64 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080055a0                HAL_CAN_Start
+ .text.HAL_CAN_AddTxMessage
+                0x0000000008005604       0xb0 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005604                HAL_CAN_AddTxMessage
+ .text.HAL_CAN_GetTxMailboxesFreeLevel
+                0x00000000080056b4       0x28 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080056b4                HAL_CAN_GetTxMailboxesFreeLevel
+ .text.HAL_CAN_IsTxMessagePending
+                0x00000000080056dc       0x24 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080056dc                HAL_CAN_IsTxMessagePending
+ .text.HAL_CAN_GetRxMessage
+                0x0000000008005700      0x120 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005700                HAL_CAN_GetRxMessage
+ .text.HAL_CAN_GetRxFifoFillLevel
+                0x0000000008005820       0x24 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005820                HAL_CAN_GetRxFifoFillLevel
+ .text.HAL_CAN_ActivateNotification
+                0x0000000008005844       0x24 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005844                HAL_CAN_ActivateNotification
+ .text.HAL_CAN_DeactivateNotification
+                0x0000000008005868       0x28 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005868                HAL_CAN_DeactivateNotification
+ .text.HAL_CAN_TxMailbox0CompleteCallback
+                0x0000000008005890        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005890                HAL_CAN_TxMailbox0CompleteCallback
+ .text.HAL_CAN_TxMailbox1CompleteCallback
+                0x0000000008005894        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005894                HAL_CAN_TxMailbox1CompleteCallback
+ .text.HAL_CAN_TxMailbox2CompleteCallback
+                0x0000000008005898        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x0000000008005898                HAL_CAN_TxMailbox2CompleteCallback
+ .text.HAL_CAN_TxMailbox0AbortCallback
+                0x000000000800589c        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x000000000800589c                HAL_CAN_TxMailbox0AbortCallback
+ .text.HAL_CAN_TxMailbox1AbortCallback
+                0x00000000080058a0        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058a0                HAL_CAN_TxMailbox1AbortCallback
+ .text.HAL_CAN_TxMailbox2AbortCallback
+                0x00000000080058a4        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058a4                HAL_CAN_TxMailbox2AbortCallback
+ .text.HAL_CAN_RxFifo0FullCallback
+                0x00000000080058a8        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058a8                HAL_CAN_RxFifo0FullCallback
+ .text.HAL_CAN_RxFifo1MsgPendingCallback
+                0x00000000080058ac        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058ac                HAL_CAN_RxFifo1MsgPendingCallback
+ .text.HAL_CAN_RxFifo1FullCallback
+                0x00000000080058b0        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058b0                HAL_CAN_RxFifo1FullCallback
+ .text.HAL_CAN_SleepCallback
+                0x00000000080058b4        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058b4                HAL_CAN_SleepCallback
+ .text.HAL_CAN_WakeUpFromRxMsgCallback
+                0x00000000080058b8        0x4 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058b8                HAL_CAN_WakeUpFromRxMsgCallback
+ .text.HAL_CAN_IRQHandler
+                0x00000000080058bc      0x254 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+                0x00000000080058bc                HAL_CAN_IRQHandler
+ .text.HAL_NVIC_SetPriorityGrouping
+                0x0000000008005b10       0x24 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+                0x0000000008005b10                HAL_NVIC_SetPriorityGrouping
+ .text.HAL_NVIC_SetPriority
+                0x0000000008005b34       0x7c libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+                0x0000000008005b34                HAL_NVIC_SetPriority
+ .text.HAL_NVIC_EnableIRQ
+                0x0000000008005bb0       0x1c libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+                0x0000000008005bb0                HAL_NVIC_EnableIRQ
+ .text.HAL_SYSTICK_Config
+                0x0000000008005bcc       0x30 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+                0x0000000008005bcc                HAL_SYSTICK_Config
+ .text.HAL_GPIO_Init
+                0x0000000008005bfc      0x250 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+                0x0000000008005bfc                HAL_GPIO_Init
+ .text.HAL_RCC_OscConfig
+                0x0000000008005e4c      0x3e0 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+                0x0000000008005e4c                HAL_RCC_OscConfig
+ .text.HAL_RCC_ClockConfig
+                0x000000000800622c      0x184 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+                0x000000000800622c                HAL_RCC_ClockConfig
+ .text          0x00000000080063b0       0x48 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+                0x00000000080063b0                __libc_init_array
+ .text          0x00000000080063f8       0xec /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+                0x00000000080063f8                memcpy
+ .text          0x00000000080064e4       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+                0x00000000080064e4                memset
+ .text          0x0000000008006588      0x1bc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+                0x0000000008006588                strcmp
+ *(.rodata*)
+ .rodata.g_p3v_build_id
+                0x0000000008006744       0x44 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+                0x0000000008006744                g_p3v_build_id
+ .rodata.p3v_scenario_name.str1.4
+                0x0000000008006788        0x8 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .rodata.str1.4
+                0x0000000008006790       0x92 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ *fill*         0x0000000008006822        0x2 
+ .rodata.CSWTCH.6
+                0x0000000008006824       0xd4 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .rodata.gbt_msg_table
+                0x00000000080068f8      0x120 libf1_core.a(gbt_id.c.obj)
+ .rodata.gbt_to_duration_ms
+                0x0000000008006a18       0x64 libf1_core.a(gbt_node.c.obj)
+                0x0000000008006a18                gbt_to_duration_ms
+ .rodata.tp_msgs.0
+                0x0000000008006a7c        0x3 libf1_core.a(gbt_integration.c.obj)
+ *fill*         0x0000000008006a7f        0x1 
+ .rodata.gbt_brm_version_v1_10
+                0x0000000008006a80        0x3 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008006a80                gbt_brm_version_v1_10
+ *fill*         0x0000000008006a83        0x1 
+ .rodata.gbt_chm_version_v1_1
+                0x0000000008006a84        0x3 libf1_core.a(gbt_codec.c.obj)
+                0x0000000008006a84                gbt_chm_version_v1_1
+ *fill*         0x0000000008006a87        0x1 
+ .rodata.k_bem_pos
+                0x0000000008006a88        0xe libf1_core.a(gbt_codec_ext.c.obj)
+ *fill*         0x0000000008006a96        0x2 
+ .rodata.k_bsm_pos
+                0x0000000008006a98        0xe libf1_core.a(gbt_codec_ext.c.obj)
+ *fill*         0x0000000008006aa6        0x2 
+ .rodata.k_cem_pos
+                0x0000000008006aa8       0x10 libf1_core.a(gbt_codec_ext.c.obj)
+ .rodata.AHBPrescTable
+                0x0000000008006ab8       0x10 libf1_hal.a(system_stm32f1xx.c.obj)
+                0x0000000008006ab8                AHBPrescTable
+ .rodata.aPLLMULFactorTable.1
+                0x0000000008006ac8       0x10 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .rodata.aPredivFactorTable.0
+                0x0000000008006ad8        0x2 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ *(.init)
+ *fill*         0x0000000008006ada        0x2 
+ .init          0x0000000008006adc        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+                0x0000000008006adc                _init
+ .init          0x0000000008006ae0        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x0000000008006ae8        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+                0x0000000008006ae8                _fini
+ .fini          0x0000000008006aec        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+                0x0000000008006af4                . = ALIGN (0x4)
+
+.glue_7         0x0000000008006af4        0x0
+ .glue_7        0x0000000008006af4        0x0 linker stubs
+
+.glue_7t        0x0000000008006af4        0x0
+ .glue_7t       0x0000000008006af4        0x0 linker stubs
+
+.vfp11_veneer   0x0000000008006af4        0x0
+ .vfp11_veneer  0x0000000008006af4        0x0 linker stubs
+
+.v4_bx          0x0000000008006af4        0x0
+ .v4_bx         0x0000000008006af4        0x0 linker stubs
+
+.iplt           0x0000000008006af4        0x0
+ .iplt          0x0000000008006af4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+
+.rel.dyn        0x0000000008006af4        0x0
+ .rel.iplt      0x0000000008006af4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab*)
+
+.ARM.exidx      0x0000000008006af4        0x0
+                0x0000000008006af4                __exidx_start = .
+ *(.ARM.exidx*)
+                0x0000000008006af4                __exidx_end = .
+
+.preinit_array  0x0000000008006af4        0x0
+                0x0000000008006af4                __preinit_array_start = .
+ *(.preinit_array*)
+                0x0000000008006af4                __preinit_array_end = .
+
+.init_array     0x0000000008006af4        0x4
+                0x0000000008006af4                __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x0000000008006af4        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x0000000008006af8                __init_array_end = .
+
+.fini_array     0x0000000008006af8        0x4
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x0000000008006af8        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x0000000008006afc                _sidata = LOADADDR (.data)
+
+.data           0x0000000020000000        0xc load address 0x0000000008006afc
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                _sdata = .
+ *(.data*)
+ .data.SystemCoreClock
+                0x0000000020000000        0x4 libf1_hal.a(system_stm32f1xx.c.obj)
+                0x0000000020000000                SystemCoreClock
+ .data.uwTickFreq
+                0x0000000020000004        0x1 libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x0000000020000004                uwTickFreq
+ *fill*         0x0000000020000005        0x3 
+ .data.uwTickPrio
+                0x0000000020000008        0x4 libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x0000000020000008                uwTickPrio
+                0x000000002000000c                . = ALIGN (0x4)
+                0x000000002000000c                _edata = .
+
+.tm_clone_table
+                0x000000002000000c        0x0 load address 0x0000000008006b08
+ .tm_clone_table
+                0x000000002000000c        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+ .tm_clone_table
+                0x000000002000000c        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+
+.igot.plt       0x000000002000000c        0x0 load address 0x0000000008006b08
+ .igot.plt      0x000000002000000c        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+
+.bss            0x000000002000000c      0x984 load address 0x0000000008006b08
+                0x000000002000000c                . = ALIGN (0x4)
+                0x000000002000000c                _sbss = .
+ *(.bss*)
+ .bss           0x000000002000000c       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+ .bss.g_p3v     0x0000000020000028       0x58 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+                0x0000000020000028                g_p3v
+ .bss.s_cfg     0x0000000020000080       0x18 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_diag_ms
+                0x0000000020000098        0x4 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_hal     0x000000002000009c      0x1a0 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_integ   0x000000002000023c      0x104 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_node    0x0000000020000340      0x588 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_now     0x00000000200008c8        0x4 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_plant   0x00000000200008cc       0x30 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_sc      0x00000000200008fc       0x44 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_vp      0x0000000020000940       0x20 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .bss.s_f103    0x0000000020000960        0x4 libf1_core.a(port_f103.c.obj)
+ .bss.hcan      0x0000000020000964       0x28 libf1_hal.a(can.c.obj)
+                0x0000000020000964                hcan
+ .bss.uwTick    0x000000002000098c        0x4 libf1_hal.a(stm32f1xx_hal.c.obj)
+                0x000000002000098c                uwTick
+ *(COMMON)
+                0x0000000020000990                . = ALIGN (0x4)
+                0x0000000020000990                _ebss = .
+
+.stack_reservation
+                0x0000000020000990      0x800 load address 0x0000000008006b08
+                0x0000000020000990                . = ALIGN (0x8)
+                0x0000000020001190                . = (. + _Min_Stack_Size)
+ *fill*         0x0000000020000990      0x800 
+
+.ARM.attributes
+                0x0000000000000000       0x29
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x0000000000000000       0x1d /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crti.o
+ .ARM.attributes
+                0x000000000000001d       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x000000000000004a       0x2d CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .ARM.attributes
+                0x0000000000000077       0x2d CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .ARM.attributes
+                0x00000000000000a4       0x2d CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+ .ARM.attributes
+                0x00000000000000d1       0x2d CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+ .ARM.attributes
+                0x00000000000000fe       0x21 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/gcc/startup_stm32f103xe.s.obj
+ .ARM.attributes
+                0x000000000000011f       0x2d libf1_core.a(gbt_id.c.obj)
+ .ARM.attributes
+                0x000000000000014c       0x2d libf1_core.a(gbt_node.c.obj)
+ .ARM.attributes
+                0x0000000000000179       0x2d libf1_core.a(gbt_integration.c.obj)
+ .ARM.attributes
+                0x00000000000001a6       0x2d libf1_core.a(sim_plant.c.obj)
+ .ARM.attributes
+                0x00000000000001d3       0x2d libf1_core.a(battery_model.c.obj)
+ .ARM.attributes
+                0x0000000000000200       0x2d libf1_core.a(port_f103.c.obj)
+ .ARM.attributes
+                0x000000000000022d       0x2d libf1_core.a(gbt_types.c.obj)
+ .ARM.attributes
+                0x000000000000025a       0x2d libf1_core.a(gbt_outbox.c.obj)
+ .ARM.attributes
+                0x0000000000000287       0x2d libf1_core.a(gbt_timer.c.obj)
+ .ARM.attributes
+                0x00000000000002b4       0x2d libf1_core.a(gbt_tp.c.obj)
+ .ARM.attributes
+                0x00000000000002e1       0x2d libf1_core.a(gbt_safety.c.obj)
+ .ARM.attributes
+                0x000000000000030e       0x2d libf1_core.a(gbt_charger_sm.c.obj)
+ .ARM.attributes
+                0x000000000000033b       0x2d libf1_core.a(gbt_vehicle_sm.c.obj)
+ .ARM.attributes
+                0x0000000000000368       0x2d libf1_core.a(gbt_spsc.c.obj)
+ .ARM.attributes
+                0x0000000000000395       0x2d libf1_core.a(gbt_ring.c.obj)
+ .ARM.attributes
+                0x00000000000003c2       0x2d libf1_core.a(gbt_codec.c.obj)
+ .ARM.attributes
+                0x00000000000003ef       0x2d libf1_core.a(gbt_codec_ext.c.obj)
+ .ARM.attributes
+                0x000000000000041c       0x2d libf1_core.a(gbt_bits.c.obj)
+ .ARM.attributes
+                0x0000000000000449       0x2d libf1_hal.a(can.c.obj)
+ .ARM.attributes
+                0x0000000000000476       0x2d libf1_hal.a(gpio.c.obj)
+ .ARM.attributes
+                0x00000000000004a3       0x2d libf1_hal.a(system_stm32f1xx.c.obj)
+ .ARM.attributes
+                0x00000000000004d0       0x2d libf1_hal.a(stm32f1xx_hal.c.obj)
+ .ARM.attributes
+                0x00000000000004fd       0x2d libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .ARM.attributes
+                0x000000000000052a       0x2d libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .ARM.attributes
+                0x0000000000000557       0x2d libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .ARM.attributes
+                0x0000000000000584       0x2d libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .ARM.attributes
+                0x00000000000005b1       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000000000005de       0x1b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x00000000000005f9       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x0000000000000626       0x1b /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+ .ARM.attributes
+                0x0000000000000641       0x2d /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+ .ARM.attributes
+                0x000000000000066e       0x1d /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtn.o
+                0x0000000000000001                ASSERT ((ADDR (.isr_vector) == ORIGIN (FLASH)), Vector table must start at Flash base)
+                0x0000000000000001                ASSERT (((_ebss + _Min_Stack_Size) <= _estack), Static RAM overlaps minimum stack)
+OUTPUT(p3_vehicle_tc04.elf elf32-littlearm)
+LOAD linker stubs
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtbegin.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 CMakeFiles/p3_vehicle_tc04.dir/main_f103b.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p3_vehicle_tc04.dir/p3v_scenario.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_it.c.obj
+ .comment       0x0000000000000033       0x34 CMakeFiles/p3_vehicle_tc04.dir/home/jiatu/projects/project3/firmware/p1/Project1_F103B_Receiver_CubeMX/Core/Src/stm32f1xx_hal_msp.c.obj
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_id.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_node.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_integration.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(sim_plant.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(battery_model.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(port_f103.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_types.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_outbox.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_timer.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_tp.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_safety.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_charger_sm.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_vehicle_sm.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_spsc.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_ring.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_codec.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_codec_ext.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_core.a(gbt_bits.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(can.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(gpio.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(system_stm32f1xx.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(stm32f1xx_hal.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(stm32f1xx_hal_can.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(stm32f1xx_hal_cortex.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(stm32f1xx_hal_gpio.c.obj)
+ .comment       0x0000000000000033       0x34 libf1_hal.a(stm32f1xx_hal_rcc.c.obj)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/crtend.o
+
+.debug_info     0x0000000000000000      0x29d
+ .debug_info    0x0000000000000000      0x11a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_info    0x000000000000011a       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .debug_info    0x0000000000000140      0x137 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_info    0x0000000000000277       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+
+.debug_abbrev   0x0000000000000000      0x1a8
+ .debug_abbrev  0x0000000000000000       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_abbrev  0x00000000000000cc       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .debug_abbrev  0x00000000000000e0       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_abbrev  0x0000000000000194       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+
+.debug_loc      0x0000000000000000      0x2e6
+ .debug_loc     0x0000000000000000       0xba /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_loc     0x00000000000000ba      0x22c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+
+.debug_aranges  0x0000000000000000       0x80
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_aranges
+                0x0000000000000020       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .debug_aranges
+                0x0000000000000040       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_aranges
+                0x0000000000000060       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+
+.debug_line     0x0000000000000000      0x4c5
+ .debug_line    0x0000000000000000      0x13f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_line    0x000000000000013f       0xc1 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .debug_line    0x0000000000000200      0x1bf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_line    0x00000000000003bf      0x106 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+
+.debug_str      0x0000000000000000      0x36c
+ .debug_str     0x0000000000000000      0x1ca /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+                                        0x203 (size before relaxing)
+ .debug_str     0x00000000000001ca       0xb2 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memcpy.o)
+ .debug_str     0x000000000000027c       0xad /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+                                        0x1b8 (size before relaxing)
+ .debug_str     0x0000000000000329       0x43 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
+                                         0xb2 (size before relaxing)
+
+.debug_frame    0x0000000000000000       0x8c
+ .debug_frame   0x0000000000000000       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-init.o)
+ .debug_frame   0x000000000000002c       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-memset.o)
+ .debug_frame   0x0000000000000058       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(lib_a-strcmp.o)
